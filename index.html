@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="World Best Models" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="World Best Models | Miami &amp; Paris Modeling Agency" />
-  <meta name="twitter:description" content="Runway training, casting prep & mentorship with Lea Kiss in Miami." />
+  <meta name="twitter:description" content="Runway training, casting prep & mentorship with Lea Kiss. Train in Miami, cast globally, rise with Lea." />
   <meta name="twitter:image" content="https://worldbestmodels.github.io/og-image.png" />
 
   <!-- Favicons -->
@@ -32,7 +32,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,500;1,9..144,600&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Structured data: helps Google show WBM as a Miami local business -->
   <script type="application/ld+json">
@@ -44,7 +44,7 @@
     "image": "https://worldbestmodels.github.io/og-image.png",
     "url": "https://worldbestmodels.github.io/",
     "telephone": "+1-786-568-9522",
-    "founder": { "@type": "Person", "name": "Lea Kiss" },
+    "founder": { "@type": "Person", "name": "Lea Kiss", "jobTitle": "Founder & Runway Coach" },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Miami",
@@ -95,7 +95,7 @@
       content: '';
       position: fixed; inset: 0;
       pointer-events: none; z-index: 400;
-      opacity: 0.035; mix-blend-mode: overlay;
+      opacity: 0.05; /* plain alpha — a full-viewport blend layer is costly on low-end phones */
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
@@ -256,7 +256,7 @@
     .hero-underrule { width: min(420px, 70%); height: 1px; background: linear-gradient(90deg, transparent, var(--gold-mid), transparent); margin: 0 auto 1.8rem; }
     .hero-sub { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.05rem, 2.4vw, 1.45rem); color: rgba(255,255,255,0.78); max-width: 38ch; margin: 0 auto 0.9rem; display: flex; align-items: center; justify-content: center; gap: 0.8rem; }
     .hero-sub::before, .hero-sub::after { content: '✦'; color: var(--gold); font-size: 0.7em; }
-    .hero-support { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(204,43,90,0.7); margin-bottom: 2.6rem; }
+    .hero-support { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(244,114,160,0.85); margin-bottom: 2.6rem; }
     .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
     .hero-scroll { position: absolute; bottom: 2.2rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.7rem; }
     .hero-scroll .sc-rule { width: 1px; height: 46px; background: linear-gradient(var(--gold-mid), transparent); }
@@ -412,9 +412,9 @@
     .service-card:hover .service-bar { width: 100%; }
     .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
     .track { padding: 1.7rem 1.9rem; border: 1px solid var(--gold-line); }
-    .track.feature { background: linear-gradient(145deg, rgba(232,56,109,0.10), rgba(204,43,90,0.05)); border-color: var(--gold-mid); }
+    .track.feature { background: linear-gradient(145deg, rgba(232,56,109,0.15), rgba(204,43,90,0.08)); border: 1.5px solid var(--gold-mid); }
     .track-name { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem; }
-    .track-name span { font-family: var(--sans); font-size: 0.6rem; letter-spacing: 0.12em; color: var(--gold); }
+    .track-name span { font-family: var(--sans); font-size: 0.6rem; letter-spacing: 0.18em; color: var(--pink-light); }
     .track p { font-size: 0.85rem; line-height: 1.7; color: var(--muted); }
 
     /* ─── INSTAGRAM / 06 ─── */
@@ -480,9 +480,9 @@
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
     .fgroup { display: flex; flex-direction: column; gap: 0.45rem; }
     .fgroup label { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
-    .fgroup input, .fgroup select, .fgroup textarea { background: rgba(255,255,255,0.03); border: 1px solid var(--gold-line); padding: 0.9rem 1rem; color: #fff; font-family: var(--sans); font-size: 0.9rem; outline: none; width: 100%; transition: border-color 0.25s, background 0.25s; }
-    .fgroup input::placeholder, .fgroup textarea::placeholder { color: rgba(255,255,255,0.25); }
-    .fgroup input:focus, .fgroup select:focus, .fgroup textarea:focus { border-color: var(--gold); background: rgba(204,43,90,0.04); }
+    .fgroup input, .fgroup select, .fgroup textarea { background: rgba(255,255,255,0.05); border: 1px solid var(--gold-line); padding: 0.9rem 1rem; color: #fff; font-family: var(--sans); font-size: 0.9rem; outline: none; width: 100%; transition: border-color 0.25s, background 0.25s, box-shadow 0.25s; }
+    .fgroup input::placeholder, .fgroup textarea::placeholder { color: rgba(255,255,255,0.4); }
+    .fgroup input:focus, .fgroup select:focus, .fgroup textarea:focus { border-color: var(--gold); background: rgba(204,43,90,0.04); box-shadow: inset 0 0 0 1px var(--gold-mid); }
     .fgroup select option { background: var(--charcoal); }
     .fgroup textarea { resize: vertical; min-height: 110px; }
     .next-steps { background: rgba(204,43,90,0.04); border: 1px solid var(--gold-line); padding: 1.3rem 1.5rem; }
@@ -517,7 +517,7 @@
     .footer-bottom span { color: var(--gold); }
 
     /* ─── FOLIO (fixed page marker) ─── */
-    .folio { position: fixed; bottom: 1.1rem; right: 1.3rem; z-index: 120; font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); opacity: 0.7; pointer-events: none; }
+    .folio { position: fixed; bottom: 1.1rem; left: 1.3rem; z-index: 120; font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); opacity: 0.7; pointer-events: none; }
 
     /* ─── LIGHTBOX ─── */
     .lightbox { position: fixed; inset: 0; z-index: 500; background: radial-gradient(circle at center, rgba(20,12,10,0.9), rgba(10,8,9,0.97)); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; flex-direction: column; gap: 1rem; }
@@ -569,6 +569,13 @@
       footer { padding-bottom: 6rem; }
       .folio { display: none; }
       .hero-masthead { top: 5rem; }
+      /* 16px inputs prevent iOS focus-zoom on landscape phones too */
+      .fgroup input, .fgroup select, .fgroup textarea { font-size: 1rem; min-height: 48px; }
+    }
+    /* short landscape phones: drop the sticky bar, restore the floating button */
+    @media (max-width: 900px) and (max-height: 500px) {
+      .mobile-cta { display: none; }
+      .wa-float { display: flex; }
     }
     @media (max-width: 600px) {
       section { padding: 5rem 1.2rem; }
@@ -583,7 +590,10 @@
       .stat + .stat { border-left: none; border-top: 1px solid var(--gold-line); padding-top: 1rem; }
       .hero-frame-l, .hero-frame-r, .hero-mast-right { display: none; }
       .hero-masthead { position: static; justify-content: center; margin-bottom: 0; }
-      .fgroup input, .fgroup select, .fgroup textarea { font-size: 1rem; min-height: 48px; }
+      /* lightbox controls: 44px targets hugging the edges so they don't cover the photo */
+      .lb-prev, .lb-next { width: 44px; height: 44px; font-size: 1.2rem; }
+      .lb-prev { left: 0.5rem; } .lb-next { right: 0.5rem; }
+      .lb-close { width: 44px; height: 44px; font-size: 1.1rem; top: 0.8rem; right: 0.8rem; }
     }
 
     /* ─── REDUCED MOTION (master kill switch) ─── */
@@ -593,6 +603,7 @@
       .gallery.visible .gallery-item { opacity: 1 !important; clip-path: none !important; }
       .reel-track { animation: none !important; }
       .reel-row { overflow-x: auto; }
+      .reel-item[aria-hidden] { display: none !important; }
       .hero-video { display: none !important; }
       .rule.reveal { transform: scaleX(1) !important; }
       .lightbox img { opacity: 1 !important; }
@@ -606,7 +617,9 @@
   <a href="#hero" class="skip-link">Skip to main content</a>
 
   <!-- PAGE LOADER (animated intro) -->
-  <div id="loader" aria-hidden="true" onclick="this.classList.add('hidden')">
+  <div id="loader" tabindex="0" role="button" aria-label="Skip intro animation"
+       onclick="this.classList.add('hidden')"
+       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.add('hidden')}">
     <video class="loader-video" autoplay muted loop playsinline preload="auto" poster="loader-poster.jpg" aria-hidden="true">
       <source src="loader.mp4" type="video/mp4" />
     </video>
@@ -645,6 +658,7 @@
       <li><a href="#journey"   onclick="closeNav()">The Passage</a></li>
       <li><a href="#services"  onclick="closeNav()">Services</a></li>
       <li><a href="#faq"       onclick="closeNav()">Notes</a></li>
+      <li><a href="#submit"    onclick="closeNav()">Apply</a></li>
       <li><a href="#contact"   onclick="closeNav()" class="nav-cta">Book Now</a></li>
     </ul>
     <div class="hamburger" id="burger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"
@@ -828,42 +842,42 @@
         <div class="reel" id="gallery">
           <div class="reel-row">
             <div class="reel-track">
-              <button class="reel-item" onclick="openLightbox(0)" aria-label="View model photo 1"><img src="models/model-01.jpg" alt="World Best Models — model portfolio" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(1)" aria-label="View model photo 2"><img src="models/model-02.jpg" alt="World Best Models — model portfolio" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(2)" aria-label="View model photo 3"><img src="models/model-03.jpg" alt="World Best Models — model portfolio" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(3)" aria-label="View model photo 4"><img src="models/model-04.jpg" alt="World Best Models — model portfolio" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(4)" aria-label="View model photo 5"><img src="models/model-05.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(5)" aria-label="View model photo 6"><img src="models/model-06.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(6)" aria-label="View model photo 7"><img src="models/model-07.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(7)" aria-label="View model photo 8"><img src="models/model-08.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
+              <button class="reel-item" onclick="openLightbox(0)" aria-label="View model photo 1"><img src="models/model-01.jpg" alt="Model portfolio plate 01 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" onclick="openLightbox(1)" aria-label="View model photo 2"><img src="models/model-02.jpg" alt="Model portfolio plate 02 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" onclick="openLightbox(2)" aria-label="View model photo 3"><img src="models/model-03.jpg" alt="Model portfolio plate 03 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" onclick="openLightbox(3)" aria-label="View model photo 4"><img src="models/model-04.jpg" alt="Model portfolio plate 04 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" onclick="openLightbox(4)" aria-label="View model photo 5"><img src="models/model-05.jpg" alt="Model portfolio plate 05 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(5)" aria-label="View model photo 6"><img src="models/model-06.jpg" alt="Model portfolio plate 06 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(6)" aria-label="View model photo 7"><img src="models/model-07.jpg" alt="Model portfolio plate 07 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(7)" aria-label="View model photo 8"><img src="models/model-08.jpg" alt="Model portfolio plate 08 — World Best Models" /></button>
               <!-- duplicate set for seamless loop -->
-              <button class="reel-item" onclick="openLightbox(0)" tabindex="-1" aria-hidden="true"><img src="models/model-01.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(1)" tabindex="-1" aria-hidden="true"><img src="models/model-02.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(2)" tabindex="-1" aria-hidden="true"><img src="models/model-03.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(3)" tabindex="-1" aria-hidden="true"><img src="models/model-04.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(4)" tabindex="-1" aria-hidden="true"><img src="models/model-05.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(5)" tabindex="-1" aria-hidden="true"><img src="models/model-06.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(6)" tabindex="-1" aria-hidden="true"><img src="models/model-07.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(7)" tabindex="-1" aria-hidden="true"><img src="models/model-08.jpg" alt="" loading="lazy" /></button>
+              <button class="reel-item" onclick="openLightbox(0)" tabindex="-1" aria-hidden="true"><img src="models/model-01.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(1)" tabindex="-1" aria-hidden="true"><img src="models/model-02.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(2)" tabindex="-1" aria-hidden="true"><img src="models/model-03.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(3)" tabindex="-1" aria-hidden="true"><img src="models/model-04.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(4)" tabindex="-1" aria-hidden="true"><img src="models/model-05.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(5)" tabindex="-1" aria-hidden="true"><img src="models/model-06.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(6)" tabindex="-1" aria-hidden="true"><img src="models/model-07.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(7)" tabindex="-1" aria-hidden="true"><img src="models/model-08.jpg" alt="" /></button>
             </div>
           </div>
           <div class="reel-row rev">
             <div class="reel-track">
-              <button class="reel-item" onclick="openLightbox(8)"  aria-label="View model photo 9"><img src="models/model-09.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(9)"  aria-label="View model photo 10"><img src="models/model-10.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(10)" aria-label="View model photo 11"><img src="models/model-11.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(11)" aria-label="View model photo 12"><img src="models/model-12.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(12)" aria-label="View model photo 13"><img src="models/model-13.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(13)" aria-label="View model photo 14"><img src="models/model-14.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(14)" aria-label="View model photo 15"><img src="models/model-15.jpg" alt="World Best Models — model portfolio" loading="lazy" /></button>
+              <button class="reel-item" onclick="openLightbox(8)"  aria-label="View model photo 9"><img src="models/model-09.jpg" alt="Model portfolio plate 09 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(9)"  aria-label="View model photo 10"><img src="models/model-10.jpg" alt="Model portfolio plate 10 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(10)" aria-label="View model photo 11"><img src="models/model-11.jpg" alt="Model portfolio plate 11 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(11)" aria-label="View model photo 12"><img src="models/model-12.jpg" alt="Model portfolio plate 12 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(12)" aria-label="View model photo 13"><img src="models/model-13.jpg" alt="Model portfolio plate 13 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(13)" aria-label="View model photo 14"><img src="models/model-14.jpg" alt="Model portfolio plate 14 — World Best Models" /></button>
+              <button class="reel-item" onclick="openLightbox(14)" aria-label="View model photo 15"><img src="models/model-15.jpg" alt="Model portfolio plate 15 — World Best Models" /></button>
               <!-- duplicate set for seamless loop -->
-              <button class="reel-item" onclick="openLightbox(8)"  tabindex="-1" aria-hidden="true"><img src="models/model-09.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(9)"  tabindex="-1" aria-hidden="true"><img src="models/model-10.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(10)" tabindex="-1" aria-hidden="true"><img src="models/model-11.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(11)" tabindex="-1" aria-hidden="true"><img src="models/model-12.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(12)" tabindex="-1" aria-hidden="true"><img src="models/model-13.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(13)" tabindex="-1" aria-hidden="true"><img src="models/model-14.jpg" alt="" loading="lazy" /></button>
-              <button class="reel-item" onclick="openLightbox(14)" tabindex="-1" aria-hidden="true"><img src="models/model-15.jpg" alt="" loading="lazy" /></button>
+              <button class="reel-item" onclick="openLightbox(8)"  tabindex="-1" aria-hidden="true"><img src="models/model-09.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(9)"  tabindex="-1" aria-hidden="true"><img src="models/model-10.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(10)" tabindex="-1" aria-hidden="true"><img src="models/model-11.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(11)" tabindex="-1" aria-hidden="true"><img src="models/model-12.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(12)" tabindex="-1" aria-hidden="true"><img src="models/model-13.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(13)" tabindex="-1" aria-hidden="true"><img src="models/model-14.jpg" alt="" /></button>
+              <button class="reel-item" onclick="openLightbox(14)" tabindex="-1" aria-hidden="true"><img src="models/model-15.jpg" alt="" /></button>
             </div>
           </div>
         </div>
@@ -1238,10 +1252,10 @@
       <div class="reveal reveal-delay-1">
         <form class="contact-form" onsubmit="sendToWhatsApp(event)">
           <div class="form-row">
-            <div class="fgroup"><label for="fn">First Name *</label><input id="fn" type="text" placeholder="Your first name" required /></div>
-            <div class="fgroup"><label for="ln">Last Name *</label><input id="ln" type="text" placeholder="Your last name" required /></div>
+            <div class="fgroup"><label for="fn">First Name *</label><input id="fn" type="text" placeholder="Your first name" autocomplete="given-name" required /></div>
+            <div class="fgroup"><label for="ln">Last Name *</label><input id="ln" type="text" placeholder="Your last name" autocomplete="family-name" required /></div>
           </div>
-          <div class="fgroup"><label for="ph">Phone / WhatsApp *</label><input id="ph" type="tel" placeholder="(305) 000-0000" required /></div>
+          <div class="fgroup"><label for="ph">Phone / WhatsApp *</label><input id="ph" type="tel" placeholder="(305) 000-0000" autocomplete="tel" required /></div>
           <div class="fgroup"><label for="age">Age</label><input id="age" type="number" placeholder="e.g. 19" min="5" max="70" /></div>
           <div class="form-row">
             <div class="fgroup"><label for="ht">Height</label><input id="ht" type="text" placeholder="e.g. 5'9&quot;" /></div>
@@ -1350,6 +1364,9 @@
     const WA_NUMBER = '17865689522';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canHover = window.matchMedia('(hover: hover)').matches;
+    if (reduceMotion) { // don't download/decode background videos; posters remain
+      document.querySelectorAll('video[autoplay]').forEach(v => { v.pause(); v.removeAttribute('autoplay'); v.querySelector('source')?.remove(); v.load?.(); });
+    }
 
     // ── LOADER ──
     window.addEventListener('load', () => {
@@ -1357,6 +1374,13 @@
       if (!loader) return;
       setTimeout(() => loader.classList.add('hidden'), reduceMotion ? 0 : 2800);
     });
+    // Escape skips the intro from anywhere (loader itself handles Enter/Space)
+    document.addEventListener('keydown', (e) => {
+      const l = document.getElementById('loader');
+      if (e.key === 'Escape' && l && !l.classList.contains('hidden')) l.classList.add('hidden');
+    });
+    // safety: never let the intro linger past 6s even if 'load' stalls on slow networks
+    setTimeout(() => document.getElementById('loader')?.classList.add('hidden'), 6000);
 
     // ── SPARKLE CURSOR (foil flecks; desktop + reduced-motion safe) ──
     if (!reduceMotion && canHover) {
@@ -1381,23 +1405,33 @@
     const lbEl = () => document.getElementById('lightbox');
     const lbImg = () => document.getElementById('lb-img');
     function lbSrc(i) { return 'models/model-' + String(i + 1).padStart(2, '0') + '.jpg'; }
+    let lbReq = 0;
     function lbShow(i) {
-      const img = lbImg();
+      const img = lbImg(), req = ++lbReq;
       img.style.opacity = 0;
       const next = new Image();
-      next.onload = () => { img.src = next.src; img.style.opacity = 1; };
+      next.onload = () => {
+        if (req !== lbReq) return; // a newer request superseded this one
+        img.src = next.src;
+        img.alt = 'World Best Models — model portfolio, plate ' + String(i + 1).padStart(2, '0') + ' of 15';
+        img.style.opacity = 1;
+      };
       next.src = lbSrc(i);
       document.getElementById('lb-folio').textContent = 'Plate ' + String(i + 1).padStart(2, '0') + ' / 15';
     }
+    let lbTrigger = null;
     function openLightbox(i) {
+      lbTrigger = document.activeElement;
       lbIndex = i;
       lbShow(i);
       lbEl().classList.add('open');
       document.body.style.overflow = 'hidden';
+      lbEl().querySelector('.lb-close').focus();
     }
     function closeLightbox() {
       lbEl().classList.remove('open');
       document.body.style.overflow = '';
+      if (lbTrigger && lbTrigger.focus) lbTrigger.focus();
     }
     function lbNav(d) {
       lbIndex = (lbIndex + d + GALLERY_COUNT) % GALLERY_COUNT;
@@ -1405,7 +1439,13 @@
     }
     document.addEventListener('keydown', (e) => {
       if (!lbEl().classList.contains('open')) return;
-      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'Tab') { // keep focus inside the modal
+        e.preventDefault();
+        const btns = [...lbEl().querySelectorAll('.lb-btn')];
+        const idx = btns.indexOf(document.activeElement);
+        btns[(idx + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
+      }
+      else if (e.key === 'Escape') closeLightbox();
       else if (e.key === 'ArrowLeft') lbNav(-1);
       else if (e.key === 'ArrowRight') lbNav(1);
     });
@@ -1433,6 +1473,9 @@
       menu.classList.remove('open');
       burger.setAttribute('aria-expanded', 'false');
     }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.classList.contains('open')) { closeNav(); burger.focus(); }
+    });
     window.addEventListener('scroll', () => {
       nav.classList.toggle('scrolled', window.scrollY > 50);
     });
@@ -1478,7 +1521,7 @@
 
     // ── FOLIO (page marker updates with current section) ──
     const folioEl = document.getElementById('folio');
-    const folioMap = { hero: '00', about: '01', models: '02', journey: '03', why: '04', trust: '04', services: '05', instagram: '06', faq: '07', contact: '08' };
+    const folioMap = { hero: '00', intro: '00', about: '01', models: '02', journey: '03', why: '04', trust: '04', services: '05', instagram: '06', faq: '07', submit: '08', contact: '08' };
     const folioObs = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting && folioMap[e.target.id]) folioEl.textContent = 'WBM — No.1 / p.' + folioMap[e.target.id];
@@ -1505,8 +1548,11 @@
       if (wt)  text += `*Weight:* ${wt}\n`;
       if (svc) text += `*Interested in:* ${svc}\n`;
       if (msg) text += `\n*About me:* ${msg}`;
-      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+      const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+      const opened = window.open(waUrl, '_blank');
+      if (!opened) { window.location.href = waUrl; return; } // popup blocked → same-tab fallback
       const btn = e.target.querySelector('.form-submit');
+      if (!btn) return;
       const orig = btn.innerHTML;
       btn.innerHTML = 'Connecting to WhatsApp…';
       btn.classList.add('sent');
