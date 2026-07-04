@@ -596,6 +596,19 @@
       .lb-close { width: 44px; height: 44px; font-size: 1.1rem; top: 0.8rem; right: 0.8rem; }
     }
 
+
+    /* ─── LIVING PORTRAITS + ALBUMS + LANG ─── */
+    .reel-item video { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; filter: grayscale(0.55) brightness(0.82); transition: filter 0.5s ease, transform 0.6s ease; pointer-events: none; }
+    @media (hover: hover) {
+      .reel-item:hover video { transform: scale(1.07); filter: none; }
+    }
+    .lightbox video { max-width: 90vw; max-height: 82vh; border: 1px solid var(--gold-mid); box-shadow: 0 24px 90px rgba(0,0,0,0.7); }
+    .lb-dots { display: flex; gap: 0.45rem; justify-content: center; }
+    .lb-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.25); transition: background 0.25s, transform 0.25s; }
+    .lb-dot.on { background: var(--pink-light); transform: scale(1.25); }
+    .lang-btn { background: none; border: 1px solid var(--gold-line); color: rgba(255,255,255,0.75); font-family: var(--sans); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.15em; padding: 0.45rem 0.85rem; cursor: pointer; border-radius: 1px; transition: border-color 0.25s, color 0.25s; }
+    .lang-btn:hover { border-color: var(--gold); color: #fff; }
+
     /* ─── REDUCED MOTION (master kill switch) ─── */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
@@ -660,6 +673,7 @@
       <li><a href="#faq"       onclick="closeNav()">Notes</a></li>
       <li><a href="#submit"    onclick="closeNav()">Apply</a></li>
       <li><a href="#contact"   onclick="closeNav()" class="nav-cta">Book Now</a></li>
+      <li><button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="Cambiar a Español">ES</button></li>
     </ul>
     <div class="hamburger" id="burger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"
          onclick="toggleNav()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleNav();}">
@@ -842,42 +856,42 @@
         <div class="reel" id="gallery">
           <div class="reel-row">
             <div class="reel-track">
-              <button class="reel-item" onclick="openLightbox(0)" aria-label="View model photo 1"><img src="models/model-01.jpg" alt="Model portfolio plate 01 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(1)" aria-label="View model photo 2"><img src="models/model-02.jpg" alt="Model portfolio plate 02 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(2)" aria-label="View model photo 3"><img src="models/model-03.jpg" alt="Model portfolio plate 03 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(3)" aria-label="View model photo 4"><img src="models/model-04.jpg" alt="Model portfolio plate 04 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" onclick="openLightbox(4)" aria-label="View model photo 5"><img src="models/model-05.jpg" alt="Model portfolio plate 05 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(5)" aria-label="View model photo 6"><img src="models/model-06.jpg" alt="Model portfolio plate 06 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(6)" aria-label="View model photo 7"><img src="models/model-07.jpg" alt="Model portfolio plate 07 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(7)" aria-label="View model photo 8"><img src="models/model-08.jpg" alt="Model portfolio plate 08 — World Best Models" /></button>
+              <button class="reel-item" data-m="1" onclick="openLightbox(0)" aria-label="View model photo 1"><img src="models/model-01.jpg" alt="Model portfolio plate 01 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" data-m="2" onclick="openLightbox(1)" aria-label="View model photo 2"><img src="models/model-02.jpg" alt="Model portfolio plate 02 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" data-m="3" onclick="openLightbox(2)" aria-label="View model photo 3"><img src="models/model-03.jpg" alt="Model portfolio plate 03 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" data-m="4" onclick="openLightbox(3)" aria-label="View model photo 4"><img src="models/model-04.jpg" alt="Model portfolio plate 04 — World Best Models" fetchpriority="high" /></button>
+              <button class="reel-item" data-m="5" onclick="openLightbox(4)" aria-label="View model photo 5"><img src="models/model-05.jpg" alt="Model portfolio plate 05 — World Best Models" /></button>
+              <button class="reel-item" data-m="6" onclick="openLightbox(5)" aria-label="View model photo 6"><img src="models/model-06.jpg" alt="Model portfolio plate 06 — World Best Models" /></button>
+              <button class="reel-item" data-m="7" onclick="openLightbox(6)" aria-label="View model photo 7"><img src="models/model-07.jpg" alt="Model portfolio plate 07 — World Best Models" /></button>
+              <button class="reel-item" data-m="8" onclick="openLightbox(7)" aria-label="View model photo 8"><img src="models/model-08.jpg" alt="Model portfolio plate 08 — World Best Models" /></button>
               <!-- duplicate set for seamless loop -->
-              <button class="reel-item" onclick="openLightbox(0)" tabindex="-1" aria-hidden="true"><img src="models/model-01.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(1)" tabindex="-1" aria-hidden="true"><img src="models/model-02.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(2)" tabindex="-1" aria-hidden="true"><img src="models/model-03.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(3)" tabindex="-1" aria-hidden="true"><img src="models/model-04.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(4)" tabindex="-1" aria-hidden="true"><img src="models/model-05.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(5)" tabindex="-1" aria-hidden="true"><img src="models/model-06.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(6)" tabindex="-1" aria-hidden="true"><img src="models/model-07.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(7)" tabindex="-1" aria-hidden="true"><img src="models/model-08.jpg" alt="" /></button>
+              <button class="reel-item" data-m="1" onclick="openLightbox(0)" tabindex="-1" aria-hidden="true"><img src="models/model-01.jpg" alt="" /></button>
+              <button class="reel-item" data-m="2" onclick="openLightbox(1)" tabindex="-1" aria-hidden="true"><img src="models/model-02.jpg" alt="" /></button>
+              <button class="reel-item" data-m="3" onclick="openLightbox(2)" tabindex="-1" aria-hidden="true"><img src="models/model-03.jpg" alt="" /></button>
+              <button class="reel-item" data-m="4" onclick="openLightbox(3)" tabindex="-1" aria-hidden="true"><img src="models/model-04.jpg" alt="" /></button>
+              <button class="reel-item" data-m="5" onclick="openLightbox(4)" tabindex="-1" aria-hidden="true"><img src="models/model-05.jpg" alt="" /></button>
+              <button class="reel-item" data-m="6" onclick="openLightbox(5)" tabindex="-1" aria-hidden="true"><img src="models/model-06.jpg" alt="" /></button>
+              <button class="reel-item" data-m="7" onclick="openLightbox(6)" tabindex="-1" aria-hidden="true"><img src="models/model-07.jpg" alt="" /></button>
+              <button class="reel-item" data-m="8" onclick="openLightbox(7)" tabindex="-1" aria-hidden="true"><img src="models/model-08.jpg" alt="" /></button>
             </div>
           </div>
           <div class="reel-row rev">
             <div class="reel-track">
-              <button class="reel-item" onclick="openLightbox(8)"  aria-label="View model photo 9"><img src="models/model-09.jpg" alt="Model portfolio plate 09 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(9)"  aria-label="View model photo 10"><img src="models/model-10.jpg" alt="Model portfolio plate 10 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(10)" aria-label="View model photo 11"><img src="models/model-11.jpg" alt="Model portfolio plate 11 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(11)" aria-label="View model photo 12"><img src="models/model-12.jpg" alt="Model portfolio plate 12 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(12)" aria-label="View model photo 13"><img src="models/model-13.jpg" alt="Model portfolio plate 13 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(13)" aria-label="View model photo 14"><img src="models/model-14.jpg" alt="Model portfolio plate 14 — World Best Models" /></button>
-              <button class="reel-item" onclick="openLightbox(14)" aria-label="View model photo 15"><img src="models/model-15.jpg" alt="Model portfolio plate 15 — World Best Models" /></button>
+              <button class="reel-item" data-m="9" onclick="openLightbox(8)"  aria-label="View model photo 9"><img src="models/model-09.jpg" alt="Model portfolio plate 09 — World Best Models" /></button>
+              <button class="reel-item" data-m="10" onclick="openLightbox(9)"  aria-label="View model photo 10"><img src="models/model-10.jpg" alt="Model portfolio plate 10 — World Best Models" /></button>
+              <button class="reel-item" data-m="11" onclick="openLightbox(10)" aria-label="View model photo 11"><img src="models/model-11.jpg" alt="Model portfolio plate 11 — World Best Models" /></button>
+              <button class="reel-item" data-m="12" onclick="openLightbox(11)" aria-label="View model photo 12"><img src="models/model-12.jpg" alt="Model portfolio plate 12 — World Best Models" /></button>
+              <button class="reel-item" data-m="13" onclick="openLightbox(12)" aria-label="View model photo 13"><img src="models/model-13.jpg" alt="Model portfolio plate 13 — World Best Models" /></button>
+              <button class="reel-item" data-m="14" onclick="openLightbox(13)" aria-label="View model photo 14"><img src="models/model-14.jpg" alt="Model portfolio plate 14 — World Best Models" /></button>
+              <button class="reel-item" data-m="15" onclick="openLightbox(14)" aria-label="View model photo 15"><img src="models/model-15.jpg" alt="Model portfolio plate 15 — World Best Models" /></button>
               <!-- duplicate set for seamless loop -->
-              <button class="reel-item" onclick="openLightbox(8)"  tabindex="-1" aria-hidden="true"><img src="models/model-09.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(9)"  tabindex="-1" aria-hidden="true"><img src="models/model-10.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(10)" tabindex="-1" aria-hidden="true"><img src="models/model-11.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(11)" tabindex="-1" aria-hidden="true"><img src="models/model-12.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(12)" tabindex="-1" aria-hidden="true"><img src="models/model-13.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(13)" tabindex="-1" aria-hidden="true"><img src="models/model-14.jpg" alt="" /></button>
-              <button class="reel-item" onclick="openLightbox(14)" tabindex="-1" aria-hidden="true"><img src="models/model-15.jpg" alt="" /></button>
+              <button class="reel-item" data-m="9" onclick="openLightbox(8)"  tabindex="-1" aria-hidden="true"><img src="models/model-09.jpg" alt="" /></button>
+              <button class="reel-item" data-m="10" onclick="openLightbox(9)"  tabindex="-1" aria-hidden="true"><img src="models/model-10.jpg" alt="" /></button>
+              <button class="reel-item" data-m="11" onclick="openLightbox(10)" tabindex="-1" aria-hidden="true"><img src="models/model-11.jpg" alt="" /></button>
+              <button class="reel-item" data-m="12" onclick="openLightbox(11)" tabindex="-1" aria-hidden="true"><img src="models/model-12.jpg" alt="" /></button>
+              <button class="reel-item" data-m="13" onclick="openLightbox(12)" tabindex="-1" aria-hidden="true"><img src="models/model-13.jpg" alt="" /></button>
+              <button class="reel-item" data-m="14" onclick="openLightbox(13)" tabindex="-1" aria-hidden="true"><img src="models/model-14.jpg" alt="" /></button>
+              <button class="reel-item" data-m="15" onclick="openLightbox(14)" tabindex="-1" aria-hidden="true"><img src="models/model-15.jpg" alt="" /></button>
             </div>
           </div>
         </div>
@@ -1282,7 +1296,7 @@
           </div>
           <p class="form-note">
             <svg width="14" height="14" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-8.5 8.5 8.38 8.38 0 01-4-1L3 20l1-5.5a8.38 8.38 0 01-1-4A8.5 8.5 0 0121 11.5z"/></svg>
-            Submitting opens WhatsApp with your message pre-filled — Lea will reply directly.
+            <span class="fnote-txt">Submitting opens WhatsApp with your message pre-filled — Lea will reply directly.</span>
           </p>
           <button type="submit" class="form-submit">
             <svg width="16" height="16" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
@@ -1350,7 +1364,8 @@
     <button class="lb-btn lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
     <button class="lb-btn lb-prev" onclick="lbNav(-1)" aria-label="Previous">&#8249;</button>
     <img id="lb-img" src="" alt="World Best Models — model portfolio (enlarged)" />
-    <span class="lb-folio" id="lb-folio">Plate 01 / 15</span>
+    <video id="lb-vid" muted loop autoplay playsinline style="display:none"></video>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:0.55rem;"><span class="lb-folio" id="lb-folio">Model 01</span><div class="lb-dots" id="lb-dots"></div></div>
     <button class="lb-btn lb-next" onclick="lbNav(1)" aria-label="Next">&#8250;</button>
   </div>
 
@@ -1399,49 +1414,101 @@
       });
     }
 
-    // ── GALLERY LIGHTBOX ──
-    const GALLERY_COUNT = 15;
-    let lbIndex = 0;
-    const lbEl = () => document.getElementById('lightbox');
+    // ── MODEL ALBUMS + LIGHTBOX ──
+    const ALBUMS = [
+      ['models/model-01.jpg','models/model-01-2.jpg'],
+      ['models/model-02.jpg'],
+      ['models/model-03.jpg'],
+      ['models/model-04.jpg'],
+      ['models/model-05.jpg','models/model-05-2.jpg'],
+      ['models/model-06.jpg','models/model-06-2.jpg','models/model-06-3.jpg'],
+      ['models/model-07.jpg','models/model-07-2.jpg'],
+      ['models/model-08.jpg','models/model-08-2.jpg','models/model-08-3.jpg','models/model-08-4.jpg'],
+      ['models/model-09.jpg','models/model-09-2.jpg'],
+      ['models/model-10.jpg','models/model-10-2.jpg','models/model-10-3.jpg','models/model-10-4.jpg','models/model-10-5.jpg','models/model-10-6.jpg'],
+      ['models/model-11.jpg','models/model-11-2.jpg'],
+      ['models/model-12.jpg','models/model-12-2.jpg'],
+      ['models/model-13.jpg','models/model-13-2.jpg'],
+      ['models/model-14.jpg','models/model-14-2.jpg','models/model-14-3.jpg','models/model-14-4.jpg'],
+      ['models/model-15.jpg','models/model-15-2.jpg','models/model-15-3.jpg']
+    ];
+    let albIdx = 0, picIdx = 0, lbReq = 0, lbTrigger = null;
+    const lbEl  = () => document.getElementById('lightbox');
     const lbImg = () => document.getElementById('lb-img');
-    function lbSrc(i) { return 'models/model-' + String(i + 1).padStart(2, '0') + '.jpg'; }
-    let lbReq = 0;
-    function lbShow(i) {
-      const img = lbImg(), req = ++lbReq;
+    const lbVid = () => document.getElementById('lb-vid');
+    const liveSrc = m => 'models/live-' + String(m).padStart(2, '0') + '.mp4';
+
+    function lbFolio() {
+      const a = ALBUMS[albIdx], multi = a.length > 1;
+      const M = (CUR_LANG === 'es') ? 'Modelo' : 'Model';
+      const F = (CUR_LANG === 'es') ? 'Foto' : 'Photo';
+      document.getElementById('lb-folio').textContent =
+        M + ' ' + String(albIdx + 1).padStart(2, '0') + (multi ? ' · ' + F + ' ' + (picIdx + 1) + ' / ' + a.length : '');
+      document.getElementById('lb-dots').innerHTML =
+        multi ? a.map((_, k) => '<span class="lb-dot' + (k === picIdx ? ' on' : '') + '"></span>').join('') : '';
+      document.querySelector('.lb-prev').style.display = multi ? 'flex' : 'none';
+      document.querySelector('.lb-next').style.display = multi ? 'flex' : 'none';
+    }
+
+    function lbShowImage(src, req) {
+      const img = lbImg();
+      lbVid().style.display = 'none';
+      try { lbVid().pause(); } catch(e) {}
+      img.style.display = 'block';
       img.style.opacity = 0;
       const next = new Image();
       next.onload = () => {
-        if (req !== lbReq) return; // a newer request superseded this one
+        if (req !== lbReq) return;
         img.src = next.src;
-        img.alt = 'World Best Models — model portfolio, plate ' + String(i + 1).padStart(2, '0') + ' of 15';
+        img.alt = 'World Best Models — model ' + String(albIdx + 1).padStart(2, '0') + ', photo ' + (picIdx + 1);
         img.style.opacity = 1;
       };
-      next.src = lbSrc(i);
-      document.getElementById('lb-folio').textContent = 'Plate ' + String(i + 1).padStart(2, '0') + ' / 15';
+      next.src = src;
     }
-    let lbTrigger = null;
+
+    function lbShow() {
+      const req = ++lbReq;
+      const src = ALBUMS[albIdx][picIdx];
+      const vid = lbVid();
+      if (picIdx === 0 && !reduceMotion) {
+        // living portrait for the cover photo, image fallback on error
+        vid.onerror = () => { if (req === lbReq) lbShowImage(src, req); };
+        lbImg().style.display = 'none';
+        vid.style.display = 'block';
+        vid.poster = src;
+        vid.src = liveSrc(albIdx + 1);
+        vid.play().catch(() => {});
+      } else {
+        vid.removeAttribute('src');
+        lbShowImage(src, req);
+      }
+      lbFolio();
+    }
+
     function openLightbox(i) {
       lbTrigger = document.activeElement;
-      lbIndex = i;
-      lbShow(i);
+      albIdx = i; picIdx = 0;
+      lbShow();
       lbEl().classList.add('open');
       document.body.style.overflow = 'hidden';
       lbEl().querySelector('.lb-close').focus();
     }
     function closeLightbox() {
+      try { lbVid().pause(); } catch(e) {}
       lbEl().classList.remove('open');
       document.body.style.overflow = '';
       if (lbTrigger && lbTrigger.focus) lbTrigger.focus();
     }
     function lbNav(d) {
-      lbIndex = (lbIndex + d + GALLERY_COUNT) % GALLERY_COUNT;
-      lbShow(lbIndex);
+      const len = ALBUMS[albIdx].length;
+      picIdx = (picIdx + d + len) % len;
+      lbShow();
     }
     document.addEventListener('keydown', (e) => {
       if (!lbEl().classList.contains('open')) return;
-      if (e.key === 'Tab') { // keep focus inside the modal
+      if (e.key === 'Tab') {
         e.preventDefault();
-        const btns = [...lbEl().querySelectorAll('.lb-btn')];
+        const btns = [...lbEl().querySelectorAll('.lb-btn')].filter(b => b.style.display !== 'none');
         const idx = btns.indexOf(document.activeElement);
         btns[(idx + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
       }
@@ -1449,7 +1516,6 @@
       else if (e.key === 'ArrowLeft') lbNav(-1);
       else if (e.key === 'ArrowRight') lbNav(1);
     });
-    // touch swipe on lightbox
     let touchX = null;
     lbEl().addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
     lbEl().addEventListener('touchend', (e) => {
@@ -1458,6 +1524,24 @@
       if (Math.abs(dx) > 40) lbNav(dx < 0 ? 1 : -1);
       touchX = null;
     }, { passive: true });
+
+    // ── LIVING PORTRAITS IN THE REEL (desktop only) ──
+    if (!reduceMotion && canHover && window.matchMedia('(min-width: 900px)').matches) {
+      document.querySelectorAll('.reel-item[data-m]').forEach(btn => {
+        const m = parseInt(btn.dataset.m, 10);
+        const img = btn.querySelector('img');
+        if (!img || !m) return;
+        const v = document.createElement('video');
+        v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
+        v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+        v.poster = img.getAttribute('src');
+        v.src = liveSrc(m);
+        v.onerror = () => { v.replaceWith(img); };
+        btn.appendChild(v);
+        img.remove();
+        v.play().catch(() => {});
+      });
+    }
 
     // ── NAV ──
     const nav = document.getElementById('nav');
@@ -1528,6 +1612,45 @@
       });
     }, { threshold: 0.4 });
     document.querySelectorAll('section[id]').forEach(s => folioObs.observe(s));
+
+
+    // ── LANGUAGE TOGGLE (EN/ES) ──
+    let CUR_LANG = 'en';
+    const I18N_ES = {".nav-links li:nth-child(1) a": "Atelier", ".nav-links li:nth-child(2) a": "Los Rostros", ".nav-links li:nth-child(3) a": "El Camino", ".nav-links li:nth-child(4) a": "Servicios", ".nav-links li:nth-child(5) a": "Notas", ".nav-links li:nth-child(6) a": "Aplica", ".nav-links li:nth-child(7) a": "Reservar", ".hero-mast-left .ml-issue": "Edición Atelier · No.1", ".hero-sub": "Entrena en Miami. Desfila para el mundo. Brilla con Lea.", ".hero-support": "Entrenamiento de pasarela y coaching para todos los niveles — de tus primeros pasos a las pasarelas más grandes del mundo.", ".hero-actions .btn-primary": "Reserva una Sesión &rarr;", ".hero-scroll span": "Pasa la Página", ".intro-statement": "De <strong>artista de Sony Music</strong> y <strong>musa de Paco Rabanne</strong> — a <em>coach de pasarela de alta moda.</em>", ".intro-sub": "Lea Kiss entrena a modelos para desfilar para las casas que definen la moda — preparándolas para las pasarelas más codiciadas del mundo.", ".intro-houses .lbl": "Entrenando modelos para desfilar para", ".intro-houses .amp": "y más", "#about .masthead .kicker": "El Atelier", "#about .section-title": "Dirigida por <em>Lea Kiss</em>", "#about .about-text > p:nth-of-type(1)": "<strong>World Best Models</strong> es la agencia de modelos premier de Miami, fundada y dirigida por la talentosa <strong>Lea Kiss</strong> — una profesional apasionada de la industria, dedicada a descubrir y desarrollar a la próxima generación de top models.", "#about .about-text > p:nth-of-type(2)": "Desde dominar la caminata hasta conseguir campañas reales, Lea acompaña personalmente a cada modelo en un viaje transformador — construyendo confianza, presencia y una carrera duradera. Con base en <strong>Miami</strong> y <strong>París</strong>, trabajamos con modelos aspirantes y profesionales de todos los niveles.", "#about .pull-quote": "Antes de formar pasarelas, Lea las vivió. <span>— Su Historia</span>", "#about .about-text > p:nth-of-type(3)": "Modelo internacional que desfiló en <strong>París</strong> y fue musa del legendario diseñador <strong>Paco Rabanne</strong>, se convirtió en artista de <strong>Sony Music</strong> — lanzando el sencillo <em>\"Don't You Want Love\"</em> y actuando por toda Europa — antes de trabajar con <strong>Fashion TV</strong> y establecerse en Miami.", "#about .about-text > p:nth-of-type(4)": "Hoy vierte esas décadas de experiencia — frente a la cámara, en la pasarela y en el escenario — en la próxima generación. Cuando Lea te entrena, aprendes de alguien que verdaderamente ha <strong>vivido</strong> la industria.", "#about .stat:nth-child(1) .stat-label": "Modelos Entrenadas", "#about .stat:nth-child(2) .stat-label": "Coaching Personal", "#about .stat:nth-child(3) .stat-label": "Ciudades · Miami y París", "#about .about-plate-cap": "Lámina I — La Directora", "#models .masthead .kicker": "Los Rostros", "#models .section-title": "Conoce a Nuestras <em>Modelos</em>", "#models .models-headrow .btn-primary": "Únete al Elenco &rarr;", ".board-caption span:first-child": "Láminas 01–15 · Los Rostros de WBM", ".models-note": "Un vistazo al talento que entrenamos y llevamos a castings en Miami y París. Sigue <a href=\"https://www.instagram.com/wbm.worldbestmodels/\" target=\"_blank\" rel=\"noopener\">@wbm.worldbestmodels</a> para lo último — o <a href=\"#contact\">únete al elenco</a>.", "#journey .masthead .kicker": "El Camino", "#journey .section-title": "Más Que una Agencia — <em>Una Misión Global</em>", "#journey .journey-mission > p:nth-of-type(1)": "<strong>Lea Kiss</strong> no fundó World Best Models solo para dirigir una agencia local. Su misión es más grande que Miami — está aquí para encontrar talento en bruto, desarrollarlo desde cero y poner a sus modelos frente a las agencias más poderosas del mundo.", "#journey .pull-quote": "Las entreno aquí en Miami, las llevo a París y las pongo frente a las personas que pueden cambiar sus vidas. <span>— Lea Kiss</span>", "#journey .journey-mission > p:nth-of-type(2)": "Desde el primer día, Lea entrena personalmente a cada modelo — postura, caminata, confianza, presencia. Cuando están listas, las lleva directamente a <strong>castings abiertos importantes</strong> de algunas de las agencias más reconocidas de la industria. Sus modelos no solo se presentan — llegan preparadas para ganar.", "#journey .journey-mission > p:nth-of-type(3)": "¿Y cuando una modelo firma? Lea no desaparece. Una vez firmada, <strong>está contigo en cada paso del camino</strong> — de tu primera reservación a las pasarelas más grandes del mundo. Tu éxito es su éxito, y trata a cada modelo como familia.", "#journey .agency-pill:nth-child(5)": "y Más", "#journey .tl-step:nth-child(1) .tl-title": "Entrena", "#journey .tl-step:nth-child(1) .tl-desc": "Lea te entrena personalmente en caminata de pasarela, postura, poses y la confianza para adueñarte de cada sala a la que entres.", "#journey .tl-step:nth-child(2) .tl-title": "Castings", "#journey .tl-step:nth-child(2) .tl-desc": "Cuando estés lista, Lea te lleva directamente a castings abiertos de élite — incluyendo agencias como New Icon y Select — aquí en Miami y en el extranjero.", "#journey .tl-step:nth-child(3) .tl-title": "Firma", "#journey .tl-step:nth-child(3) .tl-desc": "Cuando una agencia top te firma, <em>ellos</em> te conectan con sesiones de fotos, comp cards y trabajo editorial — y Lea sigue siendo tu mentora en todo el proceso.", "#journey .tl-step:nth-child(4) .tl-title": "Brilla", "#journey .tl-step:nth-child(4) .tl-desc": "Lea permanece a tu lado — guiando tu carrera desde las pasarelas de Miami hasta las capitales de la moda: París, Milán y Nueva York.", "#journey .mini-cta p": "¿Lista para dar tu primer paso en la pasarela?", "#journey .mini-cta .btn-primary": "Reserva una Sesión &rarr;", "#why .masthead .kicker": "El Código de la Casa", "#why .section-title": "¿Por Qué <em>World Best Models?</em>", "#why .why-card:nth-child(1) h3": "Atención Personal", "#why .why-card:nth-child(1) p": "Lea entrena personalmente a cada modelo. Aquí no eres un número — recibes coaching uno a uno de alguien que realmente se preocupa por tu crecimiento y tu éxito.", "#why .why-card:nth-child(2) h3": "Conexiones en Miami y París", "#why .why-card:nth-child(2) p": "Con raíces en dos capitales mundiales de la moda, conectamos a nuestras modelos con castings reales, semanas de la moda y eventos de la industria en Miami y París.", "#why .why-card:nth-child(3) h3": "Todos los Niveles", "#why .why-card:nth-child(3) p": "Ya sea que nunca hayas pisado una pasarela o busques llevar tu carrera al siguiente nivel, WBM tiene un programa hecho para donde estás ahora.", "#why .why-card:nth-child(4) h3": "Preparación Integral", "#why .why-card:nth-child(4) p": "Te preparamos para cada aspecto de la industria — de audiciones de casting a técnicas de pose, etiqueta profesional y todo lo demás.", "#why .why-card:nth-child(5) h3": "Portafolio Profesional", "#why .why-card:nth-child(5) p": "Sal con un portafolio profesional hecho por los mejores fotógrafos de Miami — el tipo de comp card que abre puertas y te hace inolvidable.", "#why .why-card:nth-child(6) h3": "Una Comunidad Real", "#why .why-card:nth-child(6) p": "WBM es una familia. Entrenarás junto a otras modelos ambiciosas, compartirán experiencias y construirás una red que se apoya mutuamente.", "#why .mini-cta p": "¿Convencida? Hablemos de tus metas.", "#why .mini-cta .btn-wa": "Chatea con Lea &rarr;", ".trust-label": "Lea lleva a sus modelos a castings de agencias como", ".trust-note": "Los castings son oportunidades reales y verificadas de la industria — no reservaciones garantizadas.", "#services .masthead .kicker": "Servicios", "#services .section-title": "Nuestros <em>Servicios</em>", "#services .models-headrow .btn-primary": "Reserva un Servicio &rarr;", "#services .service-card:nth-child(1) h3": "Entrenamiento de Pasarela", "#services .service-card:nth-child(1) p": "Domina la caminata que detiene el show. Lea entrena personalmente a cada modelo en postura, zancada, giros precisos y presencia escénica — para que cada pasarela se sienta tuya.", "#services .service-card:nth-child(1) .service-link": "Reservar &rarr;", "#services .service-card:nth-child(2) h3": "Coaching Profesional", "#services .service-card:nth-child(2) p": "Disponible en <strong>grupo</strong> o <strong>uno a uno</strong> — confianza, poses, etiqueta de la industria, presencia en redes y todo lo que necesitas para una carrera duradera. El precio varía según el formato.", "#services .service-card:nth-child(2) .service-link": "Reservar &rarr;", "#services .service-card:nth-child(3) h3": "Preparación para Castings", "#services .service-card:nth-child(3) p": "Pule cada detalle antes de que la sala te vea — vestuario, poses, tu presentación y la confianza para adueñarte de un casting abierto. <em>(Las sesiones editoriales y comp cards llegan después, cuando una agencia te firma.)</em>", "#services .service-card:nth-child(3) .service-link": "Prepárate &rarr;", "#services .service-card:nth-child(4) h3": "Castings", "#services .service-card:nth-child(4) p": "Abrimos puertas reales. Lea presenta a sus modelos a desfiles, campañas comerciales y oportunidades de casting en agencias del sur de Florida y más allá.", "#services .service-card:nth-child(4) .service-link": "Postúlate &rarr;", ".tracks .track:not(.feature) .track-name": "Práctica de Pasarela", ".tracks .track:not(.feature) p": "La caminata, postura, giros, presencia y preparación para castings — todo lo que necesitas para pisar una pasarela con confianza.", ".tracks .track.feature .track-name": "Paquete Completo <span>· COACHING Y CASTINGS</span>", ".tracks .track.feature p": "Todo lo de Práctica de Pasarela, más coaching de carrera 1:1 y presentaciones a castings reales con Lea a tu lado.", "#instagram .masthead .kicker": "El Feed", "#instagram .section-title": "Míranos en <em>Instagram</em>", "#instagram .ig-inner > p": "Sigue <strong style=\"color:#fff\">@wbm.worldbestmodels</strong> para momentos detrás de cámaras, destacados de sesiones, modelos en la mira, anuncios de castings e inspiración diaria directo desde Miami.", "#instagram .ig-sub": "Síguenos en Instagram", "#faq .masthead .kicker": "Notas", "#faq .section-title": "Preguntas <em>Frecuentes</em>", "#faq .faq-item:nth-child(1) .faq-qtext": "¿Quién puede aplicar?", "#faq .faq-item:nth-child(1) .faq-a p": "Todos son bienvenidos — <strong>todas las edades y niveles de experiencia</strong>, desde principiantes hasta modelos con trayectoria. No hay requisito estricto de estatura para empezar; Lea te encuentra donde estás y construye desde ahí. Si vas en serio con la pasarela, encajas.", "#faq .faq-item:nth-child(2) .faq-qtext": "¿Tengo que estar en Miami?", "#faq .faq-item:nth-child(2) .faq-a p": "WBM tiene base en <strong>Miami</strong> y <strong>París</strong>, así que el coaching es presencial en ambas ciudades. Si estás en otro lugar o de visita, escríbele a Lea — te dirá qué es posible y cómo encajan los castings entre Miami y París.", "#faq .faq-item:nth-child(3) .faq-qtext": "¿Cuánto cuesta?", "#faq .faq-item:nth-child(3) .faq-a p": "El coaching se ofrece en <strong>grupo</strong> o <strong>uno a uno</strong>, y el precio varía — las sesiones grupales son la forma más accesible de empezar; el 1:1 es totalmente personalizado. <strong>Escríbele a Lea para una cotización</strong> según el formato que quieras — te lo explica en una llamada rápida, sin presión.", "#faq .faq-item:nth-child(4) .faq-qtext": "¿Cómo funcionan los castings?", "#faq .faq-item:nth-child(4) .faq-a p": "Lea te entrena hasta que estés lista, y luego te presenta a <strong>castings abiertos reales</strong> de agencias como New Icon Models y Select. Son oportunidades genuinas y verificadas — no reservaciones garantizadas. Tu trabajo es estar preparada; Lea se asegura de que lo estés.", "#faq .faq-item:nth-child(5) .faq-qtext": "¿Qué pasa cuando me firman?", "#faq .faq-item:nth-child(5) .faq-a p": "Cuando una agencia te firma, <strong>ellos</strong> manejan tus reservaciones, sesiones de fotos, comp cards y comisión. Lea sigue en tu esquina como mentora — guiando tu carrera en cada paso, local e internacionalmente.", "#faq .faq-item:nth-child(6) .faq-qtext": "¿Qué pasa después de enviar el formulario?", "#faq .faq-item:nth-child(6) .faq-a p": "Tu formulario abre un mensaje de WhatsApp a Lea. Ella <strong>responde personalmente</strong> — normalmente en un día — para agendar una llamada rápida y sin presión donde trazarán tu plan. ¿Sin WhatsApp? Llama o envía un texto al <strong>(786) 568-9522</strong>.", "#submit .masthead .kicker": "Aplica", "#submit .section-title": "Envía Tus <em>Fotos</em>", ".submit-lead": "Para ser considerada para el elenco, envíale a Lea algunas fotos — ella revisa cada solicitud personalmente. Fotos recientes y naturales son perfectas; no necesitas una sesión profesional.", "#submit .guide-item:nth-child(1) h4": "Retrato", "#submit .guide-item:nth-child(1) p": "Una foto clara de tu rostro con luz natural — cabello recogido, maquillaje mínimo.", "#submit .guide-item:nth-child(2) h4": "Cuerpo Completo", "#submit .guide-item:nth-child(2) p": "De pies a cabeza con ropa ajustada para que se vean tus proporciones.", "#submit .guide-item:nth-child(3) h4": "Perfil y Caminata", "#submit .guide-item:nth-child(3) p": "Una vista de perfil — y un video corto caminando si lo tienes.", "#submit .btn-primary": "Envía Fotos por WhatsApp &rarr;", ".submit-note": "Toca el botón y adjunta tus fotos en el chat. ¿Prefieres Instagram? Escríbenos por DM a <a href=\"https://www.instagram.com/wbm.worldbestmodels/\" target=\"_blank\" rel=\"noopener\">@wbm.worldbestmodels</a>.", "#contact .masthead .kicker": "Cita", "#contact .section-title": "¿Lista para <em>Empezar?</em>", "#contact .contact-intro > p": "Completa el formulario y tu mensaje va directo a Lea por WhatsApp — la forma más rápida de recibir respuesta. Ella te contactará personalmente para hablar de cómo World Best Models puede lanzar tu carrera.", "#contact .contact-item:nth-child(1) .ci-label": "Teléfono y WhatsApp", "#contact .contact-item:nth-child(2) .ci-label": "Ubicación", "#contact .contact-item:nth-child(2) .ci-value": "Miami, FL y París, Francia", "label[for='fn']": "Nombre *", "label[for='ln']": "Apellido *", "label[for='ph']": "Teléfono / WhatsApp *", "label[for='age']": "Edad", "label[for='ht']": "Estatura", "label[for='wt']": "Peso", "label[for='svc']": "Interés *", "label[for='msg']": "Cuéntanos de Ti", "#svc option:nth-child(1)": "Selecciona una opción...", "#svc option:nth-child(2)": "Práctica de Pasarela", "#svc option:nth-child(3)": "Paquete Completo (Coaching y Castings)", "#svc option:nth-child(4)": "Ya firmada — mentoría", ".next-steps strong": "QUÉ SIGUE", ".next-steps li:nth-child(1)": "Tu formulario abre un mensaje de WhatsApp a Lea — la forma más rápida de contactarla.", ".next-steps li:nth-child(2)": "Lea responde personalmente, normalmente en un día, para agendar una llamada rápida sin presión.", ".next-steps li:nth-child(3)": "Juntas trazarán tu plan personalizado para llegar a la pasarela.", ".next-steps .fallback": "¿Sin WhatsApp? Llama o envía un texto al <a href=\"tel:+17865689522\">(786) 568-9522</a>.", ".fnote-txt": "Enviar abre WhatsApp con tu mensaje ya escrito — Lea te responde directamente.", ".form-submit": "__KEEP_SVG__Enviar por WhatsApp", ".footer-colophon": "<b>World Best Models</b> · Edición Atelier · Miami y París · Est. 2026 · Dirigida por <b>Lea Kiss</b>", ".footer-links li:nth-child(2) a": "Los Rostros", ".footer-links li:nth-child(3) a": "Servicios", ".footer-links li:nth-child(4) a": "Notas", ".footer-links li:nth-child(5) a": "Reservar", ".footer-bottom p:first-child": "World Best Models — fundada y dirigida por Lea Kiss. © 2026. Todos los derechos reservados.", ".footer-bottom p:last-child": "Con base en <span>Miami y París</span>", ".mobile-cta .mc-book": "Reserva una Sesión", ".wa-float-tooltip": "Chatea con Lea"};
+    const I18N_PH = {"fn": "Tu nombre", "ln": "Tu apellido", "age": "ej. 19", "ht": "ej. 5'9\"", "wt": "ej. 130 lbs", "msg": "¿Experiencia? ¿Metas? ¿Preguntas? Nos encantaría saber..."};
+    function toggleLang() {
+      const toES = CUR_LANG === 'en';
+      CUR_LANG = toES ? 'es' : 'en';
+      document.documentElement.lang = CUR_LANG;
+      document.getElementById('langBtn').textContent = toES ? 'EN' : 'ES';
+      for (const sel in I18N_ES) {
+        document.querySelectorAll(sel).forEach(el => {
+          if (toES) {
+            if (!el.dataset.en) el.dataset.en = el.innerHTML;
+            const es = I18N_ES[sel];
+            if (es.indexOf('__KEEP_SVG__') === 0) {
+              const svg = el.querySelector('svg');
+              el.innerHTML = '';
+              if (svg) el.appendChild(svg);
+              el.appendChild(document.createTextNode(' ' + es.replace('__KEEP_SVG__','')));
+            } else {
+              el.innerHTML = es;
+            }
+          } else if (el.dataset.en) {
+            el.innerHTML = el.dataset.en;
+          }
+        });
+      }
+      for (const id in I18N_PH) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        if (toES) { if (!el.dataset.enph) el.dataset.enph = el.placeholder; el.placeholder = I18N_PH[id]; }
+        else if (el.dataset.enph) el.placeholder = el.dataset.enph;
+      }
+      try { localStorage.setItem('wbm-lang', CUR_LANG); } catch(e) {}
+      if (document.getElementById('lightbox').classList.contains('open')) lbFolio();
+    }
+    try { if (localStorage.getItem('wbm-lang') === 'es') toggleLang(); } catch(e) {}
 
     // ── WHATSAPP FORM ──
     function sendToWhatsApp(e) {
