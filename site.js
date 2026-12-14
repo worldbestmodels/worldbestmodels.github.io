@@ -115,22 +115,28 @@ const previous = $('#models .prev');
 const next = $('#models .next');
 const dialog = $('#portfolio');
 const albums = new Map();
-for (const tile of tiles) {
-  const id = tile.dataset.model;
+for (const tile of [...tiles, ...$$('[data-collection]')]) {
+  const model = tile.dataset.model;
+  const id = model || tile.dataset.collection;
   const shots = tile.dataset.photos.split(',').map(Number);
-  albums.set(id, shots);
+  albums.set(id, {
+    tile, shots, model,
+    hash: model ? '#model-' + id : '#lookbook-' + id,
+    image: n => model ? photo(id, n) : 'lookbook/' + id + '-' + n + '.jpg'
+  });
   tile.setAttribute('aria-haspopup', 'dialog');
+  tile.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openAlbum(id, shots[0]);
+  });
+  if (!model) continue;
   const number = document.createElement('span');
   number.className = 'album-number';
   number.setAttribute('aria-hidden', 'true');
   number.textContent = id;
   number.append($('.small .external').cloneNode(true));
   tile.append(number);
-  tile.addEventListener('click', event => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    openAlbum(id, 1);
-  });
 }
 function updateBoard() {
   const all = roster.classList.contains('all');
@@ -201,7 +207,7 @@ function syncMotion() {
     stop(preview);
     preview.remove();
   }
-  if (enabled && dialog.open && currentShots[frame] === 1) playPortrait(living, currentId);
+  if (enabled && dialog.open && album.model && album.shots[frame] === 1) playPortrait(living, album.model);
   else stop(living);
 }
 $('#motion').onclick = $('#play').onclick = () => {
@@ -233,25 +239,24 @@ for (const tile of tiles) {
 }
 
 // Each dialog session owns one immutable list of frame numbers.
-let currentShots = [], currentId, frame;
+let album, frame;
 const thumbs = $('.thumbnails');
 function openAlbum(id, number) {
-  if (location.hash !== '#model-' + id) {
-    history.pushState({portfolio: true}, '', '#model-' + id);
+  album = albums.get(id);
+  if (location.hash !== album.hash) {
+    history.pushState({portfolio: true}, '', album.hash);
   }
-  currentId = id;
-  currentShots = albums.get(id);
   activeTile = null;
-  $('#album-title').textContent = 'WBM / ' + id;
+  $('#album-title').textContent = album.model ? 'WBM / ' + id : $('.collection-title', album.tile).textContent;
   $('#copy-result').textContent = '';
-  const single = currentShots.length === 1;
+  const single = album.shots.length === 1;
   $('.prev', stage).hidden = $('.next', stage).hidden = thumbs.hidden = single;
   thumbs.replaceChildren();
   if (!single) {
-    currentShots.forEach((n, index) => {
+    album.shots.forEach((n, index) => {
       const button = document.createElement('button');
       const image = new Image();
-      image.src = photo(id, n);
+      image.src = album.image(n);
       image.alt = t('Photo ', 'Foto ') + (index + 1);
       button.append(image);
       button.onclick = () => showFrame(index);
@@ -259,26 +264,27 @@ function openAlbum(id, number) {
     });
   }
   if (!dialog.open) dialog.showModal();
-  showFrame(currentShots.indexOf(number));
+  showFrame(album.shots.indexOf(number));
 }
 function showFrame(index) {
-  frame = (index + currentShots.length) % currentShots.length;
-  const number = currentShots[frame];
-  still.src = photo(currentId, number);
-  still.alt = 'WBM ' + currentId + t(' — photo ', ' — foto ') + (frame + 1);
-  $('#play').hidden = number !== 1;
+  const count = album.shots.length;
+  frame = (index + count) % count;
+  const number = album.shots[frame];
+  still.src = album.image(number);
+  still.alt = $('#album-title').textContent + t(' — photo ', ' — foto ') + (frame + 1);
+  $('#play').hidden = !album.model || number !== 1;
   $$('.thumbnails button').forEach((button, i) => {
     button.setAttribute('aria-current', i === frame);
   });
-  $('.count').textContent = two(frame + 1) + ' / ' + two(currentShots.length);
+  $('.count').textContent = two(frame + 1) + ' / ' + two(count);
   syncMotion();
 }
 $('#close').onclick = () => dialog.close();
 dialog.addEventListener('close', () => {
   syncMotion();
-  if (dialog.open || location.hash !== '#model-' + currentId) return;
+  if (dialog.open || location.hash !== album.hash) return;
   if (history.state?.portfolio) history.back();
-  else history.replaceState(null, '', '#models');
+  else history.replaceState(null, '', album.model ? '#models' : '#lookbook');
 });
 $('.prev', stage).onclick = () => showFrame(frame - 1);
 $('.next', stage).onclick = () => showFrame(frame + 1);
@@ -290,22 +296,23 @@ swipe(stage, delta => showFrame(frame + delta));
 
 // A shared URL opens the album over the board. Back also closes an in-page visit.
 function followPortfolio() {
-  const id = location.hash.match(/^#model-(\d{2})$/)?.[1];
-  if (!albums.has(id)) {
+  const id = location.hash.split('-')[1];
+  const target = albums.get(id);
+  if (!target || target.hash !== location.hash) {
     if (dialog.open) dialog.close();
     return;
   }
   if (!history.state?.portfolio) {
-    const tile = $(`[data-model="${id}"]`);
+    const tile = target.tile;
     tile.scrollIntoView({behavior:'instant', block:'center', inline:'center'});
     tile.focus({preventScroll:true});
   }
-  openAlbum(id, 1);
+  openAlbum(id, target.shots[0]);
 }
 window.addEventListener('hashchange', followPortfolio);
 let copyTimer;
 $('#share').onclick = async () => {
-  const url = new URL('#model-' + currentId, location.href);
+  const url = new URL(album.hash, location.href);
   url.search = '';
   try {
     await navigator.clipboard.writeText(url.href);
@@ -324,7 +331,7 @@ function translate() {
   translations.forEach(apply => apply());
   tiles.forEach(tile => {
     const id = tile.dataset.model;
-    const count = albums.get(id).length;
+    const count = albums.get(id).shots.length;
     tile.setAttribute('aria-label', t('Open portfolio ', 'Abrir portafolio ') + id + ', ' +
       count + t(' photo', ' foto') + (count === 1 ? '' : 's'));
   });

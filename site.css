@@ -153,6 +153,39 @@ h1 em {animation:title-in .9s var(--ease)}
 :is(#motion,#play) i::after {content:"";display:block;width:14px;height:14px;border-radius:50%;background:white;transition:translate .25s}
 :is(#motion,#play)[aria-pressed=true] i::after {translate:14px 0}
 
+/* Color collections, distinct from the monochrome model roster */
+#lookbook {padding-bottom:clamp(58px,6vw,110px)}
+#lookbook .wrap {border-top:1px solid #15151538;padding-top:clamp(38px,4.5vw,80px)}
+#lookbook h2 {margin:0 0 clamp(24px,3vw,42px)}
+.collections {
+  display:grid;
+  grid-template-columns:.84fr 1fr 1.35fr;
+  gap:clamp(10px,1.2vw,24px)
+}
+.collections a {
+  position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:end;
+  overflow:hidden;min-height:clamp(310px,33vw,600px);padding:clamp(18px,2vw,34px);
+  color:white;background:#262326;cursor:zoom-in
+}
+.collections img,.collections a::after {position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.collections img {object-fit:cover;object-position:center 15%;transition:transform .7s var(--ease)}
+.collections a:last-child img {object-position:38% 32%}
+.collections a::after {content:"";background:linear-gradient(transparent 45%,#0003 62%,#000c)}
+.collection-title {font:400 clamp(40px,4.1vw,78px)/1.12 var(--serif);letter-spacing:-.025em}
+.photo-count {margin-top:8px;text-transform:uppercase;letter-spacing:.15em;font-size:11px;font-weight:600}
+.collections .icon {position:absolute;bottom:clamp(18px,2vw,34px);right:clamp(18px,2vw,34px);width:24px;height:24px}
+@media (hover:hover) {
+  .collections a:hover img {transform:scale(1.045)}
+}
+@media (max-width:740px) {
+  .collections {grid-template-columns:repeat(2,1fr)}
+  .collections a {padding:16px;min-height:0;aspect-ratio:2/3}
+  .collections a:last-child {grid-column:1/-1;aspect-ratio:1.65}
+  .collection-title {font-size:clamp(30px,8.6vw,48px)}
+  .photo-count {font-size:10px;margin-top:5px}
+  .collections .icon {width:18px;height:18px;bottom:15px;right:14px}
+}
+
 /* Coaching and director */
 .service-top p {max-width:43ch}
 .tracks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3vw}
