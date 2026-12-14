@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>World Best Models | Miami &amp; Paris Modeling Agency | Lea Kiss</title>
-  <meta name="description" content="Modeling coaching with Lea Kiss, based in Miami & Paris — runway training, casting prep & career mentorship. Train, cast globally, and get signed with top agencies. All levels welcome." />
+  <meta name="description" content="Learn to walk the runway with Lea Kiss in Miami and Paris. Explore our models, compare group and private coaching, and ask about upcoming castings." />
   <meta name="keywords" content="modeling agency miami, runway training miami, lea kiss, world best models, model coaching miami, castings miami, runway classes miami, model mentorship" />
   <link rel="canonical" href="https://worldbestmodels.github.io/" />
 
   <!-- Open Graph / social sharing -->
   <meta property="og:title" content="World Best Models | Miami &amp; Paris Modeling Agency" />
-  <meta property="og:description" content="Runway training, casting prep & mentorship with Lea Kiss. Train in Miami, cast globally, rise with Lea." />
+  <meta property="og:description" content="Runway training, casting prep & mentorship with Lea Kiss. Group and private coaching in Miami and Paris." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://worldbestmodels.github.io/" />
   <meta property="og:image" content="https://worldbestmodels.github.io/og-image.png" />
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="World Best Models" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="World Best Models | Miami &amp; Paris Modeling Agency" />
-  <meta name="twitter:description" content="Runway training, casting prep & mentorship with Lea Kiss. Train in Miami, cast globally, rise with Lea." />
+  <meta name="twitter:description" content="Runway training, casting prep & mentorship with Lea Kiss. Group and private coaching in Miami and Paris." />
   <meta name="twitter:image" content="https://worldbestmodels.github.io/og-image.png" />
 
   <!-- Favicons -->
@@ -28,19 +28,19 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-  <meta name="theme-color" content="#E8386D" />
+  <meta name="theme-color" content="#101010" />
+  <link rel="preload" as="image" href="models/model-08-2.jpg" />
+  <link rel="preload" as="font" href="fonts/instrument-serif-latin-400-normal.woff2" type="font/woff2" crossorigin />
+  <link rel="preload" as="font" href="fonts/instrument-serif-latin-400-italic.woff2" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="site.css" />
+  <script defer src="site.js"></script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Structured data: helps Google show WBM as a Miami local business -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "World Best Models",
-    "description": "Miami modeling agency offering runway training, casting prep, and career mentorship, directed by Lea Kiss.",
+    "description": "Miami and Paris modeling agency offering runway training, casting prep, and career mentorship, directed by Lea Kiss.",
     "image": "https://worldbestmodels.github.io/og-image.png",
     "url": "https://worldbestmodels.github.io/",
     "telephone": "+1-786-568-9522",
@@ -59,1628 +59,282 @@
   }
   </script>
 
-  <style>
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-    :root {
-      --pink:        #E8386D;
-      --pink-2:      #CC2B5A;
-      --pink-light:  #F472A0;
-      --pink-text:   #FF6B97;
-      --gold:        #CC2B5A;
-      --gold-mid:    rgba(204,43,90,0.55);
-      --gold-line:   rgba(204,43,90,0.28);
-      --gold-soft:   rgba(204,43,90,0.10);
-      --dark:        #0A0809;
-      --charcoal:    #141014;
-      --card:        #19141A;
-      --white:       #FFFFFF;
-      --muted:       rgba(255,255,255,0.60);
-      --serif: 'Fraunces', Georgia, serif;
-      --sans: 'Inter Tight', system-ui, sans-serif;
-    }
-
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--sans);
-      background: var(--dark);
-      color: var(--white);
-      overflow-x: hidden;
-      font-optical-sizing: auto;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* film grain overlay (site-wide, very faint) */
-    body::after {
-      content: '';
-      position: fixed; inset: 0;
-      pointer-events: none; z-index: 400;
-      opacity: 0.05; /* plain alpha — a full-viewport blend layer is costly on low-end phones */
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-
-    ::selection { background: var(--pink); color: #fff; }
-
-    /* ─── PAGE LOADER (animated intro) ─── */
-    #loader {
-      position: fixed; inset: 0; z-index: 9999; cursor: pointer; overflow: hidden;
-      background: #0A0809 url('loader-poster.jpg') center/cover no-repeat;
-      display: flex; align-items: center; justify-content: center;
-      transition: opacity 0.8s ease, visibility 0.8s ease;
-    }
-    #loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
-    .loader-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
-    .loader-veil { position: absolute; inset: 0; z-index: 1; background: radial-gradient(ellipse at center, rgba(10,8,9,0.30), rgba(10,8,9,0.80)); }
-    .loader-inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
-    .loader-logo { animation: loaderLogoIn 1s cubic-bezier(.16,1,.3,1) both; }
-    @keyframes loaderLogoIn { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
-    .loader-title {
-      font-family: var(--serif); font-weight: 600; font-size: clamp(1.7rem, 5.5vw, 2.8rem); color: #fff; letter-spacing: 0.01em;
-      position: relative; clip-path: inset(0 100% 0 0); animation: loaderTitleWipe 1.1s 0.35s cubic-bezier(.16,1,.3,1) forwards;
-    }
-    .loader-title em { font-style: italic; color: var(--pink-light); }
-    .loader-title::after {
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,0.6) 50%, transparent 65%);
-      transform: translateX(-130%); animation: loaderShimmer 1.5s 1.2s ease-in-out;
-    }
-    @keyframes loaderTitleWipe { to { clip-path: inset(0 0 0 0); } }
-    @keyframes loaderShimmer { to { transform: translateX(130%); } }
-    .loader-bar-wrap { width: 160px; height: 2px; background: rgba(255,255,255,0.10); overflow: hidden; }
-    .loader-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--pink-2), var(--pink-light)); animation: loaderFill 2.4s ease forwards; }
-    @keyframes loaderFill { from { width: 0%; } to { width: 100%; } }
-    .loader-sub { font-size: 0.56rem; font-weight: 600; letter-spacing: 0.4em; text-transform: uppercase; color: var(--pink-light); opacity: 0; animation: loaderSubIn 0.8s 1.2s forwards; }
-    @keyframes loaderSubIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-
-    /* ─── SPARKLE CURSOR ─── */
-    .sparkle { position: fixed; pointer-events: none; z-index: 9998; border-radius: 50%; animation: sparkleFade 0.7s ease forwards; }
-    @keyframes sparkleFade { 0% { transform: scale(1) translateY(0); opacity: 1; } 100% { transform: scale(0) translateY(-18px); opacity: 0; } }
-
-    /* ─── SKIP LINK ─── */
-    .skip-link { position: absolute; left: -999px; top: 0; z-index: 10000; background: var(--pink); color: #fff; padding: 0.8rem 1.4rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; }
-    .skip-link:focus { left: 0; }
-
-    /* ─── SHARED EDITORIAL PRIMITIVES ─── */
-    .rule {
-      height: 1px; width: 100%;
-      background: linear-gradient(90deg, var(--gold-mid), var(--gold-line) 60%, transparent);
-      transform-origin: left; display: block;
-    }
-    .masthead {
-      display: flex; align-items: center; gap: 1.1rem;
-      margin-bottom: 2.6rem;
-    }
-    .folio-num {
-      font-family: var(--serif); font-variant-numeric: tabular-nums;
-      font-size: 0.95rem; font-weight: 500; letter-spacing: 0.05em;
-      color: var(--gold); flex-shrink: 0;
-    }
-    .kicker {
-      font-size: 0.62rem; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase;
-      color: var(--gold); flex-shrink: 0; white-space: nowrap;
-    }
-    .masthead .rule { flex: 1; }
-    .masthead.center { justify-content: center; text-align: center; }
-    .masthead.center .rule { display: none; }
-
-    .section-title {
-      font-family: var(--serif);
-      font-size: clamp(2.1rem, 5vw, 3.6rem);
-      font-weight: 600; line-height: 1.05; letter-spacing: -0.01em;
-      margin-bottom: 1.4rem;
-    }
-    .section-title em { font-style: italic; color: var(--pink-light); }
-
-    section { padding: 7rem 2rem; position: relative; }
-    .seam { border-top: 1px solid var(--gold-line); }
-
-    /* reveal: developing-film clip wipe */
-    .reveal {
-      opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(20px);
-      transition: opacity 0.9s cubic-bezier(.16,1,.3,1), clip-path 0.9s cubic-bezier(.16,1,.3,1), transform 0.9s cubic-bezier(.16,1,.3,1);
-    }
-    .reveal.visible { opacity: 1; clip-path: inset(0 0 0 0); transform: none; }
-    .reveal-delay-1 { transition-delay: 0.10s; }
-    .reveal-delay-2 { transition-delay: 0.20s; }
-    .reveal-delay-3 { transition-delay: 0.30s; }
-    .rule.reveal { clip-path: none; transform: scaleX(0); transition: transform 0.9s cubic-bezier(.16,1,.3,1); opacity: 1; }
-    .rule.reveal.visible { transform: scaleX(1); }
-
-    /* ─── BUTTONS ─── */
-    .btn-primary {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 1rem 2.3rem; background: linear-gradient(135deg, var(--pink), var(--pink-2));
-      color: #fff; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
-      text-decoration: none; border-radius: 1px; box-shadow: inset 0 0 0 1px var(--gold-mid);
-      transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
-    }
-    .btn-primary:hover { transform: translateY(-2px); background: var(--dark); box-shadow: inset 0 0 0 1px var(--gold), 0 10px 30px rgba(232,56,109,0.25); }
-    .btn-wa {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      padding: 1rem 1.9rem; background: transparent; border: 1px solid var(--gold-mid); color: #fff;
-      font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; text-decoration: none; border-radius: 1px;
-      transition: border-color 0.3s, background 0.3s, transform 0.3s;
-    }
-    .btn-wa:hover { border-color: var(--gold); background: rgba(204,43,90,0.06); transform: translateY(-2px); }
-
-    a:focus-visible, button:focus-visible {
-      outline: 2px solid var(--gold); outline-offset: 3px;
-    }
-
-    /* ─── NAV ─── */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 1.1rem 3rem; transition: background 0.4s, padding 0.4s, border-color 0.4s;
-      border-bottom: 1px solid transparent;
-    }
-    nav.scrolled { background: rgba(10,8,9,0.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--gold-line); padding: 0.7rem 3rem; }
-    .nav-logo { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
-    .nav-logo svg { height: 50px; width: 50px; transition: transform 0.3s; }
-    .nav-logo:hover svg { transform: scale(1.06); }
-    .nav-links { display: flex; align-items: center; gap: 2.3rem; list-style: none; }
-    .nav-links a {
-      font-size: 0.66rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase;
-      color: rgba(255,255,255,0.7); text-decoration: none; position: relative; padding-bottom: 3px;
-      background-image: linear-gradient(var(--gold), var(--gold)); background-repeat: no-repeat;
-      background-position: left bottom; background-size: 0% 1px; transition: color 0.25s, background-size 0.3s;
-    }
-    .nav-links a:hover { color: #fff; background-size: 100% 1px; }
-    .nav-cta { color: var(--gold) !important; }
-    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 201; width: 44px; height: 44px; align-items: center; justify-content: center; }
-    .hamburger span { display: block; width: 22px; height: 1.5px; background: #fff; transition: 0.3s; }
-    .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-    .hamburger.open span:nth-child(2) { opacity: 0; }
-    .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-    /* ─── HERO / COVER ─── */
-    #hero { min-height: 100svh; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #0A0809 url('hero-poster.jpg') center/cover no-repeat; }
-    .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
-    .hero-veil { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10,8,9,0.55) 0%, rgba(10,8,9,0.62) 55%, rgba(10,8,9,0.85) 100%); }
-    .hero-canvas { position: absolute; inset: 0; z-index: 1; background: radial-gradient(ellipse 90% 60% at 50% -5%, rgba(232,56,109,0.18), transparent 60%), radial-gradient(ellipse 70% 50% at 50% 110%, rgba(204,43,90,0.10), transparent 60%); animation: bgPulse 14s ease-in-out infinite alternate; pointer-events: none; }
-    @keyframes bgPulse { from { opacity: 0.85; } to { opacity: 1; } }
-    .hero-frame-l, .hero-frame-r { position: absolute; top: 0; bottom: 0; width: 1px; z-index: 2; background: linear-gradient(transparent, var(--gold-mid) 30%, var(--gold-mid) 70%, transparent); }
-    .hero-frame-l { left: 5vw; } .hero-frame-r { right: 5vw; }
-    .hero-masthead { position: absolute; top: 6.5rem; left: 5vw; right: 5vw; z-index: 2; display: flex; justify-content: space-between; align-items: flex-start; }
-    .hero-mast-left { text-align: left; }
-    .hero-mast-left .ml-rule { width: 46px; height: 1px; background: var(--gold-mid); margin-bottom: 0.7rem; }
-    .hero-mast-left .ml-title { font-size: 0.6rem; letter-spacing: 0.34em; text-transform: uppercase; color: rgba(255,255,255,0.75); }
-    .hero-mast-left .ml-issue { font-family: var(--serif); font-style: italic; font-size: 0.72rem; color: var(--gold); margin-top: 0.25rem; }
-    .hero-mast-right { writing-mode: vertical-rl; font-size: 0.58rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold); border-right: 1px solid var(--gold-mid); padding-right: 0.5rem; }
-
-    .hero-content { position: relative; z-index: 2; max-width: 1000px; padding: 2rem; }
-    .hero-title { font-family: var(--serif); font-weight: 900; line-height: 0.9; letter-spacing: -0.02em; margin-bottom: 1.4rem; }
-    .hero-title span { display: block; font-size: clamp(3.4rem, 11vw, 9rem); }
-    .hero-title .line-plain { color: #fff; }
-    .hero-title .line-pink { font-style: italic; background: linear-gradient(105deg, var(--pink) 0%, var(--pink-light) 45%, var(--gold) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .hero-underrule { width: min(420px, 70%); height: 1px; background: linear-gradient(90deg, transparent, var(--gold-mid), transparent); margin: 0 auto 1.8rem; }
-    .hero-sub { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.05rem, 2.4vw, 1.45rem); color: rgba(255,255,255,0.78); max-width: 38ch; margin: 0 auto 0.9rem; display: flex; align-items: center; justify-content: center; gap: 0.8rem; }
-    .hero-sub::before, .hero-sub::after { content: '✦'; color: var(--gold); font-size: 0.7em; }
-    .hero-support { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(244,114,160,0.85); margin-bottom: 2.6rem; }
-    .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-    .hero-scroll { position: absolute; bottom: 2.2rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.7rem; }
-    .hero-scroll .sc-rule { width: 1px; height: 46px; background: linear-gradient(var(--gold-mid), transparent); }
-    .hero-scroll span { font-size: 0.56rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,255,255,0.4); }
-
-    /* hero entrance wipe */
-    .hero-line-anim { opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(10px); animation: wipeUp 0.9s cubic-bezier(.16,1,.3,1) forwards; }
-    @keyframes wipeUp { to { opacity: 1; clip-path: inset(0 0 0 0); transform: none; } }
-    .d1 { animation-delay: 0.15s; } .d2 { animation-delay: 0.30s; } .d3 { animation-delay: 0.45s; } .d4 { animation-delay: 0.60s; } .d5 { animation-delay: 0.75s; }
-
-    /* ─── INTRODUCTION ─── */
-    #intro { background: var(--dark); text-align: center; }
-    .intro-inner { max-width: 1000px; margin: 0 auto; }
-    .intro-statement { font-family: var(--serif); font-weight: 400; font-size: clamp(1.7rem, 4vw, 3rem); line-height: 1.3; color: #fff; }
-    .intro-statement strong { font-weight: 600; }
-    .intro-statement em { font-style: italic; color: var(--pink-light); }
-    .intro-sub { font-size: 0.98rem; line-height: 1.8; color: var(--muted); margin-top: 1.5rem; max-width: 56ch; margin-left: auto; margin-right: auto; }
-    .intro-houses { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0.7rem 1.9rem; margin-top: 2.6rem; padding-top: 2.2rem; border-top: 1px solid var(--gold-line); }
-    .intro-houses .lbl { width: 100%; font-family: var(--sans); font-size: 0.6rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
-    .intro-houses span:not(.lbl) { font-family: var(--serif); font-size: clamp(1.05rem, 2.2vw, 1.6rem); letter-spacing: 0.05em; text-transform: uppercase; color: rgba(255,255,255,0.85); transition: color 0.3s; }
-    .intro-houses span:not(.lbl):hover { color: var(--pink-light); }
-    .intro-houses span.amp { font-style: italic; text-transform: none; letter-spacing: 0; color: var(--pink-light); font-size: clamp(0.95rem, 1.6vw, 1.15rem); }
-    .intro-houses span.amp:hover { color: var(--pink-light); }
-
-    /* ─── MARQUEE ─── */
-    .marquee-wrap { overflow: hidden; border-top: 1px solid var(--gold-line); border-bottom: 1px solid var(--gold-line); padding: 0.85rem 0; background: rgba(204,43,90,0.02); }
-    .marquee-track { display: inline-flex; white-space: nowrap; animation: marquee 38s linear infinite; }
-    .marquee-wrap:hover .marquee-track { animation-play-state: paused; }
-    .marquee-wrap.reverse .marquee-track { animation-direction: reverse; }
-    .marquee-track span { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,255,255,0.45); padding: 0 1.6rem; }
-    .marquee-track .sep { color: var(--gold); padding: 0; }
-    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-    /* ─── ABOUT / 01 ATELIER ─── */
-    #about { background: var(--charcoal); }
-    .about-inner { max-width: 1180px; margin: 0 auto; }
-    .about-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 4.5rem; align-items: start; }
-    .about-visual { position: relative; position: sticky; top: 7rem; }
-    .about-frame { width: 100%; aspect-ratio: 3/4; background: linear-gradient(150deg, rgba(232,56,109,0.10), rgba(204,43,90,0.05)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.4rem; position: relative; }
-    .about-frame::before, .about-frame::after { content: ''; position: absolute; width: 42px; height: 42px; border: 1px solid var(--gold-mid); }
-    .about-frame::before { top: 14px; left: 14px; border-width: 1px 0 0 1px; }
-    .about-frame::after { bottom: 14px; right: 14px; border-width: 0 1px 1px 0; }
-    .about-monogram { font-family: var(--serif); font-size: 6rem; font-style: italic; font-weight: 900; background: linear-gradient(135deg, var(--pink), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; }
-    .about-plate-cap { font-size: 0.58rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); }
-    .about-text p { font-size: 0.98rem; line-height: 1.95; color: var(--muted); margin-bottom: 1.3rem; }
-    .about-text p strong { color: #fff; font-weight: 600; }
-    .about-text .lead { text-align: justify; hyphens: auto; }
-    .about-text .lead::first-letter { font-family: var(--serif); float: left; font-size: 4em; line-height: 0.72; padding: 0.08em 0.12em 0 0; color: var(--gold); font-weight: 600; }
-    .pull-quote { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.3rem, 2.6vw, 1.85rem); line-height: 1.4; color: #fff; margin: 2.2rem 0; padding-left: 2.4rem; position: relative; }
-    .pull-quote::before { content: '\201C'; position: absolute; left: 0; top: -0.1em; font-size: 3.2rem; color: var(--gold); line-height: 1; }
-    .pull-quote span { display: block; font-style: normal; font-family: var(--sans); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-top: 0.8rem; }
-    .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 2.4rem; border-top: 1px solid var(--gold-line); padding-top: 1.8rem; }
-    .stat { padding: 0 1.2rem; }
-    .stat + .stat { border-left: 1px solid var(--gold-line); }
-    .stat-num { font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 2.1rem; font-weight: 600; color: var(--pink-light); line-height: 1; }
-    .stat-label { font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-top: 0.4rem; }
-
-    /* ─── MODELS / 02 THE FACES ─── */
-    #models { background: var(--dark); }
-    .models-inner { max-width: 1180px; margin: 0 auto; }
-    .models-headrow { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1.2rem; margin-bottom: 1.6rem; }
-    .board-caption { display: flex; align-items: center; justify-content: space-between; font-size: 0.58rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; }
-    .board-caption .ledger { font-family: var(--serif); font-variant-numeric: tabular-nums; }
-    .gallery-frame { border: 1px solid var(--gold-line); padding: 10px; position: relative; }
-    .gallery-frame::before, .gallery-frame::after { content: ''; position: absolute; width: 16px; height: 16px; border: 1px solid var(--gold); }
-    .gallery-frame::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
-    .gallery-frame::after { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; }
-    /* ─ MOVING LOOKBOOK REEL ─ */
-    .reel {
-      display: flex; flex-direction: column; gap: 12px; overflow: hidden;
-      -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-      mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-    }
-    .reel-row { display: flex; overflow: hidden; }
-    .reel-track { display: flex; gap: 12px; width: max-content; animation: reelScroll 80s linear infinite; will-change: transform; }
-    .reel-row.rev .reel-track { animation-direction: reverse; animation-duration: 70s; }
-    .reel-row:hover .reel-track { animation-play-state: paused; }
-    @keyframes reelScroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-    .reel-item {
-      flex: 0 0 auto; height: clamp(220px, 31vw, 340px); aspect-ratio: 3/4;
-      padding: 0; border: none; background: var(--card); cursor: pointer; position: relative; overflow: hidden;
-    }
-    .reel-item img {
-      width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;
-      filter: grayscale(0.55) brightness(0.82); transition: transform 0.6s ease, filter 0.5s ease;
-    }
-    .reel-item::after { content: ''; position: absolute; inset: 0; border: 0 solid var(--pink); opacity: 0; transition: opacity 0.35s, border-width 0.35s; pointer-events: none; }
-    @media (hover: hover) {
-      .reel-item:hover img { transform: scale(1.07); filter: none; }
-      .reel-item:hover::after { opacity: 1; border-width: 2px; }
-    }
-    .models-note { margin-top: 1.8rem; text-align: center; font-size: 0.8rem; color: var(--muted); }
-    .models-note a { color: var(--pink-text); text-decoration: none; }
-
-    /* ─── JOURNEY / 03 THE PASSAGE ─── */
-    #journey { background: var(--charcoal); }
-    .journey-inner { max-width: 1180px; margin: 0 auto; }
-    .journey-top { display: grid; grid-template-columns: 1fr 0.85fr; gap: 4rem; align-items: center; margin-bottom: 4.5rem; }
-    .journey-mission p { font-size: 0.96rem; line-height: 1.95; color: var(--muted); margin-bottom: 1.2rem; }
-    .journey-mission p strong { color: #fff; }
-    .journey-route { position: relative; aspect-ratio: 1/0.8; display: flex; align-items: center; justify-content: center; }
-    .journey-route svg { width: 100%; height: 100%; overflow: visible; }
-    .route-arc { fill: none; stroke: var(--gold-mid); stroke-width: 1; stroke-dasharray: 4 4; }
-    .route-dot { fill: var(--pink); }
-    .route-label { font-family: var(--sans); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; fill: #fff; }
-    .agency-pill { display: inline-block; padding: 0.4rem 1rem; border: 1px solid var(--gold-line); border-radius: 40px; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin: 0.35rem 0.35rem 0 0; }
-    .journey-agencies { margin-top: 1.6rem; }
-    .timeline { display: grid; grid-template-columns: repeat(4, 1fr); position: relative; gap: 0; }
-    .timeline::before { content: ''; position: absolute; top: 28px; left: 8%; right: 8%; height: 1px; background: linear-gradient(90deg, var(--gold), var(--gold-line)); }
-    .tl-step { text-align: center; padding: 0 1rem; position: relative; }
-    .tl-num { font-family: var(--serif); font-size: 1.7rem; color: var(--gold); background: var(--charcoal); display: inline-block; padding: 0 0.6rem; position: relative; z-index: 1; margin-bottom: 1.2rem; }
-    .tl-title { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; margin-bottom: 0.6rem; }
-    .tl-desc { font-size: 0.82rem; line-height: 1.75; color: var(--muted); }
-    .mini-cta { text-align: center; margin-top: 3.5rem; }
-    .mini-cta p { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: rgba(255,255,255,0.8); margin-bottom: 1.2rem; }
-
-    /* ─── WHY / 04 HOUSE CODE ─── */
-    #why { background: var(--dark); }
-    .why-inner { max-width: 1180px; margin: 0 auto; }
-    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--gold-line); border: 1px solid var(--gold-line); }
-    .why-card { background: var(--dark); padding: 2.6rem 2rem; transition: background 0.35s; }
-    .why-card:hover { background: var(--charcoal); }
-    .why-entry-num { font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 0.7rem; color: var(--gold); letter-spacing: 0.1em; }
-    .why-card .ic { display: block; width: 30px; height: 30px; margin: 1rem 0 1.2rem; }
-    .why-card .ic svg { width: 100%; height: 100%; stroke: var(--gold); fill: none; stroke-width: 1.4; }
-    .why-card h3 { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; margin-bottom: 0.7rem; }
-    .why-card p { font-size: 0.85rem; line-height: 1.8; color: var(--muted); }
-
-    /* ─── TRUST STRIP ─── */
-    #trust { background: var(--charcoal); text-align: center; padding: 4rem 2rem; }
-    .trust-inner { max-width: 1000px; margin: 0 auto; }
-    .trust-label { font-size: 0.6rem; letter-spacing: 0.28em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 1.6rem; }
-    .trust-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem 2.4rem; }
-    .trust-logos span { font-family: var(--serif); font-style: italic; font-size: clamp(1.05rem, 2vw, 1.5rem); color: rgba(255,255,255,0.55); transition: color 0.3s; }
-    .trust-logos span:hover { color: var(--gold); }
-    .trust-note { font-size: 0.7rem; color: rgba(255,255,255,0.32); margin-top: 1.5rem; font-style: italic; }
-
-    /* ─── SERVICES / 05 ─── */
-    #services { background: var(--dark); }
-    .services-inner { max-width: 1180px; margin: 0 auto; }
-    .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--gold-line); border: 1px solid var(--gold-line); }
-    .service-card { background: var(--dark); padding: 3rem 2.6rem; position: relative; overflow: hidden; transition: background 0.4s; }
-    .service-card:hover { background: var(--charcoal); }
-    .service-num { position: absolute; top: 1.6rem; right: 2rem; font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 3.4rem; color: var(--gold-soft); line-height: 1; }
-    .service-card .ic { display: block; width: 30px; height: 30px; margin-bottom: 1.1rem; }
-    .service-card .ic svg { width: 100%; height: 100%; stroke: var(--gold); fill: none; stroke-width: 1.4; }
-    .service-card h3 { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; margin-bottom: 0.8rem; }
-    .service-card p { font-size: 0.88rem; line-height: 1.8; color: var(--muted); max-width: 44ch; }
-    .service-card p em { color: rgba(255,255,255,0.5); font-style: italic; }
-    .service-link { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1.4rem; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); text-decoration: none; transition: gap 0.25s; }
-    .service-link:hover { gap: 0.7rem; }
-    .service-bar { position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: linear-gradient(90deg, var(--gold), var(--pink)); transition: width 0.5s ease; }
-    .service-card:hover .service-bar { width: 100%; }
-    .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
-    .track { padding: 1.7rem 1.9rem; border: 1px solid var(--gold-line); }
-    .track.feature { background: linear-gradient(145deg, rgba(232,56,109,0.15), rgba(204,43,90,0.08)); border: 1.5px solid var(--gold-mid); }
-    .track-name { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem; }
-    .track-name span { font-family: var(--sans); font-size: 0.6rem; letter-spacing: 0.18em; color: var(--pink-light); }
-    .track p { font-size: 0.85rem; line-height: 1.7; color: var(--muted); }
-
-    /* ─── INSTAGRAM / 06 ─── */
-    #instagram { background: var(--charcoal); text-align: center; }
-    .ig-inner { max-width: 680px; margin: 0 auto; }
-    .ig-inner p { font-size: 0.92rem; line-height: 1.9; color: var(--muted); margin: 1.4rem 0 2.4rem; }
-    .ig-btn { display: inline-flex; align-items: center; gap: 1rem; padding: 1.1rem 2.4rem; border: 1px solid var(--gold-line); text-decoration: none; color: #fff; transition: border-color 0.3s, background 0.3s, transform 0.3s; }
-    .ig-btn:hover { border-color: var(--gold); background: rgba(204,43,90,0.05); transform: translateY(-2px); }
-    .ig-btn svg { width: 26px; height: 26px; stroke: var(--gold); fill: none; stroke-width: 1.4; }
-    .ig-handle-text { display: flex; flex-direction: column; align-items: flex-start; }
-    .ig-at { font-size: 1rem; font-weight: 600; font-family: var(--serif); }
-    .ig-sub { font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-top: 0.15rem; }
-    .ig-arrow { margin-left: auto; color: var(--gold); transition: transform 0.25s; }
-    .ig-btn:hover .ig-arrow { transform: translateX(4px); }
-
-    /* ─── FAQ / 07 NOTES ─── */
-    #faq { background: var(--dark); }
-    .faq-inner { max-width: 820px; margin: 0 auto; }
-    .faq-list { display: flex; flex-direction: column; }
-    .faq-item { border-top: 1px solid var(--gold-line); }
-    .faq-item:last-child { border-bottom: 1px solid var(--gold-line); }
-    .faq-q { width: 100%; background: none; border: none; text-align: left; padding: 1.5rem 0.2rem; color: #fff; font-family: var(--sans); font-size: 1rem; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 1.1rem; }
-    .faq-qnum { font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 0.8rem; color: var(--gold); flex-shrink: 0; }
-    .faq-qtext { flex: 1; }
-    .faq-icon { flex-shrink: 0; width: 20px; height: 20px; position: relative; }
-    .faq-icon::before, .faq-icon::after { content: ''; position: absolute; background: var(--gold); transition: opacity 0.3s, transform 0.3s; }
-    .faq-icon::before { top: 9px; left: 2px; width: 16px; height: 1.5px; }
-    .faq-icon::after { left: 9px; top: 2px; width: 1.5px; height: 16px; }
-    .faq-item.open .faq-icon::after { opacity: 0; transform: rotate(90deg); }
-    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-    .faq-a p { font-size: 0.9rem; line-height: 1.85; color: var(--muted); padding: 0 0 1.5rem 2.6rem; }
-    .faq-a p strong { color: #fff; }
-    .faq-item.open .faq-a { max-height: 460px; }
-
-    /* ─── SUBMIT PHOTOS ─── */
-    #submit { background: var(--dark); text-align: center; }
-    .submit-inner { max-width: 1000px; margin: 0 auto; }
-    .submit-lead { max-width: 60ch; margin: 0 auto 2.8rem; color: var(--muted); line-height: 1.9; font-size: 0.98rem; }
-    .submit-guide { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-bottom: 2.8rem; text-align: left; }
-    .guide-item { border: 1px solid var(--gold-line); padding: 1.7rem 1.6rem; transition: border-color 0.3s; }
-    .guide-item:hover { border-color: var(--gold-mid); }
-    .g-num { font-family: var(--serif); font-variant-numeric: tabular-nums; color: var(--gold); font-size: 0.85rem; }
-    .guide-item h4 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; margin: 0.5rem 0 0.6rem; }
-    .guide-item p { font-size: 0.82rem; line-height: 1.75; color: var(--muted); }
-    .submit-note { font-size: 0.82rem; color: var(--muted); margin-top: 1.3rem; }
-    .submit-note a { color: var(--pink-text); text-decoration: none; }
-    @media (max-width: 700px) { .submit-guide { grid-template-columns: 1fr; } }
-
-    /* ─── CONTACT / 08 ─── */
-    #contact { background: var(--charcoal); }
-    .contact-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4.5rem; align-items: start; }
-    .contact-intro p { font-size: 0.95rem; line-height: 1.9; color: var(--muted); margin-bottom: 2.3rem; }
-    .contact-items { display: flex; flex-direction: column; gap: 1.3rem; }
-    .contact-item { display: flex; align-items: center; gap: 1.1rem; }
-    .ci-icon { width: 44px; height: 44px; flex-shrink: 0; border: 1px solid var(--gold-line); display: flex; align-items: center; justify-content: center; transition: border-color 0.3s; }
-    .ci-icon svg { width: 18px; height: 18px; stroke: var(--gold); fill: none; stroke-width: 1.4; }
-    .contact-item:hover .ci-icon { border-color: var(--gold); }
-    .ci-label { font-size: 0.56rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
-    .ci-value { font-size: 0.9rem; color: rgba(255,255,255,0.82); }
-    .ci-value a { color: inherit; text-decoration: none; transition: color 0.2s; }
-    .ci-value a:hover { color: var(--pink-text); }
-    .contact-form { display: flex; flex-direction: column; gap: 1.1rem; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
-    .fgroup { display: flex; flex-direction: column; gap: 0.45rem; }
-    .fgroup label { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
-    .fgroup input, .fgroup select, .fgroup textarea { background: rgba(255,255,255,0.05); border: 1px solid var(--gold-line); padding: 0.9rem 1rem; color: #fff; font-family: var(--sans); font-size: 0.9rem; outline: none; width: 100%; transition: border-color 0.25s, background 0.25s, box-shadow 0.25s; }
-    .fgroup input::placeholder, .fgroup textarea::placeholder { color: rgba(255,255,255,0.4); }
-    .fgroup input:focus, .fgroup select:focus, .fgroup textarea:focus { border-color: var(--gold); background: rgba(204,43,90,0.04); box-shadow: inset 0 0 0 1px var(--gold-mid); }
-    .fgroup select option { background: var(--charcoal); }
-    .fgroup textarea { resize: vertical; min-height: 110px; }
-    .next-steps { background: rgba(204,43,90,0.04); border: 1px solid var(--gold-line); padding: 1.3rem 1.5rem; }
-    .next-steps strong { color: var(--gold); font-size: 0.62rem; letter-spacing: 0.16em; }
-    .next-steps ol { margin: 0.7rem 0 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; }
-    .next-steps li { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
-    .next-steps .fallback { margin-top: 0.9rem; font-size: 0.78rem; color: rgba(255,255,255,0.45); }
-    .next-steps .fallback a { color: var(--pink-text); text-decoration: none; }
-    .form-note { font-size: 0.7rem; color: rgba(255,255,255,0.32); display: flex; align-items: center; gap: 0.4rem; }
-    .form-note svg { stroke: var(--gold); fill: none; stroke-width: 1.5; flex-shrink: 0; }
-    .form-submit { padding: 1.05rem; background: linear-gradient(135deg, var(--pink), var(--pink-2)); color: #fff; font-family: var(--sans); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; border: none; box-shadow: inset 0 0 0 1px var(--gold-mid); cursor: pointer; transition: transform 0.25s, box-shadow 0.25s; display: flex; align-items: center; justify-content: center; gap: 0.6rem; }
-    .form-submit svg { stroke: #fff; fill: none; stroke-width: 1.6; }
-    .form-submit:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 1px var(--gold), 0 10px 28px rgba(232,56,109,0.3); }
-    .form-submit.sent { background: linear-gradient(135deg, #25D366, #1da851) !important; }
-
-    /* ─── FOOTER / COLOPHON ─── */
-    footer { background: #060406; border-top: 1px solid var(--gold-line); padding: 4rem 3rem 2.2rem; }
-    .footer-inner { max-width: 1180px; margin: 0 auto; }
-    .footer-colophon { font-family: var(--serif); font-style: italic; font-size: clamp(1rem, 2.4vw, 1.5rem); color: rgba(255,255,255,0.7); text-align: center; line-height: 1.7; margin-bottom: 2.5rem; }
-    .footer-colophon b { color: var(--gold); font-style: normal; font-weight: 600; }
-    .footer-mid { display: flex; align-items: center; justify-content: center; gap: 1.5rem; margin-bottom: 2.2rem; }
-    .footer-mid svg.imprint { width: 54px; height: 54px; }
-    .footer-social { display: flex; gap: 0.7rem; }
-    .footer-social a { width: 42px; height: 42px; border: 1px solid var(--gold-line); display: flex; align-items: center; justify-content: center; color: var(--gold); text-decoration: none; transition: all 0.25s; }
-    .footer-social a svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.5; }
-    .footer-social a:hover { border-color: var(--gold); background: rgba(204,43,90,0.06); transform: translateY(-2px); }
-    .footer-links { display: flex; gap: 1.8rem; justify-content: center; list-style: none; flex-wrap: wrap; margin-bottom: 2rem; }
-    .footer-links a { font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.25s; }
-    .footer-links a:hover { color: var(--gold); }
-    .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; border-top: 1px solid var(--gold-line); padding-top: 1.4rem; }
-    .footer-bottom p { font-size: 0.64rem; color: rgba(255,255,255,0.3); letter-spacing: 0.06em; }
-    .footer-bottom span { color: var(--gold); }
-
-    /* ─── FOLIO (fixed page marker) ─── */
-    .folio { position: fixed; bottom: 1.1rem; left: 1.3rem; z-index: 120; font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); opacity: 0.7; pointer-events: none; }
-
-    /* ─── LIGHTBOX ─── */
-    .lightbox { position: fixed; inset: 0; z-index: 500; background: radial-gradient(circle at center, rgba(20,12,10,0.9), rgba(10,8,9,0.97)); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; flex-direction: column; gap: 1rem; }
-    .lightbox.open { display: flex; }
-    .lightbox img { max-width: 90vw; max-height: 82vh; border: 1px solid var(--gold-mid); box-shadow: 0 24px 90px rgba(0,0,0,0.7); opacity: 0; transition: opacity 0.3s ease; }
-    .lb-folio { font-family: var(--serif); font-variant-numeric: tabular-nums; font-size: 0.66rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); }
-    .lb-btn { position: absolute; background: rgba(255,255,255,0.04); border: 1px solid var(--gold-mid); color: var(--gold); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.25s, border-color 0.25s; }
-    .lb-btn:hover { background: rgba(204,43,90,0.15); border-color: var(--gold); }
-    .lb-close { top: 1.3rem; right: 1.3rem; width: 46px; height: 46px; border-radius: 50%; font-size: 1.3rem; }
-    .lb-prev, .lb-next { top: 50%; transform: translateY(-50%); width: 50px; height: 50px; border-radius: 50%; font-size: 1.5rem; }
-    .lb-prev { left: 1.3rem; } .lb-next { right: 1.3rem; }
-
-    /* ─── STICKY MOBILE CTA ─── */
-    .mobile-cta { display: none; }
-
-    /* ─── FLOATING WHATSAPP ─── */
-    .wa-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 300; width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 26px rgba(37,211,102,0.5); text-decoration: none; animation: waPulse 2.6s ease-in-out infinite; }
-    .wa-float:hover { transform: scale(1.08); animation: none; }
-    .wa-float svg { width: 30px; height: 30px; fill: #fff; }
-    @keyframes waPulse { 0%,100% { box-shadow: 0 6px 26px rgba(37,211,102,0.5); } 50% { box-shadow: 0 6px 46px rgba(37,211,102,0.8); } }
-    .wa-float-tooltip { position: absolute; right: 66px; background: #25D366; color: #fff; font-size: 0.72rem; font-weight: 600; white-space: nowrap; padding: 0.5rem 0.9rem; border-radius: 3px; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
-    .wa-float:hover .wa-float-tooltip { opacity: 1; }
-
-    /* ─── RESPONSIVE ─── */
-    @media (max-width: 1024px) {
-      .gallery { grid-template-columns: repeat(4, 1fr); }
-    }
-    @media (max-width: 900px) {
-      nav, nav.scrolled { padding: 0.9rem 1.4rem; }
-      .nav-links { display: none; position: fixed; inset: 0; background: rgba(10,8,9,0.98); backdrop-filter: blur(20px); flex-direction: column; align-items: center; justify-content: center; gap: 2.6rem; z-index: 200; }
-      .nav-links.open { display: flex; }
-      .nav-links a { font-size: 1rem; }
-      .hamburger { display: flex; }
-      .about-grid { grid-template-columns: 1fr; gap: 3rem; }
-      .about-visual { position: static; max-width: 340px; margin: 0 auto; }
-      .about-text .lead { text-align: left; }
-      .journey-top { grid-template-columns: 1fr; gap: 2.5rem; }
-      .journey-route { max-width: 360px; margin: 0 auto; }
-      .gallery { grid-template-columns: repeat(3, 1fr); }
-      .gallery-item:first-child { grid-column: span 1; grid-row: span 1; }
-      .why-grid { grid-template-columns: repeat(2, 1fr); }
-      .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
-      .mobile-cta { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 150; padding: 0.7rem 0.9rem; background: rgba(10,8,9,0.96); backdrop-filter: blur(12px); border-top: 1px solid var(--gold-line); gap: 0.7rem; }
-      .mobile-cta a { flex: 1; text-align: center; padding: 0.95rem; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 0.4rem; }
-      .mobile-cta .mc-book { background: linear-gradient(135deg, var(--pink), var(--pink-2)); color: #fff; box-shadow: inset 0 0 0 1px var(--gold-mid); }
-      .mobile-cta .mc-wa { background: #25D366; color: #fff; }
-      .wa-float { display: none; }
-      #contact { padding-bottom: 7rem; }
-      footer { padding-bottom: 6rem; }
-      .folio { display: none; }
-      .hero-masthead { top: 5rem; }
-      /* 16px inputs prevent iOS focus-zoom on landscape phones too */
-      .fgroup input, .fgroup select, .fgroup textarea { font-size: 1rem; min-height: 48px; }
-    }
-    /* short landscape phones: drop the sticky bar, restore the floating button */
-    @media (max-width: 900px) and (max-height: 500px) {
-      .mobile-cta { display: none; }
-      .wa-float { display: flex; }
-    }
-    @media (max-width: 600px) {
-      section { padding: 5rem 1.2rem; }
-      .gallery { grid-template-columns: repeat(2, 1fr); }
-      .timeline { grid-template-columns: 1fr 1fr; gap: 2.4rem 0; }
-      .timeline::before { display: none; }
-      .why-grid { grid-template-columns: 1fr; }
-      .services-grid { grid-template-columns: 1fr; }
-      .tracks { grid-template-columns: 1fr; }
-      .form-row { grid-template-columns: 1fr; }
-      .about-stats { grid-template-columns: 1fr; gap: 1rem; }
-      .stat + .stat { border-left: none; border-top: 1px solid var(--gold-line); padding-top: 1rem; }
-      .hero-frame-l, .hero-frame-r, .hero-mast-right { display: none; }
-      .hero-masthead { position: static; justify-content: center; margin-bottom: 0; }
-      /* lightbox controls: 44px targets hugging the edges so they don't cover the photo */
-      .lb-prev, .lb-next { width: 44px; height: 44px; font-size: 1.2rem; }
-      .lb-prev { left: 0.5rem; } .lb-next { right: 0.5rem; }
-      .lb-close { width: 44px; height: 44px; font-size: 1.1rem; top: 0.8rem; right: 0.8rem; }
-    }
-
-
-    /* ─── LIVING PORTRAITS + ALBUMS + LANG ─── */
-    .reel-item video { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; filter: grayscale(0.55) brightness(0.82); transition: filter 0.5s ease, transform 0.6s ease; pointer-events: none; }
-    @media (hover: hover) {
-      .reel-item:hover video { transform: scale(1.07); filter: none; }
-    }
-    .lightbox video { max-width: 90vw; max-height: 82vh; border: 1px solid var(--gold-mid); box-shadow: 0 24px 90px rgba(0,0,0,0.7); }
-    .lb-dots { display: flex; gap: 0.45rem; justify-content: center; }
-    .lb-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.25); transition: background 0.25s, transform 0.25s; }
-    .lb-dot.on { background: var(--pink-light); transform: scale(1.25); }
-    .lang-btn { background: none; border: 1px solid var(--gold-line); color: rgba(255,255,255,0.75); font-family: var(--sans); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.15em; padding: 0.45rem 0.85rem; cursor: pointer; border-radius: 1px; transition: border-color 0.25s, color 0.25s; }
-    .lang-btn:hover { border-color: var(--gold); color: #fff; }
-
-    /* ─── REDUCED MOTION (master kill switch) ─── */
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-      .reveal, .gallery-item, .hero-line-anim { opacity: 1 !important; clip-path: none !important; transform: none !important; }
-      .gallery.visible .gallery-item { opacity: 1 !important; clip-path: none !important; }
-      .reel-track { animation: none !important; }
-      .reel-row { overflow-x: auto; }
-      .reel-item[aria-hidden] { display: none !important; }
-      .hero-video { display: none !important; }
-      .rule.reveal { transform: scaleX(1) !important; }
-      .lightbox img { opacity: 1 !important; }
-      #loader { display: none !important; }
-      body::after { display: none; }
-    }
-  </style>
 </head>
 <body>
-
-  <a href="#hero" class="skip-link">Skip to main content</a>
-
-  <!-- PAGE LOADER (animated intro) -->
-  <div id="loader" tabindex="0" role="button" aria-label="Skip intro animation"
-       onclick="this.classList.add('hidden')"
-       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.add('hidden')}">
-    <video class="loader-video" autoplay muted loop playsinline preload="auto" poster="loader-poster.jpg" aria-hidden="true">
-      <source src="loader.mp4" type="video/mp4" />
-    </video>
-    <div class="loader-veil"></div>
-    <div class="loader-inner">
-      <div class="loader-logo">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="92" height="92">
-          <circle cx="100" cy="100" r="100" fill="#0A0809"/>
-          <circle cx="100" cy="100" r="97" fill="#CC2B5A"/>
-          <circle cx="100" cy="100" r="82" fill="#0A0809"/>
-          <circle cx="100" cy="100" r="76" fill="#CC2B5A"/>
-          <circle cx="100" cy="100" r="68" fill="none" stroke="#ffffff" stroke-width="2"/>
-          <text x="100" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" letter-spacing="3" fill="white">WBM</text>
-        </svg>
-      </div>
-      <div class="loader-title">World Best <em>Models</em></div>
-      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
-      <div class="loader-sub">Miami · Paris</div>
-    </div>
-  </div>
-
-  <!-- NAV -->
-  <nav id="nav">
-    <a href="#hero" class="nav-logo" aria-label="World Best Models home">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-        <circle cx="100" cy="100" r="99" fill="#CC2B5A"/>
-        <circle cx="100" cy="100" r="92" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-        <circle cx="100" cy="100" r="82" fill="#CC2B5A"/>
-        <circle cx="100" cy="100" r="74" fill="none" stroke="#fff" stroke-width="2"/>
-        <text x="100" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" letter-spacing="3" fill="white">WBM</text>
-      </svg>
-    </a>
-    <ul class="nav-links" id="navMenu">
-      <li><a href="#about"     onclick="closeNav()">Atelier</a></li>
-      <li><a href="#models"    onclick="closeNav()">The Faces</a></li>
-      <li><a href="#journey"   onclick="closeNav()">The Passage</a></li>
-      <li><a href="#services"  onclick="closeNav()">Services</a></li>
-      <li><a href="#faq"       onclick="closeNav()">Notes</a></li>
-      <li><a href="#submit"    onclick="closeNav()">Apply</a></li>
-      <li><a href="#contact"   onclick="closeNav()" class="nav-cta">Book Now</a></li>
-      <li><button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="Cambiar a Español">ES</button></li>
-    </ul>
-    <div class="hamburger" id="burger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"
-         onclick="toggleNav()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleNav();}">
-      <span></span><span></span><span></span>
-    </div>
-  </nav>
-
-  <!-- 00 COVER / HERO -->
-  <section id="hero">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-hidden="true">
-      <source src="hero.mp4" type="video/mp4" />
-    </video>
-    <div class="hero-veil" aria-hidden="true"></div>
-    <div class="hero-canvas" aria-hidden="true"></div>
-    <div class="hero-frame-l" aria-hidden="true"></div>
-    <div class="hero-frame-r" aria-hidden="true"></div>
-
-    <div class="hero-masthead" aria-hidden="true">
-      <div class="hero-mast-left">
-        <div class="ml-rule"></div>
-        <div class="ml-title">World Best Models</div>
-        <div class="ml-issue">The Atelier Issue · No.1</div>
-      </div>
-      <div class="hero-mast-right">Miami · Paris · Est. 2026</div>
-    </div>
-
-    <div class="hero-content">
-      <h1 class="hero-title">
-        <span class="line-plain hero-line-anim d1">World</span>
-        <span class="line-plain hero-line-anim d2">Best</span>
-        <span class="line-pink hero-line-anim d3">Models</span>
-      </h1>
-      <div class="hero-underrule hero-line-anim d3" aria-hidden="true"></div>
-      <p class="hero-sub hero-line-anim d4">Train in Miami. Cast Globally. Rise with Lea.</p>
-      <p class="hero-support hero-line-anim d4">Runway training &amp; coaching for all levels — from first steps to the world's biggest runways.</p>
-      <div class="hero-actions hero-line-anim d5">
-        <a href="#contact" class="btn-primary">Book a Session &rarr;</a>
-        <a href="https://wa.me/17865689522?text=Hi%20Lea!%20I%27m%20interested%20in%20World%20Best%20Models%20%F0%9F%8C%9F"
-           target="_blank" rel="noopener" class="btn-wa">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          WhatsApp Lea
-        </a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M14 5l7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M3.5 16.7A9.6 9.6 0 1 1 7.2 20.4l-5 1.4z"/>
+      <path d="M8.5 7c-1 .2-1.8 1.4-1.4 3.2.7 3 4.6 6.6 7.5 6.7 1.3.1 2.6-.7 2.6-2.3L14.5 13l-1.3 1.3c-1.3-.4-3-2-3.5-3.4l1-1.2L9.6 7z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+  </svg>
+  <a href="#hero" class="skip" data-es="Ir al contenido">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="logo" href="#hero"><img width="60" height="60" src="WBM_logo.png" alt="World Best Models"></a>
+      <nav id="navigation" aria-label="Main" data-label-es="Principal">
+        <a href="#models" data-es="Modelos">Models</a>
+        <a href="#services" data-es="Formación">Coaching</a>
+        <a href="#about" data-es="Sobre Lea">About Lea</a>
+        <a href="#faq" data-es="Preguntas">FAQ</a>
+        <a href="#submit" data-es="Enviar fotos">Submit photos</a>
+      </nav>
+      <div class="utilities">
+        <button id="language" aria-label="Ver en español" lang="es"><span>EN</span><i></i><span>ES</span></button>
+        <a class="button small" href="#contact"><span data-es="Postúlate">Apply now</span> <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
+        <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu" data-label-es="Menú"><i></i><i></i></button>
       </div>
     </div>
+  </header>
 
-    <div class="hero-scroll hero-line-anim d5" aria-hidden="true">
-      <div class="sc-rule"></div>
-      <span>Turn the Page</span>
-    </div>
-  </section>
-
-  <!-- INTRODUCTION -->
-  <section id="intro">
-    <div class="intro-inner">
-      <p class="intro-statement reveal">
-        From <strong>Sony Music recording artist</strong> and <strong>Paco Rabanne muse</strong> —
-        to <em>high-fashion runway coach.</em>
-      </p>
-      <p class="intro-sub reveal reveal-delay-1">
-        Lea Kiss trains models to walk for the houses that define fashion — preparing them for the world's most coveted runways.
-      </p>
-      <div class="intro-houses reveal reveal-delay-1">
-        <span class="lbl">Training models to walk for</span>
-        <span>Dior</span>
-        <span>Louis Vuitton</span>
-        <span>Versace</span>
-        <span>Valentino</span>
-        <span>Dolce &amp; Gabbana</span>
-        <span>Giorgio Armani</span>
-        <span>Hermès</span>
-        <span>Balmain</span>
-        <span class="amp">&amp; more</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- MARQUEE -->
-  <div class="marquee-wrap" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Runway Training</span><span class="sep">✦</span>
-      <span>Professional Coaching</span><span class="sep">✦</span>
-      <span>Castings</span><span class="sep">✦</span>
-      <span>Miami &amp; Paris Modeling Agency</span><span class="sep">✦</span>
-      <span>World Best Models</span><span class="sep">✦</span>
-      <span>Directed by Lea Kiss</span><span class="sep">✦</span>
-      <span>Runway Training</span><span class="sep">✦</span>
-      <span>Professional Coaching</span><span class="sep">✦</span>
-      <span>Castings</span><span class="sep">✦</span>
-      <span>Miami &amp; Paris Modeling Agency</span><span class="sep">✦</span>
-      <span>World Best Models</span><span class="sep">✦</span>
-      <span>Directed by Lea Kiss</span><span class="sep">✦</span>
-    </div>
-  </div>
-
-  <!-- 01 — ATELIER (ABOUT) -->
-  <section id="about">
-    <div class="about-inner">
-      <div class="masthead reveal">
-        <span class="folio-num">01</span>
-        <span class="kicker">The Atelier</span>
-        <span class="rule"></span>
-      </div>
-      <div class="about-grid">
-        <div class="about-visual reveal">
-          <div class="about-frame">
-            <div class="about-monogram">LK</div>
-            <div class="about-plate-cap">Plate I — The Directress</div>
+  <main>
+    <section id="hero" aria-labelledby="title">
+      <button id="feature" aria-label="Open featured portfolio" data-label-es="Ver el portafolio destacado">
+        <img src="models/model-08-2.jpg" alt="" fetchpriority="high" decoding="sync">
+      </button>
+      <div class="wrap cover">
+        <div class="cover-copy">
+          <div class="eyebrow cities">Miami <i></i> <span data-es="París">Paris</span></div>
+          <h1 id="title">World Best <em>Models</em></h1>
+          <p data-es="De artista de Sony Music y musa de Paco Rabanne a coach de pasarela de alta moda. Entrena con Lea Kiss en Miami o París.">From Sony Music recording artist and Paco Rabanne muse to high-fashion runway coach. Train with Lea Kiss in Miami or Paris.</p>
+          <div class="actions">
+            <a class="button" href="#services"><span data-es="Ver programas">Explore coaching</span> <svg aria-hidden="true" class="icon arrow"><use href="#arrow"/></svg></a>
+            <a class="link" href="#models"><span data-es="Ver modelos">Meet our models</span> <svg aria-hidden="true" class="icon down"><use href="#arrow"/></svg></a>
           </div>
         </div>
+        <div class="cover-foot">
+          <a class="social" href="https://www.instagram.com/wbm.worldbestmodels/" rel="noopener" target="_blank"><svg aria-hidden="true" class="icon ig"><use href="#ig"/></svg> <span>@wbm.worldbestmodels</span></a>
+          <div class="pagination">
+            <span id="position" aria-live="polite" aria-atomic="true">01</span><i></i><span id="total">05</span>
+            <button aria-label="Previous portrait" data-label-es="Retrato anterior" class="circle prev"><svg aria-hidden="true" class="icon back"><use href="#arrow"/></svg></button>
+            <button aria-label="Next portrait" data-label-es="Retrato siguiente" class="circle next"><svg aria-hidden="true" class="icon arrow"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="about-text">
-          <h2 class="section-title reveal">Directed by <em>Lea Kiss</em></h2>
-          <p class="lead reveal reveal-delay-1">
-            <strong>World Best Models</strong> is Miami's premier modeling agency, founded and led by the
-            talented <strong>Lea Kiss</strong> — a passionate industry professional dedicated to discovering
-            and developing the next generation of top models.
-          </p>
-          <p class="reveal reveal-delay-1">
-            From mastering the runway walk to booking real campaigns, Lea personally coaches every model
-            through a transformative journey — building confidence, presence, and a career built to last.
-            Based in both <strong>Miami</strong> and <strong>Paris</strong>, we work with aspiring and
-            professional models across all experience levels.
-          </p>
+    <section id="models" class="paper section" aria-labelledby="models-title">
+      <div class="wrap">
+        <div class="eyebrow" data-es="Bajo la dirección de Lea Kiss">Directed by Lea Kiss</div>
+        <div class="row">
+          <h2 id="models-title"><span data-es="Nuestros">Our</span> <em data-es="modelos">Models</em></h2>
+          <div class="controls">
+            <button id="expand" class="link" aria-expanded="false" aria-controls="roster"><svg aria-hidden="true" class="icon grid"><use href="#grid"/></svg> <span data-es="Ver todos">View all</span></button>
+            <button aria-label="Previous models" data-label-es="Modelos anteriores" class="circle prev"><svg aria-hidden="true" class="icon back"><use href="#arrow"/></svg></button>
+            <button aria-label="Next models" data-label-es="Modelos siguientes" class="circle next"><svg aria-hidden="true" class="icon arrow"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div id="roster" tabindex="0" role="group" aria-label="Model portfolios" data-label-es="Portafolios de modelos">
+        <!-- The photo counts exclude identical copies. Each link works without scripting. -->
+        <a href="models/model-01.jpg" data-model="01" data-photos="1,2,3,4,5,6"><img src="models/model-01.jpg" loading="lazy" alt="WBM 01"></a>
+        <a href="models/model-02.jpg" data-model="02" data-photos="1"><img src="models/model-02.jpg" loading="lazy" alt="WBM 02"></a>
+        <a href="models/model-03.jpg" data-model="03" data-photos="1,2"><img src="models/model-03.jpg" loading="lazy" alt="WBM 03"></a>
+        <a href="models/model-04.jpg" data-model="04" data-photos="1"><img src="models/model-04.jpg" loading="lazy" alt="WBM 04"></a>
+        <a href="models/model-05.jpg" data-model="05" data-photos="1,2"><img src="models/model-05.jpg" loading="lazy" alt="WBM 05"></a>
+        <a href="models/model-06.jpg" data-model="06" data-photos="1,2,3"><img src="models/model-06.jpg" loading="lazy" alt="WBM 06"></a>
+        <a href="models/model-07.jpg" data-model="07" data-photos="1,2"><img src="models/model-07.jpg" loading="lazy" alt="WBM 07"></a>
+        <a href="models/model-08.jpg" data-model="08" data-photos="1,2,4"><img src="models/model-08.jpg" loading="lazy" alt="WBM 08"></a>
+        <a href="models/model-09.jpg" data-model="09" data-photos="1,2,3"><img src="models/model-09.jpg" loading="lazy" alt="WBM 09"></a>
+        <a href="models/model-10.jpg" data-model="10" data-photos="1,2,3,4,5,6"><img src="models/model-10.jpg" loading="lazy" alt="WBM 10"></a>
+        <a href="models/model-11.jpg" data-model="11" data-photos="1,3"><img src="models/model-11.jpg" loading="lazy" alt="WBM 11"></a>
+        <a href="models/model-12.jpg" data-model="12" data-photos="1,2"><img src="models/model-12.jpg" loading="lazy" alt="WBM 12"></a>
+        <a href="models/model-13.jpg" data-model="13" data-photos="1"><img src="models/model-13.jpg" loading="lazy" alt="WBM 13"></a>
+        <a href="models/model-14.jpg" data-model="14" data-photos="1,2,3,4"><img src="models/model-14.jpg" loading="lazy" alt="WBM 14"></a>
+        <a href="models/model-15.jpg" data-model="15" data-photos="1,2,3"><img src="models/model-15.jpg" loading="lazy" alt="WBM 15"></a>
+      </div>
+      <div class="wrap roster-foot">
+        <p data-es="Elige un retrato para ver su portafolio.">Select a portrait to open their portfolio.</p>
+        <button id="motion" aria-pressed="true"><i></i><span data-es="Movimiento">Motion</span></button>
+      </div>
+    </section>
 
-          <blockquote class="pull-quote reveal">
-            Before she was shaping runways, Lea lived them.
-            <span>— Her Story</span>
-          </blockquote>
-
-          <p class="reveal reveal-delay-1">
-            An international model who walked in <strong>Paris</strong> and became a muse for the legendary
-            designer <strong>Paco Rabanne</strong>, she became a <strong>Sony Music</strong> recording artist —
-            releasing the dance single <em>"Don't You Want Love"</em> and performing across Europe — and later
-            worked with <strong>Fashion TV</strong> before settling in Miami.
-          </p>
-          <p class="reveal reveal-delay-1">
-            Today she pours those decades of experience — in front of the camera, on the catwalk, and on
-            stage — into the next generation. When Lea coaches you, you're learning from someone who has
-            truly <strong>lived</strong> the industry.
-          </p>
-
-          <div class="about-stats reveal">
-            <div class="stat">
-              <div class="stat-num" data-count="50+">0</div>
-              <div class="stat-label">Models Coached</div>
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="eyebrow" data-es="Formación de modelos">Model development</div>
+        <div class="row service-top">
+          <h2 id="services-title"><span data-es="Entrena con">Train with</span> <em>Lea</em></h2>
+          <p data-es="Elige entre clases en grupo o individuales. El precio varía según el formato. Consulta con Lea las fechas y tarifas.">Choose group or one-on-one coaching. Rates vary by format. Ask Lea for dates and pricing.</p>
+        </div>
+        <div class="tracks">
+          <article>
+            <img src="models/model-03-2.jpg" alt="" loading="lazy">
+            <div>
+              <h3 data-es="Práctica de pasarela">Runway Practice</h3>
+              <p data-es="Trabaja tu postura, ritmo y giros con Lea. Practica desde el primer paso hasta la pose final y recibe consejos para tu próxima audición.">Work on posture, pace and turns with Lea. Rehearse everything from your first step to your final pose and get feedback for your next casting.</p>
+              <a href="#contact" class="link" data-track="runway"><span data-es="Consultar por práctica">Ask about practice</span> <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
             </div>
-            <div class="stat">
-              <div class="stat-num">1:1</div>
-              <div class="stat-label">Personal Coaching</div>
+          </article>
+          <article>
+            <img src="models/model-12-2.jpg" alt="" loading="lazy">
+            <div>
+              <h3 data-es="Paquete completo">Full Package</h3>
+              <p data-es="Incluye práctica de pasarela, orientación profesional y preparación para castings. Cuando estés listo, Lea te presenta a convocatorias que encajan con tu perfil.">Add career coaching and casting support to Runway Practice. Work on your introduction, posing and wardrobe, then let Lea guide you to open calls that fit your goals.</p>
+              <a href="#contact" class="link" data-track="full"><span data-es="Consultar por el paquete">Ask about the package</span> <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
             </div>
-            <div class="stat">
-              <div class="stat-num">2</div>
-              <div class="stat-label">Cities · Miami &amp; Paris</div>
-            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="paper section">
+      <div class="wrap split">
+        <div class="runway">
+          <video muted loop playsinline poster="hero-poster.jpg" preload="none" aria-hidden="true" src="hero.mp4"></video>
+          <span>Lea Kiss</span>
+        </div>
+        <div>
+          <div class="eyebrow" data-es="Fundadora y coach de pasarela">Founder &amp; runway coach</div>
+          <h2><span data-es="Conoce a">Meet</span> <em>Lea Kiss</em></h2>
+          <p data-es="Lea desfiló en París y fue musa de Paco Rabanne. Como artista de Sony Music, grabó «Don’t You Want Love» y actuó en Europa. También trabajó con Fashion TV antes de instalarse en Miami.">Lea walked the runways of Paris and became a muse for Paco Rabanne. As a Sony Music artist, she recorded “Don’t You Want Love” and performed across Europe. She also worked with Fashion TV before settling in Miami.</p>
+          <p data-es="Lea fundó World Best Models para acompañarte desde tu primer ensayo hasta tu carrera internacional. Si sueñas con desfilar para estas casas de moda, sus clases te ayudan a prepararte.">Lea founded World Best Models to guide you from your first rehearsal to an international career. Her training is for models who dream of walking for houses like these.</p>
+          <p class="houses">Dior · Louis Vuitton · Versace · Valentino · Dolce &amp; Gabbana · Giorgio Armani · Hermès · Balmain</p>
+          <a class="link" href="#contact"><span data-es="Habla con Lea">Talk to Lea</span> <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="paper section">
+      <div class="wrap split">
+        <div>
+          <div class="eyebrow" data-es="Preguntas frecuentes">FAQ</div>
+          <h2><span data-es="Antes de">Before you</span> <em data-es="empezar">start</em></h2>
+        </div>
+        <div class="faq-list">
+          <details id="why">
+            <summary><span data-es="¿Puedo empezar sin experiencia?">Can I start without experience?</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <p data-es="Sí. Lea trabaja con principiantes y profesionales. No necesitas un portafolio profesional ni una estatura mínima para entrenar. Si eres menor de 18 años, contacta a Lea junto con tu madre, padre o tutor.">Yes. Lea works with beginners and experienced models. You don’t need a professional portfolio or a minimum height to start training. If you’re under 18, have a parent or guardian contact Lea with you.</p>
+          </details>
+          <details>
+            <summary><span data-es="¿Dónde son las clases?">Where are sessions held?</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <p data-es="Lea imparte clases presenciales en Miami y París. Si vienes de otra ciudad, confirma las fechas con ella antes de organizar tu viaje.">Lea coaches in person in Miami and Paris. Coming from out of town? Check dates with Lea before making travel plans.</p>
+          </details>
+          <details>
+            <summary><span data-es="¿Cuánto cuestan las clases?">How much does coaching cost?</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <p data-es="Las clases en grupo y las individuales tienen tarifas distintas. Elige un programa y el formato que prefieras en el formulario para pedirle un presupuesto a Lea sin compromiso.">Group and private sessions have different rates. Choose a program and your preferred format in the form below. Lea can give you a quote before you commit.</p>
+          </details>
+          <details id="trust">
+            <summary><span data-es="¿Cómo funcionan los castings?">How do castings work?</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <p data-es="Con el paquete completo, Lea te prepara y lleva a sus modelos a castings de agencias como New Icon Models y Select Model Management. Cada agencia toma sus propias decisiones. Un casting no garantiza un trabajo ni un contrato.">With the Full Package, Lea prepares you for open calls and brings models to castings with agencies such as New Icon Models and Select Model Management. Each agency makes its own decisions. A casting doesn’t guarantee a booking or a contract.</p>
+          </details>
+          <details id="journey">
+            <summary><span data-es="¿Qué pasa después de firmar?">What happens after I sign?</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <p data-es="Las sesiones de fotos y las tarjetas de presentación se preparan solo después de firmar con una agencia. Tu agencia gestiona los trabajos y coordina tu portafolio. Lea sigue a tu lado en cada paso como mentora.">Photoshoots and comp cards come only after an agency signs you. Your agency handles bookings and coordinates your portfolio. Lea stays with you every step of the way as your mentor.</p>
+          </details>
+          <details>
+            <summary><span data-es="¿Cómo contacto a Lea?">How do I reach Lea?</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <p data-es="El formulario abre un borrador en WhatsApp. Revísalo, adjunta tus fotos si quieres y pulsa Enviar. Lea te responderá para hablar de tus objetivos y horarios. También puedes llamarla o enviarle un SMS o un mensaje por Instagram.">The form opens a draft in WhatsApp. Review it, attach photos if you like, then tap Send. Lea will follow up about your goals and availability. You can also call, text or message her on Instagram.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="submit" class="section">
+      <div class="wrap split">
+        <div>
+          <div class="eyebrow" data-es="Nuevos talentos">New faces</div>
+          <h2><span data-es="Envía tus">Submit your</span> <em data-es="fotos">photos</em></h2>
+          <p data-es="Solo necesitas tu teléfono y luz natural. Lleva ropa sencilla, sin filtros y con poco o nada de maquillaje. Si tienes un video corto de tu caminata, también puedes enviarlo.">A phone and natural light are enough. Wear simple, fitted clothes, skip filters and keep makeup minimal. You can also include a short clip of your walk.</p>
+          <p data-es="Adjunta tus fotos directamente en WhatsApp antes de enviar el mensaje. Si eres menor de 18 años, pide a tu madre, padre o tutor que las envíe contigo.">Attach the photos in WhatsApp before you send the message. If you’re under 18, ask a parent or guardian to send them with you.</p>
+          <a class="button" href="https://wa.me/17865689522?text=Hi%20Lea%2C%20here%20are%20my%20photos%20for%20World%20Best%20Models." data-href-es="https://wa.me/17865689522?text=Hola%20Lea%2C%20te%20env%C3%ADo%20mis%20fotos%20para%20World%20Best%20Models." target="_blank" rel="noopener"><svg aria-hidden="true" class="icon whatsapp"><use href="#whatsapp"/></svg> <span data-es="Abrir WhatsApp">Open WhatsApp</span></a>
+        </div>
+        <div class="examples">
+          <figure><img src="models/model-10-3.jpg" loading="lazy" alt=""><figcaption data-es="Rostro">Headshot</figcaption></figure>
+          <figure><img src="models/model-13.jpg" loading="lazy" alt=""><figcaption data-es="Cuerpo entero">Full length</figcaption></figure>
+          <figure><img src="models/model-01-5.jpg" loading="lazy" alt=""><figcaption data-es="Perfil">Profile</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="paper section">
+      <div class="wrap split">
+        <div>
+          <div class="eyebrow">Miami <i></i> <span data-es="París">Paris</span></div>
+          <h2><span data-es="Habla con">Talk to</span> <em>Lea</em></h2>
+          <p data-es="Cuéntale a Lea qué te gustaría practicar. El formulario prepara tu mensaje para WhatsApp. Solo tienes que indicar tu nombre y el programa que te interesa.">Tell Lea what you’d like to work on. This form drafts your WhatsApp message. All you need is your name and the program you’re interested in.</p>
+          <div class="direct">
+            <a href="tel:+17865689522">+1 (786) 568-9522</a>
+            <a href="sms:+17865689522">SMS <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
+            <a href="https://wa.me/17865689522" target="_blank" rel="noopener">WhatsApp <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
           </div>
+          <a class="social" id="instagram" href="https://www.instagram.com/wbm.worldbestmodels/" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon ig"><use href="#ig"/></svg> <span>@wbm.worldbestmodels</span></a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02 — THE FACES (MODELS) -->
-  <section id="models" class="seam">
-    <div class="models-inner">
-      <div class="masthead reveal">
-        <span class="folio-num">02</span>
-        <span class="kicker">The Faces</span>
-        <span class="rule"></span>
-      </div>
-      <div class="models-headrow">
-        <h2 class="section-title reveal">Meet Our <em>Models</em></h2>
-        <a href="#contact" class="btn-primary reveal reveal-delay-1">Join the Roster &rarr;</a>
-      </div>
-
-      <div class="board-caption reveal">
-        <span>Plates 01–15 · The Faces of WBM</span>
-        <span class="ledger"><span data-count="15">0</span> / 15</span>
-      </div>
-
-      <div class="gallery-frame reveal">
-        <div class="reel" id="gallery">
-          <div class="reel-row">
-            <div class="reel-track">
-              <button class="reel-item" data-m="1" onclick="openLightbox(0)" aria-label="View model photo 1"><img src="models/model-01.jpg" alt="Model portfolio plate 01 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" data-m="2" onclick="openLightbox(1)" aria-label="View model photo 2"><img src="models/model-02.jpg" alt="Model portfolio plate 02 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" data-m="3" onclick="openLightbox(2)" aria-label="View model photo 3"><img src="models/model-03.jpg" alt="Model portfolio plate 03 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" data-m="4" onclick="openLightbox(3)" aria-label="View model photo 4"><img src="models/model-04.jpg" alt="Model portfolio plate 04 — World Best Models" fetchpriority="high" /></button>
-              <button class="reel-item" data-m="5" onclick="openLightbox(4)" aria-label="View model photo 5"><img src="models/model-05.jpg" alt="Model portfolio plate 05 — World Best Models" /></button>
-              <button class="reel-item" data-m="6" onclick="openLightbox(5)" aria-label="View model photo 6"><img src="models/model-06.jpg" alt="Model portfolio plate 06 — World Best Models" /></button>
-              <button class="reel-item" data-m="7" onclick="openLightbox(6)" aria-label="View model photo 7"><img src="models/model-07.jpg" alt="Model portfolio plate 07 — World Best Models" /></button>
-              <button class="reel-item" data-m="8" onclick="openLightbox(7)" aria-label="View model photo 8"><img src="models/model-08.jpg" alt="Model portfolio plate 08 — World Best Models" /></button>
-              <!-- duplicate set for seamless loop -->
-              <button class="reel-item" data-m="1" onclick="openLightbox(0)" tabindex="-1" aria-hidden="true"><img src="models/model-01.jpg" alt="" /></button>
-              <button class="reel-item" data-m="2" onclick="openLightbox(1)" tabindex="-1" aria-hidden="true"><img src="models/model-02.jpg" alt="" /></button>
-              <button class="reel-item" data-m="3" onclick="openLightbox(2)" tabindex="-1" aria-hidden="true"><img src="models/model-03.jpg" alt="" /></button>
-              <button class="reel-item" data-m="4" onclick="openLightbox(3)" tabindex="-1" aria-hidden="true"><img src="models/model-04.jpg" alt="" /></button>
-              <button class="reel-item" data-m="5" onclick="openLightbox(4)" tabindex="-1" aria-hidden="true"><img src="models/model-05.jpg" alt="" /></button>
-              <button class="reel-item" data-m="6" onclick="openLightbox(5)" tabindex="-1" aria-hidden="true"><img src="models/model-06.jpg" alt="" /></button>
-              <button class="reel-item" data-m="7" onclick="openLightbox(6)" tabindex="-1" aria-hidden="true"><img src="models/model-07.jpg" alt="" /></button>
-              <button class="reel-item" data-m="8" onclick="openLightbox(7)" tabindex="-1" aria-hidden="true"><img src="models/model-08.jpg" alt="" /></button>
-            </div>
-          </div>
-          <div class="reel-row rev">
-            <div class="reel-track">
-              <button class="reel-item" data-m="9" onclick="openLightbox(8)"  aria-label="View model photo 9"><img src="models/model-09.jpg" alt="Model portfolio plate 09 — World Best Models" /></button>
-              <button class="reel-item" data-m="10" onclick="openLightbox(9)"  aria-label="View model photo 10"><img src="models/model-10.jpg" alt="Model portfolio plate 10 — World Best Models" /></button>
-              <button class="reel-item" data-m="11" onclick="openLightbox(10)" aria-label="View model photo 11"><img src="models/model-11.jpg" alt="Model portfolio plate 11 — World Best Models" /></button>
-              <button class="reel-item" data-m="12" onclick="openLightbox(11)" aria-label="View model photo 12"><img src="models/model-12.jpg" alt="Model portfolio plate 12 — World Best Models" /></button>
-              <button class="reel-item" data-m="13" onclick="openLightbox(12)" aria-label="View model photo 13"><img src="models/model-13.jpg" alt="Model portfolio plate 13 — World Best Models" /></button>
-              <button class="reel-item" data-m="14" onclick="openLightbox(13)" aria-label="View model photo 14"><img src="models/model-14.jpg" alt="Model portfolio plate 14 — World Best Models" /></button>
-              <button class="reel-item" data-m="15" onclick="openLightbox(14)" aria-label="View model photo 15"><img src="models/model-15.jpg" alt="Model portfolio plate 15 — World Best Models" /></button>
-              <!-- duplicate set for seamless loop -->
-              <button class="reel-item" data-m="9" onclick="openLightbox(8)"  tabindex="-1" aria-hidden="true"><img src="models/model-09.jpg" alt="" /></button>
-              <button class="reel-item" data-m="10" onclick="openLightbox(9)"  tabindex="-1" aria-hidden="true"><img src="models/model-10.jpg" alt="" /></button>
-              <button class="reel-item" data-m="11" onclick="openLightbox(10)" tabindex="-1" aria-hidden="true"><img src="models/model-11.jpg" alt="" /></button>
-              <button class="reel-item" data-m="12" onclick="openLightbox(11)" tabindex="-1" aria-hidden="true"><img src="models/model-12.jpg" alt="" /></button>
-              <button class="reel-item" data-m="13" onclick="openLightbox(12)" tabindex="-1" aria-hidden="true"><img src="models/model-13.jpg" alt="" /></button>
-              <button class="reel-item" data-m="14" onclick="openLightbox(13)" tabindex="-1" aria-hidden="true"><img src="models/model-14.jpg" alt="" /></button>
-              <button class="reel-item" data-m="15" onclick="openLightbox(14)" tabindex="-1" aria-hidden="true"><img src="models/model-15.jpg" alt="" /></button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <p class="models-note reveal">
-        A glimpse of the talent we train and bring to castings in Miami &amp; Paris. Follow
-        <a href="https://www.instagram.com/wbm.worldbestmodels/" target="_blank" rel="noopener">@wbm.worldbestmodels</a>
-        for the latest — or <a href="#contact">join the roster</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- 03 — THE PASSAGE (JOURNEY) -->
-  <section id="journey" class="seam">
-    <div class="journey-inner">
-      <div class="masthead reveal">
-        <span class="folio-num">03</span>
-        <span class="kicker">The Passage</span>
-        <span class="rule"></span>
-      </div>
-
-      <div class="journey-top">
-        <div class="journey-mission">
-          <h2 class="section-title reveal">More Than an Agency — <em>A Global Mission</em></h2>
-          <p class="reveal reveal-delay-1">
-            <strong>Lea Kiss</strong> didn't start World Best Models just to run a local agency.
-            Her mission is bigger than Miami — she is here to find raw talent, develop it from the ground up,
-            and put her models in front of the most powerful agencies in the world.
-          </p>
-          <blockquote class="pull-quote reveal">
-            I train them here in Miami, I take them to Paris, and I put them in front of the people who can change their lives.
-            <span>— Lea Kiss</span>
-          </blockquote>
-          <p class="reveal reveal-delay-1">
-            From day one, Lea coaches every model personally — posture, walk, confidence, presence.
-            When they are ready, she brings them directly to <strong>major open casting calls</strong> held
-            by some of the most recognized agencies in the industry. Her models don't just show up to castings —
-            they arrive prepared to win.
-          </p>
-          <p class="reveal reveal-delay-1">
-            And when a model gets signed? Lea doesn't disappear. Once you're signed,
-            <strong>she is with you every single step of the way</strong> — from your first booking to
-            the biggest runways in the world. Your success is her success, and she treats every model like family.
-          </p>
-          <div class="journey-agencies reveal">
-            <span class="agency-pill">New Icon Models</span>
-            <span class="agency-pill">Select Model Management</span>
-            <span class="agency-pill">Miami Fashion Week</span>
-            <span class="agency-pill">Paris Castings</span>
-            <span class="agency-pill">&amp; More</span>
-          </div>
-        </div>
-
-        <div class="journey-route reveal reveal-delay-1" aria-hidden="true">
-          <svg viewBox="0 0 300 240">
-            <path class="route-arc" d="M60,180 Q150,20 240,90" />
-            <circle class="route-dot" cx="60" cy="180" r="5" />
-            <circle class="route-dot" cx="240" cy="90" r="5" />
-            <text class="route-label" x="60" y="205" text-anchor="middle">Miami</text>
-            <text class="route-label" x="240" y="115" text-anchor="middle">Paris</text>
-          </svg>
-        </div>
-      </div>
-
-      <div class="timeline">
-        <div class="tl-step reveal reveal-delay-1">
-          <div class="tl-num">I</div>
-          <div class="tl-title">Train</div>
-          <p class="tl-desc">Lea personally coaches you on runway walk, posture, posing, and the confidence it takes to own every room you walk into.</p>
-        </div>
-        <div class="tl-step reveal reveal-delay-2">
-          <div class="tl-num">II</div>
-          <div class="tl-title">Cast</div>
-          <p class="tl-desc">When you're ready, Lea brings you directly to elite open castings — including agencies like New Icon and Select — right here in Miami and abroad.</p>
-        </div>
-        <div class="tl-step reveal reveal-delay-3">
-          <div class="tl-num">III</div>
-          <div class="tl-title">Sign</div>
-          <p class="tl-desc">Once a top agency signs you, <em>they</em> connect you with photoshoots, comp cards, and editorial work — and Lea stays your mentor through it all.</p>
-        </div>
-        <div class="tl-step reveal reveal-delay-3">
-          <div class="tl-num">IV</div>
-          <div class="tl-title">Rise</div>
-          <p class="tl-desc">Lea stays by your side — guiding your career from the runways of Miami to the fashion capitals of Paris, Milan, and New York.</p>
-        </div>
-      </div>
-
-      <div class="mini-cta reveal">
-        <p>Ready to take your first step on the runway?</p>
-        <a href="#contact" class="btn-primary">Book a Session &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- REVERSE MARQUEE -->
-  <div class="marquee-wrap reverse" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Miami</span><span class="sep">✦</span>
-      <span>Paris</span><span class="sep">✦</span>
-      <span>New York</span><span class="sep">✦</span>
-      <span>Milan</span><span class="sep">✦</span>
-      <span>New Icon Models</span><span class="sep">✦</span>
-      <span>Select Management</span><span class="sep">✦</span>
-      <span>World Best Models</span><span class="sep">✦</span>
-      <span>Miami</span><span class="sep">✦</span>
-      <span>Paris</span><span class="sep">✦</span>
-      <span>New York</span><span class="sep">✦</span>
-      <span>Milan</span><span class="sep">✦</span>
-      <span>New Icon Models</span><span class="sep">✦</span>
-      <span>Select Management</span><span class="sep">✦</span>
-      <span>World Best Models</span><span class="sep">✦</span>
-    </div>
-  </div>
-
-  <!-- 04 — THE HOUSE CODE (WHY) -->
-  <section id="why">
-    <div class="why-inner">
-      <div class="masthead center reveal">
-        <span class="folio-num">04</span>
-        <span class="kicker">The House Code</span>
-      </div>
-      <h2 class="section-title reveal reveal-delay-1" style="text-align:center; margin-bottom:3rem;">Why <em>World Best Models?</em></h2>
-      <div class="why-grid">
-        <div class="why-card reveal reveal-delay-1">
-          <span class="why-entry-num">i</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="#CC2B5A" stroke="none"/></svg></span>
-          <h3>Personal Attention</h3>
-          <p>Lea personally trains every model. You're not a number here — you're coached one-on-one by someone who truly cares about your growth and success.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-2">
-          <span class="why-entry-num">ii</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-          <h3>Miami &amp; Paris Connections</h3>
-          <p>Rooted in two of the world's top fashion capitals, we connect our models to real casting calls, fashion weeks, and industry events across Miami and Paris.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-3">
-          <span class="why-entry-num">iii</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V13M10 20V9M16 20V5M20 20H3"/></svg></span>
-          <h3>All Levels Welcome</h3>
-          <p>Whether you've never walked a runway or you're looking to take your career to the next level, WBM has a program tailored for where you are right now.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-1">
-          <span class="why-entry-num">iv</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
-          <h3>Full Industry Prep</h3>
-          <p>We prepare you for every aspect of the industry — from casting auditions to posing techniques, professional etiquette, and everything in between.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-2">
-          <span class="why-entry-num">v</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6l1.5-2h5L16 6"/><circle cx="12" cy="13" r="3.5"/></svg></span>
-          <h3>Pro Portfolio Building</h3>
-          <p>Walk away with a professional portfolio shot by top Miami photographers — the kind of comp card that opens doors and gets you remembered.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-3">
-          <span class="why-entry-num">vi</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.35-7-9a4 4 0 017-2.65A4 4 0 0119 11c0 4.65-7 9-7 9z"/></svg></span>
-          <h3>A Real Community</h3>
-          <p>WBM is a family. You'll train alongside other ambitious models, share experiences, and build a network of peers who support each other's journey.</p>
-        </div>
-      </div>
-
-      <div class="mini-cta reveal">
-        <p>Convinced? Let's talk about your goals.</p>
-        <a href="https://wa.me/17865689522?text=Hi%20Lea!%20I%27m%20interested%20in%20World%20Best%20Models%20%F0%9F%8C%9F"
-           target="_blank" rel="noopener" class="btn-wa">Chat with Lea &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TRUST STRIP -->
-  <section id="trust" class="seam">
-    <div class="trust-inner reveal">
-      <p class="trust-label">Lea brings her models to castings held by agencies like</p>
-      <div class="trust-logos">
-        <span>New Icon Models</span>
-        <span>Select Model Management</span>
-        <span>Miami Fashion Week</span>
-        <span>Paris Castings</span>
-      </div>
-      <p class="trust-note">Castings are real, industry-vetted opportunities — not guaranteed bookings.</p>
-    </div>
-  </section>
-
-  <!-- 05 — SERVICES -->
-  <section id="services" class="seam">
-    <div class="services-inner">
-      <div class="masthead reveal">
-        <span class="folio-num">05</span>
-        <span class="kicker">Services</span>
-        <span class="rule"></span>
-      </div>
-      <div class="models-headrow">
-        <h2 class="section-title reveal">Our <em>Services</em></h2>
-        <a href="#contact" class="btn-primary reveal reveal-delay-1">Book Any Service &rarr;</a>
-      </div>
-      <div class="services-grid">
-        <div class="service-card reveal">
-          <span class="service-num">01</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3v8a6 6 0 0012 0V3M9 21h6M12 17v4"/></svg></span>
-          <h3>Runway Training</h3>
-          <p>Master the walk that stops the show. Lea personally coaches each model on posture, stride, precision turns, and commanding stage presence — so every runway feels like yours.</p>
-          <a href="#contact" class="service-link">Book Training &rarr;</a>
-          <div class="service-bar"></div>
-        </div>
-        <div class="service-card reveal reveal-delay-1">
-          <span class="service-num">02</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span>
-          <h3>Professional Coaching</h3>
-          <p>Available <strong>group</strong> or <strong>one-on-one</strong> — covering confidence, posing, industry etiquette, social media presence, and everything you need to build a lasting career. Pricing varies by format.</p>
-          <a href="#contact" class="service-link">Book Coaching &rarr;</a>
-          <div class="service-bar"></div>
-        </div>
-        <div class="service-card reveal reveal-delay-2">
-          <span class="service-num">03</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></span>
-          <h3>Casting Prep</h3>
-          <p>Polish every detail before the room sees you — wardrobe, posing, your slate, and the confidence to own an open casting. <em>(Editorial shoots &amp; comp cards come later, once an agency signs you.)</em></p>
-          <a href="#contact" class="service-link">Prep for Castings &rarr;</a>
-          <div class="service-bar"></div>
-        </div>
-        <div class="service-card reveal reveal-delay-3">
-          <span class="service-num">04</span>
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.6 6.6L21 9l-5 4.3L17.5 21 12 17l-5.5 4L8 13.3 3 9l6.4-.4z"/></svg></span>
-          <h3>Castings</h3>
-          <p>We open real doors. Lea submits her models to fashion shows, commercial campaigns, and casting opportunities at agencies across South Florida and beyond.</p>
-          <a href="#contact" class="service-link">Get Submitted &rarr;</a>
-          <div class="service-bar"></div>
-        </div>
-      </div>
-
-      <div class="tracks reveal">
-        <div class="track">
-          <div class="track-name">Runway Practice</div>
-          <p>The walk, posture, turns, presence, and casting prep — everything you need to step on a runway with confidence.</p>
-        </div>
-        <div class="track feature">
-          <div class="track-name">Full Package <span>· COACHING &amp; CASTINGS</span></div>
-          <p>Everything in Runway Practice, plus 1:1 career coaching and live casting submissions with Lea by your side.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 — THE FEED (INSTAGRAM) -->
-  <section id="instagram" class="seam">
-    <div class="ig-inner">
-      <div class="masthead center reveal">
-        <span class="folio-num">06</span>
-        <span class="kicker">The Feed</span>
-      </div>
-      <h2 class="section-title reveal reveal-delay-1">See Us on <em>Instagram</em></h2>
-      <p class="reveal reveal-delay-1">
-        Follow <strong style="color:#fff">@wbm.worldbestmodels</strong> for behind-the-scenes runway
-        moments, photoshoot highlights, model spotlights, casting announcements, and daily inspiration
-        straight from Miami.
-      </p>
-      <a href="https://www.instagram.com/wbm.worldbestmodels/" target="_blank" rel="noopener" class="ig-btn reveal reveal-delay-1">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="#CC2B5A" stroke="none"/></svg>
-        <div class="ig-handle-text">
-          <span class="ig-at">@wbm.worldbestmodels</span>
-          <span class="ig-sub">Follow on Instagram</span>
-        </div>
-        <span class="ig-arrow">&rarr;</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- 07 — NOTES (FAQ) -->
-  <section id="faq" class="seam">
-    <div class="faq-inner">
-      <div class="masthead center reveal">
-        <span class="folio-num">07</span>
-        <span class="kicker">Notes</span>
-      </div>
-      <h2 class="section-title reveal reveal-delay-1" style="text-align:center; margin-bottom:3rem;">Frequently Asked <em>Questions</em></h2>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false"><span class="faq-qnum">Q.01</span><span class="faq-qtext">Who can apply?</span><span class="faq-icon" aria-hidden="true"></span></button>
-          <div class="faq-a"><p>Everyone is welcome — <strong>all ages and experience levels</strong>, from total beginners to working models. There's no strict height requirement to start training; Lea meets you where you are and builds from there. If you're serious about the runway, you're a fit.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false"><span class="faq-qnum">Q.02</span><span class="faq-qtext">Do I have to be in Miami?</span><span class="faq-icon" aria-hidden="true"></span></button>
-          <div class="faq-a"><p>WBM is based in <strong>Miami</strong> and <strong>Paris</strong>, so coaching happens in person in both cities. If you're based somewhere else or traveling in, message Lea — she'll let you know what's possible and how castings between Miami and Paris fit in.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false"><span class="faq-qnum">Q.03</span><span class="faq-qtext">What does it cost?</span><span class="faq-icon" aria-hidden="true"></span></button>
-          <div class="faq-a"><p>Coaching is offered <strong>group</strong> or <strong>one-on-one</strong>, and pricing varies between the two — group sessions are the more affordable way to start, while 1-on-1 is fully personalized. <strong>Message Lea for a custom quote</strong> based on the format and track you want — she'll walk you through it on a quick call, no pressure.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false"><span class="faq-qnum">Q.04</span><span class="faq-qtext">How do castings work?</span><span class="faq-icon" aria-hidden="true"></span></button>
-          <div class="faq-a"><p>Lea coaches you until you're ready, then submits you to <strong>real open castings</strong> held by agencies like New Icon Models and Select. These are genuine, industry-vetted opportunities — not guaranteed bookings. Your job is to be prepared; Lea makes sure you are.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false"><span class="faq-qnum">Q.05</span><span class="faq-qtext">What happens once I'm signed?</span><span class="faq-icon" aria-hidden="true"></span></button>
-          <div class="faq-a"><p>When an agency signs you, <strong>they</strong> handle your bookings, photoshoots, comp cards, and commission. Lea stays in your corner as your mentor — guiding your career every step of the way, locally and internationally.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false"><span class="faq-qnum">Q.06</span><span class="faq-qtext">What happens after I submit the form?</span><span class="faq-icon" aria-hidden="true"></span></button>
-          <div class="faq-a"><p>Your form opens a WhatsApp message to Lea. She <strong>personally replies</strong> — usually within a day — to set up a quick, no-pressure call where you'll map out your plan. No WhatsApp? Just call or text <strong>(786) 568-9522</strong>.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SUBMIT YOUR PHOTOS -->
-  <section id="submit" class="seam">
-    <div class="submit-inner">
-      <div class="masthead center reveal"><span class="kicker">Apply</span></div>
-      <h2 class="section-title reveal" style="text-align:center;">Submit Your <em>Photos</em></h2>
-      <p class="submit-lead reveal reveal-delay-1">
-        To be considered for the roster, send Lea a few photos — she reviews every submission personally.
-        Recent, natural snapshots are perfect; no professional shoot needed.
-      </p>
-      <div class="submit-guide reveal reveal-delay-1">
-        <div class="guide-item">
-          <span class="g-num">01</span>
-          <h4>Headshot</h4>
-          <p>A clear photo of your face in natural light — hair back, minimal makeup.</p>
-        </div>
-        <div class="guide-item">
-          <span class="g-num">02</span>
-          <h4>Full-Length</h4>
-          <p>Head to toe in fitted clothing so your proportions are visible.</p>
-        </div>
-        <div class="guide-item">
-          <span class="g-num">03</span>
-          <h4>Profile &amp; Walk</h4>
-          <p>A side view — plus a short walking clip if you have one.</p>
-        </div>
-      </div>
-      <a href="https://wa.me/17865689522?text=Hi%20Lea!%20I%27d%20like%20to%20submit%20my%20photos%20for%20World%20Best%20Models%20%F0%9F%8C%9F%20(I%27ll%20attach%20them%20here)"
-         target="_blank" rel="noopener" class="btn-primary reveal reveal-delay-1">Submit Photos via WhatsApp &rarr;</a>
-      <p class="submit-note reveal reveal-delay-1">
-        Tap the button, then attach your photos right in the chat. Prefer Instagram? DM
-        <a href="https://www.instagram.com/wbm.worldbestmodels/" target="_blank" rel="noopener">@wbm.worldbestmodels</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- 08 — APPOINTMENT (CONTACT) -->
-  <section id="contact" class="seam">
-    <div class="contact-inner">
-      <div class="contact-intro">
-        <div class="masthead reveal">
-          <span class="folio-num">08</span>
-          <span class="kicker">Appointment</span>
-          <span class="rule"></span>
-        </div>
-        <h2 class="section-title reveal reveal-delay-1">Ready to <em>Get Started?</em></h2>
-        <p class="reveal reveal-delay-1">
-          Fill out the form and your message goes straight to Lea via WhatsApp —
-          the fastest way to get a response. She'll personally reach out to discuss
-          how World Best Models can launch your career.
-        </p>
-        <div class="contact-items">
-          <div class="contact-item reveal reveal-delay-1">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></div>
-            <div class="ci-text"><span class="ci-label">Phone &amp; WhatsApp</span><span class="ci-value"><a href="tel:+17865689522">(786) 568-9522</a></span></div>
-          </div>
-          <div class="contact-item reveal reveal-delay-2">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-            <div class="ci-text"><span class="ci-label">Location</span><span class="ci-value">Miami, FL &amp; Paris, France</span></div>
-          </div>
-          <div class="contact-item reveal reveal-delay-3">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></div>
-            <div class="ci-text"><span class="ci-label">Instagram</span><span class="ci-value"><a href="https://www.instagram.com/wbm.worldbestmodels/" target="_blank" rel="noopener">@wbm.worldbestmodels</a></span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="reveal reveal-delay-1">
-        <form class="contact-form" onsubmit="sendToWhatsApp(event)">
-          <div class="form-row">
-            <div class="fgroup"><label for="fn">First Name *</label><input id="fn" type="text" placeholder="Your first name" autocomplete="given-name" required /></div>
-            <div class="fgroup"><label for="ln">Last Name *</label><input id="ln" type="text" placeholder="Your last name" autocomplete="family-name" required /></div>
-          </div>
-          <div class="fgroup"><label for="ph">Phone / WhatsApp *</label><input id="ph" type="tel" placeholder="(305) 000-0000" autocomplete="tel" required /></div>
-          <div class="fgroup"><label for="age">Age</label><input id="age" type="number" placeholder="e.g. 19" min="5" max="70" /></div>
-          <div class="form-row">
-            <div class="fgroup"><label for="ht">Height</label><input id="ht" type="text" placeholder="e.g. 5'9&quot;" /></div>
-            <div class="fgroup"><label for="wt">Weight</label><input id="wt" type="text" placeholder="e.g. 130 lbs" /></div>
-          </div>
-          <div class="fgroup">
-            <label for="svc">Interested In *</label>
+        <form action="https://wa.me/17865689522" target="_blank" rel="noopener">
+          <label><span data-es="Nombre">Name</span>
+            <input id="name" autocomplete="name" maxlength="80" required pattern=".*\S.*">
+          </label>
+          <label><span data-es="Me interesa">Interested in</span>
             <select id="svc" required>
-              <option value="">Select an option...</option>
-              <option>Runway Practice</option>
-              <option>Full Package (Coaching &amp; Castings)</option>
-              <option>Already signed — mentorship</option>
+              <option value="" data-es="Elige un programa">Choose a program</option>
+              <option value="runway" data-es="Práctica de pasarela">Runway Practice</option>
+              <option value="full" data-es="Paquete completo (formación y castings)">Full Package (Coaching &amp; Castings)</option>
+              <option value="mentor" data-es="Ya tengo contrato: mentoría">Already signed — mentorship</option>
             </select>
-          </div>
-          <div class="fgroup"><label for="msg">Tell Us About Yourself</label><textarea id="msg" placeholder="Any experience? Goals? Questions? We'd love to know..."></textarea></div>
-          <div class="next-steps">
-            <strong>WHAT HAPPENS NEXT</strong>
-            <ol>
-              <li>Your form opens a WhatsApp message to Lea — the fastest way to reach her.</li>
-              <li>Lea personally replies, usually within a day, to set up a quick no-pressure call.</li>
-              <li>Together you'll map out your custom plan to get on the runway.</li>
-            </ol>
-            <p class="fallback">No WhatsApp? Call or text <a href="tel:+17865689522">(786) 568-9522</a>.</p>
-          </div>
-          <p class="form-note">
-            <svg width="14" height="14" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-8.5 8.5 8.38 8.38 0 01-4-1L3 20l1-5.5a8.38 8.38 0 01-1-4A8.5 8.5 0 0121 11.5z"/></svg>
-            <span class="fnote-txt">Submitting opens WhatsApp with your message pre-filled — Lea will reply directly.</span>
-          </p>
-          <button type="submit" class="form-submit">
-            <svg width="16" height="16" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
-            Send via WhatsApp
-          </button>
+          </label>
+          <label><span data-es="Formato (opcional)">Session format (optional)</span>
+            <select id="format">
+              <option value="" data-es="Aún no lo sé">Not sure yet</option>
+              <option value="group" data-es="En grupo">Group</option>
+              <option value="private" data-es="Individual">One-on-one</option>
+            </select>
+          </label>
+          <details class="optional">
+            <summary><span data-es="Teléfono, edad, altura y peso (opcional)">Phone, age, height &amp; weight (optional)</span> <svg aria-hidden="true" class="icon plus"><use href="#plus"/></svg></summary>
+            <div>
+              <label><span data-es="Teléfono">Phone</span><input id="ph" type="tel" autocomplete="tel" maxlength="25"></label>
+              <label><span data-es="Edad">Age</span><input id="age" type="number" inputmode="numeric" min="1" max="120"></label>
+              <label><span data-es="Altura">Height</span><input id="ht" maxlength="15" placeholder="175 cm"></label>
+              <label><span data-es="Peso">Weight</span><input id="wt" maxlength="15" placeholder="kg / lb"></label>
+            </div>
+          </details>
+          <label><span data-es="Mensaje (opcional)">Message (optional)</span>
+            <textarea rows="3" id="msg" maxlength="600" placeholder="Your city, goals or questions" data-placeholder-es="Tu ciudad, objetivos o preguntas"></textarea>
+          </label>
+          <button class="button" id="send" type="submit" disabled><svg aria-hidden="true" class="icon whatsapp"><use href="#whatsapp"/></svg> <span data-es="Continuar en WhatsApp">Continue to WhatsApp</span> <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></button>
+          <p class="hint" data-es="En WhatsApp podrás revisar el mensaje, adjuntar fotos y enviarlo.">Review your draft, attach any photos and tap Send in WhatsApp.</p>
+          <noscript><a href="https://wa.me/17865689522">Message Lea directly on WhatsApp</a></noscript>
         </form>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- FOOTER / COLOPHON -->
-  <footer>
-    <div class="footer-inner">
-      <p class="footer-colophon reveal">
-        <b>World Best Models</b> · The Atelier Issue · Miami &amp; Paris · Est. 2026 · Directed by <b>Lea Kiss</b>
-      </p>
-      <div class="footer-mid">
-        <svg class="imprint" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-          <circle cx="100" cy="100" r="99" fill="#CC2B5A"/>
-          <circle cx="100" cy="100" r="92" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-          <circle cx="100" cy="100" r="82" fill="#CC2B5A"/>
-          <circle cx="100" cy="100" r="74" fill="none" stroke="#fff" stroke-width="2"/>
-          <text x="100" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" letter-spacing="3" fill="white">WBM</text>
-        </svg>
-        <div class="footer-social">
-          <a href="https://www.instagram.com/wbm.worldbestmodels/" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.7" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a href="https://wa.me/17865689522" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-8.5 8.5 8.38 8.38 0 01-4-1L3 20l1-5.5a8.38 8.38 0 01-1-4A8.5 8.5 0 1121 11.5z"/></svg>
-          </a>
-          <a href="tel:+17865689522" aria-label="Call">
-            <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
-          </a>
-        </div>
-      </div>
-      <ul class="footer-links">
-        <li><a href="#about">Atelier</a></li>
-        <li><a href="#models">The Faces</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#faq">Notes</a></li>
-        <li><a href="#contact">Book Now</a></li>
-      </ul>
-      <div class="footer-bottom">
-        <p>World Best Models — founded &amp; directed by Lea Kiss. &copy; 2026. All rights reserved.</p>
-        <p>Based in <span>Miami &amp; Paris</span></p>
-      </div>
-    </div>
+  <footer class="wrap">
+    <a class="logo" href="#hero"><img src="WBM_logo.png" width="52" height="52" loading="lazy" alt="World Best Models"></a>
+    <span>© 2026 World Best Models</span>
+    <a href="#models" data-es="Modelos">Models</a>
+    <a href="#services" data-es="Formación">Coaching</a>
+    <a href="https://www.instagram.com/wbm.worldbestmodels/" rel="noopener" target="_blank">Instagram <svg aria-hidden="true" class="icon external"><use href="#external"/></svg></a>
+    <a class="circle" href="#hero" aria-label="Back to top" data-label-es="Volver arriba"><svg aria-hidden="true" class="icon up"><use href="#arrow"/></svg></a>
   </footer>
 
-  <!-- FOLIO -->
-  <div class="folio" id="folio" aria-hidden="true">WBM — No.1 / p.00</div>
-
-  <!-- STICKY MOBILE CTA BAR -->
-  <div class="mobile-cta">
-    <a href="#contact" class="mc-book">Book a Session</a>
-    <a href="https://wa.me/17865689522?text=Hi%20Lea!%20I%27m%20interested%20in%20World%20Best%20Models%20%F0%9F%8C%9F" target="_blank" rel="noopener" class="mc-wa" aria-label="WhatsApp Lea">
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-      WhatsApp
-    </a>
-  </div>
-
-  <!-- LIGHTBOX -->
-  <div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLightbox()">
-    <button class="lb-btn lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
-    <button class="lb-btn lb-prev" onclick="lbNav(-1)" aria-label="Previous">&#8249;</button>
-    <img id="lb-img" src="" alt="World Best Models — model portfolio (enlarged)" />
-    <video id="lb-vid" muted loop autoplay playsinline style="display:none"></video>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:0.55rem;"><span class="lb-folio" id="lb-folio">Model 01</span><div class="lb-dots" id="lb-dots"></div></div>
-    <button class="lb-btn lb-next" onclick="lbNav(1)" aria-label="Next">&#8250;</button>
-  </div>
-
-  <!-- FLOATING WHATSAPP -->
-  <a href="https://wa.me/17865689522?text=Hi%20Lea!%20I%27m%20interested%20in%20World%20Best%20Models%20%F0%9F%8C%9F" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
-    <span class="wa-float-tooltip">Chat with Lea</span>
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  </a>
-
-  <script>
-    const WA_NUMBER = '17865689522';
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const canHover = window.matchMedia('(hover: hover)').matches;
-    if (reduceMotion) { // don't download/decode background videos; posters remain
-      document.querySelectorAll('video[autoplay]').forEach(v => { v.pause(); v.removeAttribute('autoplay'); v.querySelector('source')?.remove(); v.load?.(); });
-    }
-
-    // ── LOADER ──
-    window.addEventListener('load', () => {
-      const loader = document.getElementById('loader');
-      if (!loader) return;
-      setTimeout(() => loader.classList.add('hidden'), reduceMotion ? 0 : 2800);
-    });
-    // Escape skips the intro from anywhere (loader itself handles Enter/Space)
-    document.addEventListener('keydown', (e) => {
-      const l = document.getElementById('loader');
-      if (e.key === 'Escape' && l && !l.classList.contains('hidden')) l.classList.add('hidden');
-    });
-    // safety: never let the intro linger past 6s even if 'load' stalls on slow networks
-    setTimeout(() => document.getElementById('loader')?.classList.add('hidden'), 6000);
-
-    // ── SPARKLE CURSOR (foil flecks; desktop + reduced-motion safe) ──
-    if (!reduceMotion && canHover) {
-      const colors = ['#CC2B5A','#E8386D','#F472A0','#ffffff'];
-      let lastSparkle = 0;
-      document.addEventListener('mousemove', (e) => {
-        const now = Date.now();
-        if (now - lastSparkle < 70) return;
-        lastSparkle = now;
-        const s = document.createElement('div');
-        s.className = 'sparkle';
-        const size = Math.random() * 7 + 3;
-        s.style.cssText = `left:${e.clientX - size/2}px;top:${e.clientY - size/2}px;width:${size}px;height:${size}px;background:${colors[Math.floor(Math.random()*colors.length)]};box-shadow:0 0 ${size}px ${colors[Math.floor(Math.random()*colors.length)]};`;
-        document.body.appendChild(s);
-        setTimeout(() => s.remove(), 700);
-      });
-    }
-
-    // ── MODEL ALBUMS + LIGHTBOX ──
-    const ALBUMS = [
-      ['models/model-01.jpg','models/model-01-2.jpg','models/model-01-3.jpg','models/model-01-4.jpg','models/model-01-5.jpg','models/model-01-6.jpg'],
-      ['models/model-02.jpg'],
-      ['models/model-03.jpg','models/model-03-2.jpg'],
-      ['models/model-04.jpg'],
-      ['models/model-05.jpg','models/model-05-2.jpg'],
-      ['models/model-06.jpg','models/model-06-2.jpg','models/model-06-3.jpg'],
-      ['models/model-07.jpg','models/model-07-2.jpg'],
-      ['models/model-08.jpg','models/model-08-2.jpg','models/model-08-3.jpg','models/model-08-4.jpg'],
-      ['models/model-09.jpg','models/model-09-2.jpg','models/model-09-3.jpg'],
-      ['models/model-10.jpg','models/model-10-2.jpg','models/model-10-3.jpg','models/model-10-4.jpg','models/model-10-5.jpg','models/model-10-6.jpg'],
-      ['models/model-11.jpg','models/model-11-2.jpg','models/model-11-3.jpg'],
-      ['models/model-12.jpg','models/model-12-2.jpg'],
-      ['models/model-13.jpg','models/model-13-2.jpg'],
-      ['models/model-14.jpg','models/model-14-2.jpg','models/model-14-3.jpg','models/model-14-4.jpg'],
-      ['models/model-15.jpg','models/model-15-2.jpg','models/model-15-3.jpg']
-    ];
-    let albIdx = 0, picIdx = 0, lbReq = 0, lbTrigger = null;
-    const lbEl  = () => document.getElementById('lightbox');
-    const lbImg = () => document.getElementById('lb-img');
-    const lbVid = () => document.getElementById('lb-vid');
-    const liveSrc = m => 'models/live-' + String(m).padStart(2, '0') + '.mp4';
-
-    function lbFolio() {
-      const a = ALBUMS[albIdx], multi = a.length > 1;
-      const M = (CUR_LANG === 'es') ? 'Modelo' : 'Model';
-      const F = (CUR_LANG === 'es') ? 'Foto' : 'Photo';
-      document.getElementById('lb-folio').textContent =
-        M + ' ' + String(albIdx + 1).padStart(2, '0') + (multi ? ' · ' + F + ' ' + (picIdx + 1) + ' / ' + a.length : '');
-      document.getElementById('lb-dots').innerHTML =
-        multi ? a.map((_, k) => '<span class="lb-dot' + (k === picIdx ? ' on' : '') + '"></span>').join('') : '';
-      document.querySelector('.lb-prev').style.display = multi ? 'flex' : 'none';
-      document.querySelector('.lb-next').style.display = multi ? 'flex' : 'none';
-    }
-
-    function lbShowImage(src, req) {
-      const img = lbImg();
-      lbVid().style.display = 'none';
-      try { lbVid().pause(); } catch(e) {}
-      img.style.display = 'block';
-      img.style.opacity = 0;
-      const next = new Image();
-      next.onload = () => {
-        if (req !== lbReq) return;
-        img.src = next.src;
-        img.alt = 'World Best Models — model ' + String(albIdx + 1).padStart(2, '0') + ', photo ' + (picIdx + 1);
-        img.style.opacity = 1;
-      };
-      next.src = src;
-    }
-
-    function lbShow() {
-      const req = ++lbReq;
-      const src = ALBUMS[albIdx][picIdx];
-      const vid = lbVid();
-      if (picIdx === 0 && !reduceMotion) {
-        // living portrait for the cover photo, image fallback on error
-        vid.onerror = () => { if (req === lbReq) lbShowImage(src, req); };
-        lbImg().style.display = 'none';
-        vid.style.display = 'block';
-        vid.poster = src;
-        vid.src = liveSrc(albIdx + 1);
-        vid.play().catch(() => {});
-      } else {
-        vid.removeAttribute('src');
-        lbShowImage(src, req);
-      }
-      lbFolio();
-    }
-
-    function openLightbox(i) {
-      lbTrigger = document.activeElement;
-      albIdx = i; picIdx = 0;
-      lbShow();
-      lbEl().classList.add('open');
-      document.body.style.overflow = 'hidden';
-      lbEl().querySelector('.lb-close').focus();
-    }
-    function closeLightbox() {
-      try { lbVid().pause(); } catch(e) {}
-      lbEl().classList.remove('open');
-      document.body.style.overflow = '';
-      if (lbTrigger && lbTrigger.focus) lbTrigger.focus();
-    }
-    function lbNav(d) {
-      const len = ALBUMS[albIdx].length;
-      picIdx = (picIdx + d + len) % len;
-      lbShow();
-    }
-    document.addEventListener('keydown', (e) => {
-      if (!lbEl().classList.contains('open')) return;
-      if (e.key === 'Tab') {
-        e.preventDefault();
-        const btns = [...lbEl().querySelectorAll('.lb-btn')].filter(b => b.style.display !== 'none');
-        const idx = btns.indexOf(document.activeElement);
-        btns[(idx + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
-      }
-      else if (e.key === 'Escape') closeLightbox();
-      else if (e.key === 'ArrowLeft') lbNav(-1);
-      else if (e.key === 'ArrowRight') lbNav(1);
-    });
-    let touchX = null;
-    lbEl().addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
-    lbEl().addEventListener('touchend', (e) => {
-      if (touchX === null) return;
-      const dx = e.changedTouches[0].clientX - touchX;
-      if (Math.abs(dx) > 40) lbNav(dx < 0 ? 1 : -1);
-      touchX = null;
-    }, { passive: true });
-
-    // ── LIVING PORTRAITS IN THE REEL (desktop only) ──
-    if (!reduceMotion && canHover && window.matchMedia('(min-width: 900px)').matches) {
-      document.querySelectorAll('.reel-item[data-m]').forEach(btn => {
-        const m = parseInt(btn.dataset.m, 10);
-        const img = btn.querySelector('img');
-        if (!img || !m) return;
-        const v = document.createElement('video');
-        v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
-        v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
-        v.poster = img.getAttribute('src');
-        v.src = liveSrc(m);
-        v.onerror = () => { v.replaceWith(img); };
-        btn.appendChild(v);
-        img.remove();
-        v.play().catch(() => {});
-      });
-    }
-
-    // ── NAV ──
-    const nav = document.getElementById('nav');
-    const burger = document.getElementById('burger');
-    const menu = document.getElementById('navMenu');
-    function toggleNav() {
-      const open = menu.classList.toggle('open');
-      burger.classList.toggle('open', open);
-      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    }
-    function closeNav() {
-      burger.classList.remove('open');
-      menu.classList.remove('open');
-      burger.setAttribute('aria-expanded', 'false');
-    }
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && menu.classList.contains('open')) { closeNav(); burger.focus(); }
-    });
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 50);
-    });
-
-    // ── SCROLL REVEAL (scroll/resize/load driven + failsafe; no fragile IO) ──
-    function runCount(el) {
-      if (el.dataset.counted) return;
-      el.dataset.counted = '1';
-      const raw = el.dataset.count, hasPlus = raw.includes('+'), target = parseInt(raw, 10);
-      if (reduceMotion) { el.textContent = target + (hasPlus ? '+' : ''); return; }
-      let start = 0; const step = Math.max(1, Math.ceil(target / (1600 / 16)));
-      const timer = setInterval(() => { start += step; if (start >= target) { start = target; clearInterval(timer); } el.textContent = start + (hasPlus && start === target ? '+' : ''); }, 16);
-    }
-    const galleryEl = document.getElementById('gallery');
-    function revealInView() {
-      const vh = window.innerHeight || document.documentElement.clientHeight;
-      document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
-        if (el.getBoundingClientRect().top < vh * 0.92) el.classList.add('visible');
-      });
-      if (galleryEl && !galleryEl.classList.contains('visible') && galleryEl.getBoundingClientRect().top < vh * 0.95) galleryEl.classList.add('visible');
-      document.querySelectorAll('[data-count]').forEach(el => { if (el.getBoundingClientRect().top < vh * 0.95) runCount(el); });
-    }
-    window.addEventListener('scroll', revealInView, { passive: true });
-    window.addEventListener('resize', revealInView);
-    window.addEventListener('load', revealInView);
-    document.addEventListener('DOMContentLoaded', revealInView);
-    revealInView();
-    // failsafe: content can never stay hidden, even if something above fails
-    setTimeout(() => {
-      document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
-      if (galleryEl) galleryEl.classList.add('visible');
-      document.querySelectorAll('[data-count]').forEach(runCount);
-    }, 2200);
-
-    // ── FAQ ACCORDION ──
-    document.querySelectorAll('.faq-q').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const item = btn.closest('.faq-item');
-        const isOpen = item.classList.toggle('open');
-        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      });
-    });
-
-    // ── FOLIO (page marker updates with current section) ──
-    const folioEl = document.getElementById('folio');
-    const folioMap = { hero: '00', intro: '00', about: '01', models: '02', journey: '03', why: '04', trust: '04', services: '05', instagram: '06', faq: '07', submit: '08', contact: '08' };
-    const folioObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting && folioMap[e.target.id]) folioEl.textContent = 'WBM — No.1 / p.' + folioMap[e.target.id];
-      });
-    }, { threshold: 0.4 });
-    document.querySelectorAll('section[id]').forEach(s => folioObs.observe(s));
-
-
-    // ── LANGUAGE TOGGLE (EN/ES) ──
-    let CUR_LANG = 'en';
-    const I18N_ES = {".nav-links li:nth-child(1) a": "Atelier", ".nav-links li:nth-child(2) a": "Los Rostros", ".nav-links li:nth-child(3) a": "El Camino", ".nav-links li:nth-child(4) a": "Servicios", ".nav-links li:nth-child(5) a": "Notas", ".nav-links li:nth-child(6) a": "Aplica", ".nav-links li:nth-child(7) a": "Reservar", ".hero-mast-left .ml-issue": "Edición Atelier · No.1", ".hero-sub": "Entrena en Miami. Desfila para el mundo. Brilla con Lea.", ".hero-support": "Entrenamiento de pasarela y coaching para todos los niveles — de tus primeros pasos a las pasarelas más grandes del mundo.", ".hero-actions .btn-primary": "Reserva una Sesión &rarr;", ".hero-scroll span": "Pasa la Página", ".intro-statement": "De <strong>artista de Sony Music</strong> y <strong>musa de Paco Rabanne</strong> — a <em>coach de pasarela de alta moda.</em>", ".intro-sub": "Lea Kiss entrena a modelos para desfilar para las casas que definen la moda — preparándolas para las pasarelas más codiciadas del mundo.", ".intro-houses .lbl": "Entrenando modelos para desfilar para", ".intro-houses .amp": "y más", "#about .masthead .kicker": "El Atelier", "#about .section-title": "Dirigida por <em>Lea Kiss</em>", "#about .about-text > p:nth-of-type(1)": "<strong>World Best Models</strong> es la agencia de modelos premier de Miami, fundada y dirigida por la talentosa <strong>Lea Kiss</strong> — una profesional apasionada de la industria, dedicada a descubrir y desarrollar a la próxima generación de top models.", "#about .about-text > p:nth-of-type(2)": "Desde dominar la caminata hasta conseguir campañas reales, Lea acompaña personalmente a cada modelo en un viaje transformador — construyendo confianza, presencia y una carrera duradera. Con base en <strong>Miami</strong> y <strong>París</strong>, trabajamos con modelos aspirantes y profesionales de todos los niveles.", "#about .pull-quote": "Antes de formar pasarelas, Lea las vivió. <span>— Su Historia</span>", "#about .about-text > p:nth-of-type(3)": "Modelo internacional que desfiló en <strong>París</strong> y fue musa del legendario diseñador <strong>Paco Rabanne</strong>, se convirtió en artista de <strong>Sony Music</strong> — lanzando el sencillo <em>\"Don't You Want Love\"</em> y actuando por toda Europa — antes de trabajar con <strong>Fashion TV</strong> y establecerse en Miami.", "#about .about-text > p:nth-of-type(4)": "Hoy vierte esas décadas de experiencia — frente a la cámara, en la pasarela y en el escenario — en la próxima generación. Cuando Lea te entrena, aprendes de alguien que verdaderamente ha <strong>vivido</strong> la industria.", "#about .stat:nth-child(1) .stat-label": "Modelos Entrenadas", "#about .stat:nth-child(2) .stat-label": "Coaching Personal", "#about .stat:nth-child(3) .stat-label": "Ciudades · Miami y París", "#about .about-plate-cap": "Lámina I — La Directora", "#models .masthead .kicker": "Los Rostros", "#models .section-title": "Conoce a Nuestras <em>Modelos</em>", "#models .models-headrow .btn-primary": "Únete al Elenco &rarr;", ".board-caption span:first-child": "Láminas 01–15 · Los Rostros de WBM", ".models-note": "Un vistazo al talento que entrenamos y llevamos a castings en Miami y París. Sigue <a href=\"https://www.instagram.com/wbm.worldbestmodels/\" target=\"_blank\" rel=\"noopener\">@wbm.worldbestmodels</a> para lo último — o <a href=\"#contact\">únete al elenco</a>.", "#journey .masthead .kicker": "El Camino", "#journey .section-title": "Más Que una Agencia — <em>Una Misión Global</em>", "#journey .journey-mission > p:nth-of-type(1)": "<strong>Lea Kiss</strong> no fundó World Best Models solo para dirigir una agencia local. Su misión es más grande que Miami — está aquí para encontrar talento en bruto, desarrollarlo desde cero y poner a sus modelos frente a las agencias más poderosas del mundo.", "#journey .pull-quote": "Las entreno aquí en Miami, las llevo a París y las pongo frente a las personas que pueden cambiar sus vidas. <span>— Lea Kiss</span>", "#journey .journey-mission > p:nth-of-type(2)": "Desde el primer día, Lea entrena personalmente a cada modelo — postura, caminata, confianza, presencia. Cuando están listas, las lleva directamente a <strong>castings abiertos importantes</strong> de algunas de las agencias más reconocidas de la industria. Sus modelos no solo se presentan — llegan preparadas para ganar.", "#journey .journey-mission > p:nth-of-type(3)": "¿Y cuando una modelo firma? Lea no desaparece. Una vez firmada, <strong>está contigo en cada paso del camino</strong> — de tu primera reservación a las pasarelas más grandes del mundo. Tu éxito es su éxito, y trata a cada modelo como familia.", "#journey .agency-pill:nth-child(5)": "y Más", "#journey .tl-step:nth-child(1) .tl-title": "Entrena", "#journey .tl-step:nth-child(1) .tl-desc": "Lea te entrena personalmente en caminata de pasarela, postura, poses y la confianza para adueñarte de cada sala a la que entres.", "#journey .tl-step:nth-child(2) .tl-title": "Castings", "#journey .tl-step:nth-child(2) .tl-desc": "Cuando estés lista, Lea te lleva directamente a castings abiertos de élite — incluyendo agencias como New Icon y Select — aquí en Miami y en el extranjero.", "#journey .tl-step:nth-child(3) .tl-title": "Firma", "#journey .tl-step:nth-child(3) .tl-desc": "Cuando una agencia top te firma, <em>ellos</em> te conectan con sesiones de fotos, comp cards y trabajo editorial — y Lea sigue siendo tu mentora en todo el proceso.", "#journey .tl-step:nth-child(4) .tl-title": "Brilla", "#journey .tl-step:nth-child(4) .tl-desc": "Lea permanece a tu lado — guiando tu carrera desde las pasarelas de Miami hasta las capitales de la moda: París, Milán y Nueva York.", "#journey .mini-cta p": "¿Lista para dar tu primer paso en la pasarela?", "#journey .mini-cta .btn-primary": "Reserva una Sesión &rarr;", "#why .masthead .kicker": "El Código de la Casa", "#why .section-title": "¿Por Qué <em>World Best Models?</em>", "#why .why-card:nth-child(1) h3": "Atención Personal", "#why .why-card:nth-child(1) p": "Lea entrena personalmente a cada modelo. Aquí no eres un número — recibes coaching uno a uno de alguien que realmente se preocupa por tu crecimiento y tu éxito.", "#why .why-card:nth-child(2) h3": "Conexiones en Miami y París", "#why .why-card:nth-child(2) p": "Con raíces en dos capitales mundiales de la moda, conectamos a nuestras modelos con castings reales, semanas de la moda y eventos de la industria en Miami y París.", "#why .why-card:nth-child(3) h3": "Todos los Niveles", "#why .why-card:nth-child(3) p": "Ya sea que nunca hayas pisado una pasarela o busques llevar tu carrera al siguiente nivel, WBM tiene un programa hecho para donde estás ahora.", "#why .why-card:nth-child(4) h3": "Preparación Integral", "#why .why-card:nth-child(4) p": "Te preparamos para cada aspecto de la industria — de audiciones de casting a técnicas de pose, etiqueta profesional y todo lo demás.", "#why .why-card:nth-child(5) h3": "Portafolio Profesional", "#why .why-card:nth-child(5) p": "Sal con un portafolio profesional hecho por los mejores fotógrafos de Miami — el tipo de comp card que abre puertas y te hace inolvidable.", "#why .why-card:nth-child(6) h3": "Una Comunidad Real", "#why .why-card:nth-child(6) p": "WBM es una familia. Entrenarás junto a otras modelos ambiciosas, compartirán experiencias y construirás una red que se apoya mutuamente.", "#why .mini-cta p": "¿Convencida? Hablemos de tus metas.", "#why .mini-cta .btn-wa": "Chatea con Lea &rarr;", ".trust-label": "Lea lleva a sus modelos a castings de agencias como", ".trust-note": "Los castings son oportunidades reales y verificadas de la industria — no reservaciones garantizadas.", "#services .masthead .kicker": "Servicios", "#services .section-title": "Nuestros <em>Servicios</em>", "#services .models-headrow .btn-primary": "Reserva un Servicio &rarr;", "#services .service-card:nth-child(1) h3": "Entrenamiento de Pasarela", "#services .service-card:nth-child(1) p": "Domina la caminata que detiene el show. Lea entrena personalmente a cada modelo en postura, zancada, giros precisos y presencia escénica — para que cada pasarela se sienta tuya.", "#services .service-card:nth-child(1) .service-link": "Reservar &rarr;", "#services .service-card:nth-child(2) h3": "Coaching Profesional", "#services .service-card:nth-child(2) p": "Disponible en <strong>grupo</strong> o <strong>uno a uno</strong> — confianza, poses, etiqueta de la industria, presencia en redes y todo lo que necesitas para una carrera duradera. El precio varía según el formato.", "#services .service-card:nth-child(2) .service-link": "Reservar &rarr;", "#services .service-card:nth-child(3) h3": "Preparación para Castings", "#services .service-card:nth-child(3) p": "Pule cada detalle antes de que la sala te vea — vestuario, poses, tu presentación y la confianza para adueñarte de un casting abierto. <em>(Las sesiones editoriales y comp cards llegan después, cuando una agencia te firma.)</em>", "#services .service-card:nth-child(3) .service-link": "Prepárate &rarr;", "#services .service-card:nth-child(4) h3": "Castings", "#services .service-card:nth-child(4) p": "Abrimos puertas reales. Lea presenta a sus modelos a desfiles, campañas comerciales y oportunidades de casting en agencias del sur de Florida y más allá.", "#services .service-card:nth-child(4) .service-link": "Postúlate &rarr;", ".tracks .track:not(.feature) .track-name": "Práctica de Pasarela", ".tracks .track:not(.feature) p": "La caminata, postura, giros, presencia y preparación para castings — todo lo que necesitas para pisar una pasarela con confianza.", ".tracks .track.feature .track-name": "Paquete Completo <span>· COACHING Y CASTINGS</span>", ".tracks .track.feature p": "Todo lo de Práctica de Pasarela, más coaching de carrera 1:1 y presentaciones a castings reales con Lea a tu lado.", "#instagram .masthead .kicker": "El Feed", "#instagram .section-title": "Míranos en <em>Instagram</em>", "#instagram .ig-inner > p": "Sigue <strong style=\"color:#fff\">@wbm.worldbestmodels</strong> para momentos detrás de cámaras, destacados de sesiones, modelos en la mira, anuncios de castings e inspiración diaria directo desde Miami.", "#instagram .ig-sub": "Síguenos en Instagram", "#faq .masthead .kicker": "Notas", "#faq .section-title": "Preguntas <em>Frecuentes</em>", "#faq .faq-item:nth-child(1) .faq-qtext": "¿Quién puede aplicar?", "#faq .faq-item:nth-child(1) .faq-a p": "Todos son bienvenidos — <strong>todas las edades y niveles de experiencia</strong>, desde principiantes hasta modelos con trayectoria. No hay requisito estricto de estatura para empezar; Lea te encuentra donde estás y construye desde ahí. Si vas en serio con la pasarela, encajas.", "#faq .faq-item:nth-child(2) .faq-qtext": "¿Tengo que estar en Miami?", "#faq .faq-item:nth-child(2) .faq-a p": "WBM tiene base en <strong>Miami</strong> y <strong>París</strong>, así que el coaching es presencial en ambas ciudades. Si estás en otro lugar o de visita, escríbele a Lea — te dirá qué es posible y cómo encajan los castings entre Miami y París.", "#faq .faq-item:nth-child(3) .faq-qtext": "¿Cuánto cuesta?", "#faq .faq-item:nth-child(3) .faq-a p": "El coaching se ofrece en <strong>grupo</strong> o <strong>uno a uno</strong>, y el precio varía — las sesiones grupales son la forma más accesible de empezar; el 1:1 es totalmente personalizado. <strong>Escríbele a Lea para una cotización</strong> según el formato que quieras — te lo explica en una llamada rápida, sin presión.", "#faq .faq-item:nth-child(4) .faq-qtext": "¿Cómo funcionan los castings?", "#faq .faq-item:nth-child(4) .faq-a p": "Lea te entrena hasta que estés lista, y luego te presenta a <strong>castings abiertos reales</strong> de agencias como New Icon Models y Select. Son oportunidades genuinas y verificadas — no reservaciones garantizadas. Tu trabajo es estar preparada; Lea se asegura de que lo estés.", "#faq .faq-item:nth-child(5) .faq-qtext": "¿Qué pasa cuando me firman?", "#faq .faq-item:nth-child(5) .faq-a p": "Cuando una agencia te firma, <strong>ellos</strong> manejan tus reservaciones, sesiones de fotos, comp cards y comisión. Lea sigue en tu esquina como mentora — guiando tu carrera en cada paso, local e internacionalmente.", "#faq .faq-item:nth-child(6) .faq-qtext": "¿Qué pasa después de enviar el formulario?", "#faq .faq-item:nth-child(6) .faq-a p": "Tu formulario abre un mensaje de WhatsApp a Lea. Ella <strong>responde personalmente</strong> — normalmente en un día — para agendar una llamada rápida y sin presión donde trazarán tu plan. ¿Sin WhatsApp? Llama o envía un texto al <strong>(786) 568-9522</strong>.", "#submit .masthead .kicker": "Aplica", "#submit .section-title": "Envía Tus <em>Fotos</em>", ".submit-lead": "Para ser considerada para el elenco, envíale a Lea algunas fotos — ella revisa cada solicitud personalmente. Fotos recientes y naturales son perfectas; no necesitas una sesión profesional.", "#submit .guide-item:nth-child(1) h4": "Retrato", "#submit .guide-item:nth-child(1) p": "Una foto clara de tu rostro con luz natural — cabello recogido, maquillaje mínimo.", "#submit .guide-item:nth-child(2) h4": "Cuerpo Completo", "#submit .guide-item:nth-child(2) p": "De pies a cabeza con ropa ajustada para que se vean tus proporciones.", "#submit .guide-item:nth-child(3) h4": "Perfil y Caminata", "#submit .guide-item:nth-child(3) p": "Una vista de perfil — y un video corto caminando si lo tienes.", "#submit .btn-primary": "Envía Fotos por WhatsApp &rarr;", ".submit-note": "Toca el botón y adjunta tus fotos en el chat. ¿Prefieres Instagram? Escríbenos por DM a <a href=\"https://www.instagram.com/wbm.worldbestmodels/\" target=\"_blank\" rel=\"noopener\">@wbm.worldbestmodels</a>.", "#contact .masthead .kicker": "Cita", "#contact .section-title": "¿Lista para <em>Empezar?</em>", "#contact .contact-intro > p": "Completa el formulario y tu mensaje va directo a Lea por WhatsApp — la forma más rápida de recibir respuesta. Ella te contactará personalmente para hablar de cómo World Best Models puede lanzar tu carrera.", "#contact .contact-item:nth-child(1) .ci-label": "Teléfono y WhatsApp", "#contact .contact-item:nth-child(2) .ci-label": "Ubicación", "#contact .contact-item:nth-child(2) .ci-value": "Miami, FL y París, Francia", "label[for='fn']": "Nombre *", "label[for='ln']": "Apellido *", "label[for='ph']": "Teléfono / WhatsApp *", "label[for='age']": "Edad", "label[for='ht']": "Estatura", "label[for='wt']": "Peso", "label[for='svc']": "Interés *", "label[for='msg']": "Cuéntanos de Ti", "#svc option:nth-child(1)": "Selecciona una opción...", "#svc option:nth-child(2)": "Práctica de Pasarela", "#svc option:nth-child(3)": "Paquete Completo (Coaching y Castings)", "#svc option:nth-child(4)": "Ya firmada — mentoría", ".next-steps strong": "QUÉ SIGUE", ".next-steps li:nth-child(1)": "Tu formulario abre un mensaje de WhatsApp a Lea — la forma más rápida de contactarla.", ".next-steps li:nth-child(2)": "Lea responde personalmente, normalmente en un día, para agendar una llamada rápida sin presión.", ".next-steps li:nth-child(3)": "Juntas trazarán tu plan personalizado para llegar a la pasarela.", ".next-steps .fallback": "¿Sin WhatsApp? Llama o envía un texto al <a href=\"tel:+17865689522\">(786) 568-9522</a>.", ".fnote-txt": "Enviar abre WhatsApp con tu mensaje ya escrito — Lea te responde directamente.", ".form-submit": "__KEEP_SVG__Enviar por WhatsApp", ".footer-colophon": "<b>World Best Models</b> · Edición Atelier · Miami y París · Est. 2026 · Dirigida por <b>Lea Kiss</b>", ".footer-links li:nth-child(2) a": "Los Rostros", ".footer-links li:nth-child(3) a": "Servicios", ".footer-links li:nth-child(4) a": "Notas", ".footer-links li:nth-child(5) a": "Reservar", ".footer-bottom p:first-child": "World Best Models — fundada y dirigida por Lea Kiss. © 2026. Todos los derechos reservados.", ".footer-bottom p:last-child": "Con base en <span>Miami y París</span>", ".mobile-cta .mc-book": "Reserva una Sesión", ".wa-float-tooltip": "Chatea con Lea"};
-    const I18N_PH = {"fn": "Tu nombre", "ln": "Tu apellido", "age": "ej. 19", "ht": "ej. 5'9\"", "wt": "ej. 130 lbs", "msg": "¿Experiencia? ¿Metas? ¿Preguntas? Nos encantaría saber..."};
-    function toggleLang() {
-      const toES = CUR_LANG === 'en';
-      CUR_LANG = toES ? 'es' : 'en';
-      document.documentElement.lang = CUR_LANG;
-      document.getElementById('langBtn').textContent = toES ? 'EN' : 'ES';
-      for (const sel in I18N_ES) {
-        document.querySelectorAll(sel).forEach(el => {
-          if (toES) {
-            if (!el.dataset.en) el.dataset.en = el.innerHTML;
-            const es = I18N_ES[sel];
-            if (es.indexOf('__KEEP_SVG__') === 0) {
-              const svg = el.querySelector('svg');
-              el.innerHTML = '';
-              if (svg) el.appendChild(svg);
-              el.appendChild(document.createTextNode(' ' + es.replace('__KEEP_SVG__','')));
-            } else {
-              el.innerHTML = es;
-            }
-          } else if (el.dataset.en) {
-            el.innerHTML = el.dataset.en;
-          }
-        });
-      }
-      for (const id in I18N_PH) {
-        const el = document.getElementById(id);
-        if (!el) continue;
-        if (toES) { if (!el.dataset.enph) el.dataset.enph = el.placeholder; el.placeholder = I18N_PH[id]; }
-        else if (el.dataset.enph) el.placeholder = el.dataset.enph;
-      }
-      try { localStorage.setItem('wbm-lang', CUR_LANG); } catch(e) {}
-      if (document.getElementById('lightbox').classList.contains('open')) lbFolio();
-    }
-    try { if (localStorage.getItem('wbm-lang') === 'es') toggleLang(); } catch(e) {}
-
-    // ── WHATSAPP FORM ──
-    function sendToWhatsApp(e) {
-      e.preventDefault();
-      const fn  = document.getElementById('fn').value.trim();
-      const ln  = document.getElementById('ln').value.trim();
-      const ph  = document.getElementById('ph').value.trim();
-      const age = document.getElementById('age').value.trim();
-      const ht  = document.getElementById('ht').value.trim();
-      const wt  = document.getElementById('wt').value.trim();
-      const svc = document.getElementById('svc').value;
-      const msg = document.getElementById('msg').value.trim();
-      let text = `Hi Lea! I'm interested in World Best Models 🌟\n\n`;
-      text += `*Name:* ${fn} ${ln}\n`;
-      text += `*Phone:* ${ph}\n`;
-      if (age) text += `*Age:* ${age}\n`;
-      if (ht)  text += `*Height:* ${ht}\n`;
-      if (wt)  text += `*Weight:* ${wt}\n`;
-      if (svc) text += `*Interested in:* ${svc}\n`;
-      if (msg) text += `\n*About me:* ${msg}`;
-      const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
-      const opened = window.open(waUrl, '_blank');
-      if (!opened) { window.location.href = waUrl; return; } // popup blocked → same-tab fallback
-      const btn = e.target.querySelector('.form-submit');
-      if (!btn) return;
-      const orig = btn.innerHTML;
-      btn.innerHTML = 'Connecting to WhatsApp…';
-      btn.classList.add('sent');
-      setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('sent'); e.target.reset(); }, 3000);
-    }
-  </script>
+  <dialog id="portfolio" aria-labelledby="album-title">
+    <div class="viewer">
+      <div class="viewer-head">
+        <span id="album-title" class="eyebrow"></span>
+        <button id="share" aria-label="Copy portfolio link" data-label-es="Copiar enlace del portafolio">
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l2-2"/></svg>
+          <span data-es="Copiar enlace">Copy link</span>
+        </button>
+        <span id="copy-result" role="status"></span>
+        <button id="play" aria-label="Motion" data-label-es="Movimiento" aria-pressed="false"><i></i><span data-es="Movimiento">Motion</span></button>
+        <button id="close" class="circle" aria-label="Close portfolio" data-label-es="Cerrar portafolio" autofocus><svg aria-hidden="true" class="icon close"><use href="#plus"/></svg></button>
+      </div>
+      <div class="stage">
+        <button class="circle prev" aria-label="Previous photo" data-label-es="Foto anterior"><svg aria-hidden="true" class="icon back"><use href="#arrow"/></svg></button>
+        <img alt="">
+        <video muted playsinline loop aria-hidden="true"></video>
+        <button class="circle next" aria-label="Next photo" data-label-es="Foto siguiente"><svg aria-hidden="true" class="icon arrow"><use href="#arrow"/></svg></button>
+      </div>
+      <div class="thumbnails"></div>
+      <div class="count" aria-live="polite" aria-atomic="true"></div>
+    </div>
+  </dialog>
 </body>
 </html>
