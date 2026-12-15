@@ -85,7 +85,7 @@ function swipe(element, move) {
 const feature = $('#feature');
 const covers = [
   // model number, photo number, crop on desktop and mobile
-  ['08', 2, 23, 29], ['06', 1, 32, 25], ['05', 1, 24, 25],
+  [feature.dataset.coverModel, 1], ['06', 1, 32, 25], ['05', 1, 24, 25],
   ['10', 3, 25, 22], ['15', 2, 34, 24]
 ];
 const photo = (id, n) => 'models/model-' + id + (n === 1 ? '' : '-' + n) + '.jpg';
@@ -97,8 +97,8 @@ function changeCover(delta) {
   const image = new Image();
   image.alt = '';
   image.src = photo(id, n);
-  image.style.setProperty('--crop', desktop + '%');
-  image.style.setProperty('--crop-mobile', mobile + '%');
+  if (desktop != null) image.style.setProperty('--crop', desktop + '%');
+  if (mobile != null) image.style.setProperty('--crop-mobile', mobile + '%');
   feature.replaceChildren(image);
   $('#position').textContent = two(featured + 1);
   $('.pagination').style.setProperty('--progress', (featured + 1) * 100 / covers.length + '%');
@@ -115,16 +115,18 @@ const previous = $('#models .prev');
 const next = $('#models .next');
 const dialog = $('#portfolio');
 const albums = new Map();
-for (const tile of [...tiles, ...$$('[data-collection]')]) {
-  const model = tile.dataset.model;
+for (const tile of [feature, ...tiles, ...$$('[data-collection]')]) {
+  const model = tile.dataset.model || tile.dataset.coverModel;
   const id = model || tile.dataset.collection;
   const shots = tile.dataset.photos.split(',').map(Number);
   albums.set(id, {
-    tile, shots, model,
+    tile, shots, model, motionId: tile.dataset.model,
     hash: model ? '#model-' + id : '#lookbook-' + id,
     image: n => model ? photo(id, n) : 'lookbook/' + id + '-' + n + '.jpg'
   });
   tile.setAttribute('aria-haspopup', 'dialog');
+  // The cover already has a click handler that follows the current slide.
+  if (tile === feature) continue;
   tile.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
@@ -207,7 +209,7 @@ function syncMotion() {
     stop(preview);
     preview.remove();
   }
-  if (enabled && dialog.open && album.model && album.shots[frame] === 1) playPortrait(living, album.model);
+  if (enabled && dialog.open && album.motionId && album.shots[frame] === 1) playPortrait(living, album.motionId);
   else stop(living);
 }
 $('#motion').onclick = $('#play').onclick = () => {
@@ -272,7 +274,7 @@ function showFrame(index) {
   const number = album.shots[frame];
   still.src = album.image(number);
   still.alt = $('#album-title').textContent + t(' — photo ', ' — foto ') + (frame + 1);
-  $('#play').hidden = !album.model || number !== 1;
+  $('#play').hidden = !album.motionId || number !== 1;
   $$('.thumbnails button').forEach((button, i) => {
     button.setAttribute('aria-current', i === frame);
   });
@@ -284,7 +286,7 @@ dialog.addEventListener('close', () => {
   syncMotion();
   if (dialog.open || location.hash !== album.hash) return;
   if (history.state?.portfolio) history.back();
-  else history.replaceState(null, '', album.model ? '#models' : '#lookbook');
+  else history.replaceState(null, '', '#' + album.tile.closest('section').id);
 });
 $('.prev', stage).onclick = () => showFrame(frame - 1);
 $('.next', stage).onclick = () => showFrame(frame + 1);
